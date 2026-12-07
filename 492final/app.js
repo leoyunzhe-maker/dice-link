@@ -38,6 +38,9 @@ function saveState(s) { localStorage.setItem(LS_KEY, JSON.stringify(s)); }
 
 let STATE = loadState();
 let ALL_QUESTIONS = [];
+let BANK = [];
+function includeLow() { return localStorage.getItem('edkp492_final_low') === '1'; }
+function applyFilter() { ALL_QUESTIONS = includeLow() ? BANK : BANK.filter(q => !q.low); }
 let queue = [];
 let qIndex = 0;
 let sessionCorrect = 0;
@@ -95,7 +98,7 @@ function buildRound() {
 function renderStartStats() {
   const box = el('stats-box');
   const { review, unseen, mastered } = poolSummary();
-  let html = `题库 <b>${ALL_QUESTIONS.length}</b> 题 · 已完成 <b>${STATE.roundsCompleted}</b> 组 · 累计答题 <b>${STATE.totalAnswered}</b><br>`;
+  let html = `题库 <b>${ALL_QUESTIONS.length}</b> 题${includeLow() ? '' : `（另有 ${BANK.length - ALL_QUESTIONS.length} 道阅读细节题未启用）`} · 已完成 <b>${STATE.roundsCompleted}</b> 组 · 累计答题 <b>${STATE.totalAnswered}</b><br>`;
   html += `待回炉错题 <b style="color:#e04040">${review}</b> · 未做过 <b>${unseen}</b> · 已掌握（连对${MASTER_STREAK}次） <b style="color:#3fae5f">${mastered}</b>`;
   if (review > 0) {
     html += `<br><span style="color:#aaa">下一组会随机混入最多 ${Math.min(review, REVIEW_SLOTS)} 道回炉题</span>`;
@@ -269,7 +272,8 @@ el('reset-btn').onclick = () => {
 fetch('questions.json')
   .then(r => r.json())
   .then(data => {
-    ALL_QUESTIONS = data;
+    BANK = data; applyFilter();
+    const cb = el('low-toggle'); if (cb) { cb.checked = includeLow(); cb.onchange = () => { localStorage.setItem('edkp492_final_low', cb.checked ? '1' : '0'); applyFilter(); renderStartStats(); }; }
     renderStartStats();
   })
   .catch(err => {
