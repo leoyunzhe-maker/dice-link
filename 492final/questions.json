@@ -1,0 +1,1430 @@
+[
+ {
+  "id": "s10-01",
+  "topic": "S10",
+  "tag": "S10-相关非因果",
+  "q": "In Session 10 the instructor opened by noting that Sultan Kosen (8'3'') only played high-school basketball and that Olivier Rioux (7'9'') is merely \"NBA eligible\". Which statement best captures the principle these two examples were meant to illustrate about early personal characteristics and future performance?",
+  "options": [
+   "Anthropometrical measures are causally linked to professional attainment once a sport-specific height threshold is exceeded",
+   "An early characteristic such as extreme height represents an increased likelihood at best, because talent does not develop linearly and the associations are correlational",
+   "Height predicts current performance but has been shown to predict future performance only in team sports",
+   "Extreme anthropometry is a reliable indicator in individual sports but not in team sports, which is why the lecture split the two"
+  ],
+  "answer": 1,
+  "explain": "The lecture's framing is that early characteristics \"represent increased likelihood at best\" and that the associations are \"correlational at best\"; a 2.5 m man who never played professionally shows that even an extreme advantage is probabilistic. Option 0 reverses the message by asserting causation, and option 3 confuses the individual/team split, which was a presentational convenience rather than a claim about where height works. (S10 slides 2-4)"
+ },
+ {
+  "id": "s10-02",
+  "topic": "S10",
+  "tag": "S10-指标情境性",
+  "q": "Which of the following author-finding pairings from Session 10 is INCORRECT?",
+  "options": [
+   "Chapelle et al. (2023): in a tennis talent identification programme, motor coordination and ball control predicted progression at U8-U10, whereas speed, agility and jumping power became more influential at U11-U13",
+   "Bragada et al. (2010): V4 and vVO2max each predicted 3,000 m performance over two years, and predictive power was higher when the two were used simultaneously",
+   "Ferrari et al. (2025): within a powerlifting weight category, initially heavier bodies showed a faster increase in strength over time, especially in the deadlift",
+   "Papadakis et al. (2021): one-repetition maximum squat and grip strength were consistently associated with Division I baseball batting performance over five years"
+  ],
+  "answer": 2,
+  "explain": "Ferrari et al. (2025) found the opposite: initially heavier lifters displayed a SLOWER increase in strength within each category (except the heaviest female class), most clearly in the deadlift, which the instructor attributed to excess mass limiting range of motion when reaching down to the bar. The other three pairings reproduce the slides accurately; the Chapelle and Bragada findings together support the lecture's point that predictors are specific to age category, sport and even race distance. (S10 slides 6-8, 14)"
+ },
+ {
+  "id": "s10-03",
+  "topic": "S10",
+  "tag": "S10-指标情境性",
+  "q": "A distance-running coach reads Bragada et al. (2010), sees that running economy was the least important predictor of 3,000 m performance, and decides to drop running economy from the club's marathon talent screening. Based on how the instructor framed this study, what is the flaw in the coach's reasoning?",
+  "options": [
+   "The study used VO2max as its only predictor, so nothing can be said about running economy at any distance",
+   "Bragada et al. found running economy to be the strongest predictor, so the coach has misread the result",
+   "Running economy can only be used as a current-performance marker, not as a predictor, because it is a physiological rather than a physical variable",
+   "Running economy's importance likely increases with race distance, so a 3,000 m finding should not be generalised to the marathon; talent identification markers are not generalisable across sports or even across distances"
+  ],
+  "answer": 3,
+  "explain": "The slide's red-box comment is that although RE seemed least important in this 3,000 m study, \"its importance likely increases with the race distance\", and that TID markers are not always generalisable across sports or distances. The \"strongest predictor\" option inverts the finding (V4 and vVO2max were the strongest, especially combined), and the \"only predictor\" option misstates the design, which included four predictors. (S10 slide 8)"
+ },
+ {
+  "id": "s10-04",
+  "topic": "S10",
+  "tag": "S10-动机剖面",
+  "q": "Schmid et al. (2021) clustered individual-sport athletes into four motivational profiles and followed them for 2.5 years. Which profile was significantly LESS likely to be competing internationally at follow-up, and how was that profile characterised?",
+  "options": [
+   "The win-oriented profile, characterised by particularly high win orientation",
+   "The non-achievement-oriented profile, characterised by low win and goal orientation",
+   "The highly intrinsically achievement-oriented profile, characterised by high goal orientation, hope for success and self-determination",
+   "The failure-fearing profile, characterised by average values apart from high fear of failure"
+  ],
+  "answer": 3,
+  "explain": "Failure-fearing athletes were significantly less likely to compete at the international level 2.5 years later, while the highly intrinsically achievement-oriented athletes were significantly more likely; the win-oriented and non-achievement-oriented profiles showed no significant effect. Option 2 names the profile that went in the opposite direction, and option 0 is the tempting distractor because \"win orientation\" sounds like a success predictor but belongs to a non-significant cluster. (S10 slides 10-11)"
+ },
+ {
+  "id": "s10-05",
+  "topic": "S10",
+  "tag": "S10-形态与成熟",
+  "q": "Till et al. (2017) followed junior rugby players from U13 to U15 into adulthood. A student argues that this study confirms the relative age effect because the future professionals were the early-maturing, relatively older players. Why is this wrong?",
+  "options": [
+   "Till et al. found no differences in maturation between career-attainment groups; only estimated VO2max separated professionals from amateurs",
+   "Till et al. actually found that future professionals were younger within their age group and showed greater increases in sitting height from U13 to U15, indicating later maturation and a greater remaining potential for improvement",
+   "Till et al. studied football rather than rugby, so the finding concerns 30 m sprint speed rather than maturation",
+   "Till et al. only compared academy with amateur players, so no conclusion about professionals is possible"
+  ],
+  "answer": 1,
+  "explain": "Contrary to common belief, the professionals were born later in their age group than academy players and showed greater increases in sitting height, height and body mass between U13 and U15, which the lecture reads as later maturation and \"greater potential for improvement\". This does not contradict the relative age effect of Topic 3, which concerns who gets SELECTED, whereas Till et al. concern who ultimately ATTAINS professional status. Option 0 is wrong because VO2max was an additional, not the only, discriminator. (S10 slides 16-17)"
+ },
+ {
+  "id": "s10-06",
+  "topic": "S10",
+  "tag": "S10-形态与成熟",
+  "q": "Session 10 drew on Fortin-Guichard et al. (2022) and Papadakis et al. (2021) to argue that anthropometrical measures tend to be poor early indicators of talent. Which statement about this argument is FALSE?",
+  "options": [
+   "Neither study found that early anthropometrical measures reliably predicted later performance",
+   "In some sports an \"anthropometrical threshold\" must be met, but once met, body size no longer discriminates between athletes",
+   "Papadakis et al. found that lower body fat correlated with better slugging percentage and that taller players showed better pitching performance",
+   "Anthropometry is weak both very early in development, when it largely reflects maturation, and after players reach elite level, when it becomes less relevant"
+  ],
+  "answer": 2,
+  "explain": "Papadakis et al. (2021) reported the surprising result that TALLER players showed WORSE pitching performance; the body-fat/slugging association is stated correctly, which makes the option tempting. Options 0, 1 and 3 reproduce the slide's reasoning that anthropometry is uninformative both too early (Fortin-Guichard, ages 8-12) and too late (Papadakis, Division I), with a threshold concept in between. (S10 slide 15)"
+ },
+ {
+  "id": "s10-07",
+  "topic": "S10",
+  "tag": "S10-学院预测因子",
+  "q": "Which description of the sample and design of Fortin-Guichard et al. (2022), the academy predictors study, is correct?",
+  "options": [
+   "110 Dutch boys aged 8-12 in PSV Eindhoven's U9-U12 development programme, in which nobody was deselected until the end of U12, when 47 were selected into the U13 academy and 63 were not",
+   "95 Dutch boys aged 8-12 in a PSV Eindhoven development programme, with players deselected at the end of each season and 47 surviving to the U13 academy",
+   "222 Dutch boys aged 12-16 from 21 schools, of whom 78 were selected into professional academies and 144 remained at national level",
+   "110 Dutch boys aged 8-12 recruited from multiple amateur clubs and tested once at U12 to predict later professional contracts"
+  ],
+  "answer": 0,
+  "explain": "The study tracked 110 players in PSV's training squad from U9 to U12 with monthly testing (1,614 assessments, 2015-2020); the club committed to keeping every player until the end of U12, at which point 47 entered the academy and 63 did not. Option 1 borrows the n of 95 from the hockey sleeper study and wrongly adds yearly deselection; option 2 is Jonker et al. (2010); option 3 misdescribes a single-club longitudinal design as cross-sectional. (Fortin-Guichard et al., 2022, Method)"
+ },
+ {
+  "id": "s10-08",
+  "topic": "S10",
+  "tag": "S10-学院预测因子",
+  "q": "Fortin-Guichard et al. (2022) measured 21 talent indicators in five categories. Which of the following was NOT among the measures taken?",
+  "options": [
+   "Gross motor coordination assessed with the short KTK (balancing backwards, jumping sideways, moving sideways) and an athletic skills parkour",
+   "Technical ability assessed with the Loughborough Soccer Passing Test",
+   "Match performance statistics such as goals, assists and minutes played in competitive games",
+   "Psychosocial capacities (interpersonal, work attitude, sport learning) rated by coaches who had worked with the player for at least six months"
+  ],
+  "answer": 2,
+  "explain": "The five categories were anthropometry (including Mirwald biological age), physical fitness (30 m sprint, change of direction, standing long jump), gross motor coordination, technical ability (LSPT) and psychosocial capacities (SISP); no game performance or match statistics were collected, and the only subjective coach input was the SISP ratings. The absence of match data is part of why the outcome is coaches' selection rather than demonstrated football performance. (Fortin-Guichard et al., 2022, Method)"
+ },
+ {
+  "id": "s10-09",
+  "topic": "S10",
+  "tag": "S10-学院预测因子",
+  "q": "To test whether players' rate of improvement predicted selection, Fortin-Guichard et al. (2022) fitted multi-level models and extracted, for each player and indicator, an intercept (predicted level at age 12) and a slope (rate of change), entering 42 values into a stepwise logistic regression. What did this longitudinal analysis show?",
+  "options": [
+   "Slopes for sprint speed and change of direction entered the model, confirming that selected players improved faster",
+   "Slopes for the psychosocial capacities entered the model, showing that coaches selected the players whose attitude improved most",
+   "Neither intercepts nor slopes predicted selection, so the authors concluded that selection was essentially random",
+   "Only two intercepts (20 m sprint and backward roll at U12) were retained and no slope entered, so the rate of change on any indicator was not associated with selection"
+  ],
+  "answer": 3,
+  "explain": "The final model kept two intercepts (20 m sprint and backward roll at U12; 72.7% correct, Nagelkerke R-squared .45) and no slopes, rejecting the hypothesis that selected players would progress faster; the near-parallel group curves on the title slide are the graphical version of this result. Option 0 describes the Till et al. (2017) rugby finding for U13-U15, not the football result for ages 8-12. (Fortin-Guichard et al., 2022, Results; S10 slides 1, 13)"
+ },
+ {
+  "id": "s10-10",
+  "topic": "S10",
+  "tag": "S10-学院预测因子",
+  "q": "According to Fortin-Guichard et al. (2022), what percentage of players were correctly classified as selected or not selected using 30 m sprint speed measured in the U10 age group, and how did this compare with using the U12 data?",
+  "options": [
+   "72.7% at U10, essentially the same as the 72.9% obtained two years later at U12, with U11 slightly higher at 77.6%",
+   "80.8% at U10, higher than the 72.7% at U12 because the younger age group was less homogeneous",
+   "84.3% at U10 compared with 58.1% at U12, showing that prediction deteriorated as players approached selection",
+   "40% at U10 and 72.7% at U12, showing that sprint speed only became informative in the final season"
+  ],
+  "answer": 0,
+  "explain": "Classification from the 30 m sprint was 72.7% at U10, 77.6% at U11 and 72.9% at U12, so selection could be predicted just as well two years early. The distractors recycle real numbers from the slice: 80.8% is sport learning capacity at U12, 84.3% is the sleeper regression, 58.1% is Jonker's discriminant analysis and 40% is the sleeper model's explained variance. (Fortin-Guichard et al., 2022, Table 4; S10 slide 13)"
+ },
+ {
+  "id": "s10-11",
+  "topic": "S10",
+  "tag": "S10-形态与成熟",
+  "q": "At the moment of selection in Fortin-Guichard et al. (2022), selected and non-selected players did not differ in chronological age (11.8 vs 11.8 years, p = .73), yet selected players were taller (d = 0.64), heavier (d = 0.68) and had a higher biological age (d = 0.50). Integrating this with Session 8 and Topic 3, which conclusion is most defensible?",
+  "options": [
+   "The academy showed a classic relative age effect, since bigger players are by definition relatively older",
+   "There was no relative age effect in this cohort, but there was a maturation selection bias, since selection favoured biologically more mature players of the same chronological age",
+   "The absence of a chronological age difference proves that neither relative age nor maturation played any role in selection",
+   "The height and weight differences indicate that the academy had explicitly applied an anthropometrical threshold at U12"
+  ],
+  "answer": 1,
+  "explain": "Relative age effect and maturity selection bias are distinct: the former concerns birth-date position within the age group (absent here, p = .73), the latter concerns biological maturity at a given age (present, d = 0.50 plus height and weight advantages). Option 0 conflates the two concepts, and option 2 ignores the significant biological age difference. (Fortin-Guichard et al., 2022, Table 2)"
+ },
+ {
+  "id": "s10-12",
+  "topic": "S10",
+  "tag": "S10-学院预测因子",
+  "q": "In the U12 age group of Fortin-Guichard et al. (2022), sport learning capacity was the single best classifier (80.8% correct), outperforming 30 m sprint speed. A student concludes that psychosocial ratings should replace sprint testing for academy selection. Why did the authors themselves caution against this interpretation?",
+  "options": [
+   "The psychosocial scales had unacceptable inter-rater reliability, so the 80.8% figure is unstable",
+   "Sport learning capacity was only assessed in the U12 group, so no comparison with sprint speed at younger ages was possible",
+   "Sport learning capacity correlated .96 with 30 m sprint speed, so it carried no independent information",
+   "The U12 psychosocial ratings were given by the same coaches who selected the players, so the scores may reflect the selection decision rather than independently predict it, a problem the authors proposed solving by using coaches not involved in selection"
+  ],
+  "answer": 3,
+  "explain": "The authors noted that the two psychosocial constructs that rose to the top at U12 were \"scored subjectively in the U12 group by the same coaches responsible for selecting the players\", and the figure shows a sharp jump in those scores for selected players at U12; this is a form of selector bias that foreshadows Session 11. The .96 correlation in the sprint option is the real figure for 20 m versus 30 m sprint, and the SISP inter-rater ICCs (.74-.80) were acceptable. (Fortin-Guichard et al., 2022, Table 4 and Discussion)"
+ },
+ {
+  "id": "s10-13",
+  "topic": "S10",
+  "tag": "S10-沉睡天赋",
+  "q": "In Fortin-Guichard et al. (2023), how was a \"sleeper\" operationally defined?",
+  "options": [
+   "A player drafted in the first two rounds who was later judged by scouts to have underperformed his draft position",
+   "A player drafted in round 3 or later (rank 37 or beyond in an 18-team league) whom the scouts, three years later, said they would now want on their team",
+   "A late-drafted player who scored in the top quartile on the self-regulation questionnaire at age 15",
+   "A late-drafted player who played at least 10 Major Junior games within three years of the draft"
+  ],
+  "answer": 1,
+  "explain": "Late draftees were those selected after the second round (18 teams x 2 rounds = 36 picks, so rank 37 onward); three years later the scouts discussed which of those players they would now want, and the 15 named players were the sleepers. Option 2 is circular, since self-regulation was a predictor rather than part of the definition, and option 3 describes only a supplementary analysis. (Fortin-Guichard et al., 2023, Method; S10 slide 18)"
+ },
+ {
+  "id": "s10-14",
+  "topic": "S10",
+  "tag": "S10-沉睡天赋",
+  "q": "Which set of numbers correctly describes the sample structure of the 2019 QMJHL draft cohort in Fortin-Guichard et al. (2023)?",
+  "options": [
+   "95 players (59 forwards, 28 defencemen, 8 goaltenders); 25 drafted in rounds 1-2, 70 drafted in rounds 3-14, of whom 15 were sleepers and 55 other late draftees",
+   "110 players (59 forwards, 28 defencemen, 23 goaltenders); 47 drafted early and 63 late, of whom 15 were sleepers",
+   "95 players; 36 drafted in rounds 1-2, 59 drafted later, of whom 14 were sleepers and 45 other late draftees",
+   "70 players tested at 15, of whom 24 never played a Major Junior game and 46 were classified as sleepers"
+  ],
+  "answer": 0,
+  "explain": "Ninety-five draft-eligible 15-16-year-olds were tested; 25 went in the first two rounds and 70 were late draftees, among whom scouts later identified 15 sleepers and 55 others. Option 2 misuses 36 (the number of picks in two rounds, not the number of participants drafted early) and 14 (sleepers in the high self-regulation profile); option 3 confuses the 46/24 profile sizes with sleeper status. (Fortin-Guichard et al., 2023, Table 2; S10 slides 18-19)"
+ },
+ {
+  "id": "s10-15",
+  "topic": "S10",
+  "tag": "S10-眼动",
+  "q": "Which statement about the measures taken at age 15 in Fortin-Guichard et al. (2023) is FALSE?",
+  "options": [
+   "Self-regulation was assessed with the 50-item, six-subscale questionnaire derived from Jonker et al. (planning, self-monitoring, evaluation, reflection, effort, self-efficacy)",
+   "Anticipation was assessed by occluding video clips of odd-man situations 120 ms before the key action and asking players to predict shoot versus pass",
+   "Decision-making was scored as the number of relevant cues mentioned when players explained what they would do, using cues defined in advance by a Major Junior coach",
+   "Perceptual-cognitive expertise was assessed with an in-situ, on-ice eye-tracking task so that perception and action remained coupled"
+  ],
+  "answer": 3,
+  "explain": "Eye movements were recorded with a screen-based Tobii X3-120 while players watched video clips, not in situ; the authors later cited the screen-based, temporally occluded format (with the final frame left visible) as a possible reason decision-making failed to predict sleeper status, and they suggested VR or in-situ eye tracking as improvements. Options 0-2 describe the actual measures. (Fortin-Guichard et al., 2023, Method and Discussion)"
+ },
+ {
+  "id": "s10-16",
+  "topic": "S10",
+  "tag": "S10-眼动",
+  "q": "In the main stepwise logistic regression of Fortin-Guichard et al. (2023), which three variables measured at 15 discriminated sleepers from other late draftees, and in which direction?",
+  "options": [
+   "Higher reflection, better decision-making, and longer fixation duration",
+   "Higher planning (OR 27.55), more areas of interest fixated (OR 46.97), and fewer ocular fixations (OR 0.25), together explaining 40% of the variance",
+   "Earlier draft rank, higher scouts' appreciation, and later quartile of birth",
+   "Higher self-efficacy, more areas of interest fixated, and better anticipation"
+  ],
+  "answer": 1,
+  "explain": "The retained predictors were number of AOIs fixated, planning and number of fixations (negative), with Nagelkerke R-squared = .40 and 84.3% correct classification (12 of 15 sleepers detected, 8 of 55 others misclassified). Option 0 lists the original hypotheses, two of which were not confirmed: reflection was replaced by planning and decision-making did not enter; option 2 lists variables that specifically failed to discriminate. (Fortin-Guichard et al., 2023, Results; S10 slide 20)"
+ },
+ {
+  "id": "s10-17",
+  "topic": "S10",
+  "tag": "S10-自我调节",
+  "q": "The latent profile analysis in Fortin-Guichard et al. (2023), run without knowledge of who the sleepers were, split the 70 late draftees into profiles of 46 and 24 players. Which statement about this analysis is correct?",
+  "options": [
+   "The profiles differed mainly in draft rank and scouts' appreciation, showing the algorithm had rediscovered the scouts' own ranking",
+   "The profiles differed on gaze behaviour and decision-making but not on self-regulation, contradicting the regression",
+   "The profiles were nearly identical on draft rank, quartile of birth, perceptual-cognitive and gaze measures, and differed only on the six self-regulation subscales; the higher-self-regulation profile contained 14 of the 15 sleepers",
+   "The smaller profile of 24 players contained 14 of the 15 sleepers, indicating that sleepers were the minority with low self-regulation"
+  ],
+  "answer": 2,
+  "explain": "The two profiles were \"similar in all variables except the scores on the six self-regulation subscales\", and 14 sleepers (30.4% of that profile) fell in the higher-scoring 46-player group versus 1 (4.2%) in the 24-player group; because draft rank was identical across profiles, the difference is not an artefact of expected potential. This person-centred result converges with the variable-centred regression in pointing to self-regulation. (Fortin-Guichard et al., 2023, Figure 2; S10 slide 21)"
+ },
+ {
+  "id": "s10-18",
+  "topic": "S10",
+  "tag": "S10-沉睡天赋",
+  "q": "In Fortin-Guichard et al. (2023), players born in October-December made up 26.7% of sleepers (OR 2.60) but only 4.0% of early-selected players (OR 0.30), whereas January-March births made up 56.0% of early selections. Which interpretation did the authors offer, and how does it connect to the course's treatment of the relative age effect?",
+  "options": [
+   "A reverse relative age effect (Fumarco et al., 2017): late-born players who survive the selection pathway tend to catch up or surpass early-born peers, so scouts hunting for sleepers should pay attention to players born later in the year",
+   "A maturation selection bias: late-born sleepers were biologically more mature, which allowed them to be identified three years later",
+   "Evidence that the relative age effect does not exist in Major Junior hockey, since birth quartile did not differ significantly across groups",
+   "A halo effect: scouts retrospectively favoured late-born players because they remembered them as underdogs"
+  ],
+  "answer": 0,
+  "explain": "The strong early-round skew toward January-March births is the ordinary relative age effect, and the near-even birth distribution within sleepers plus the late-birth over-representation is read as a reverse relative age effect, in which late-born players need greater resilience and motivation to survive competing against older peers. Option 2 overreads the non-significant chi-square while ignoring the odds ratios the authors emphasised. (Fortin-Guichard et al., 2023, Table 2 and Discussion)"
+ },
+ {
+  "id": "s10-19",
+  "topic": "S10",
+  "tag": "S10-自我调节",
+  "q": "Which description of the participants in Jonker et al. (2010) is correct?",
+  "options": [
+   "222 talented Dutch athletes aged 12-16 from 21 schools; 113 in individual sports and 109 in team sports; 78 competing at junior international and 144 at junior national level",
+   "222 Dutch athletes aged 15-18; 109 in individual sports and 113 in team sports; 144 international and 78 national",
+   "95 Dutch athletes aged 12-16; 47 international and 63 national, all in interactive team sports",
+   "110 Dutch athletes aged 12-16 from a single professional academy, compared with 112 non-selected peers"
+  ],
+  "answer": 0,
+  "explain": "Jonker et al. surveyed 222 athletes (110 boys, 112 girls) aged 12-16 attending 21 Dutch schools with flexible timetables; individual sports (gymnastics, judo, speed skating, swimming, tennis) n = 113 and team sports (baseball, basketball, field hockey, handball, volleyball) n = 109, with 78 junior internationals and 144 junior nationals. Option 1 swaps the group sizes and the age range; options 2 and 3 import numbers from the two Fortin-Guichard studies. (Jonker et al., 2010, Method)"
+ },
+ {
+  "id": "s10-20",
+  "topic": "S10",
+  "tag": "S10-自我调节",
+  "q": "Jonker et al. (2010) grounded their six self-regulation subscales in Zimmerman's model. Which option correctly sorts the subscales into their metacognitive and motivational components?",
+  "options": [
+   "Metacognitive: planning, effort, evaluation; motivational: self-monitoring, reflection, self-efficacy",
+   "Metacognitive: planning, self-monitoring, evaluation, reflection; motivational: effort, self-efficacy",
+   "Metacognitive: reflection and self-efficacy; motivational: planning, self-monitoring, evaluation, effort",
+   "Metacognitive: planning, self-monitoring; motivational: evaluation, reflection, effort, self-efficacy"
+  ],
+  "answer": 1,
+  "explain": "Metacognition, defined as awareness of and knowledge about one's own thinking, comprises planning, self-monitoring, evaluation and reflection; motivation, the degree to which learners are self-efficaciously, autonomously and intrinsically driven, comprises effort and self-efficacy. The sorting matters for interpretation: the discriminating variable (reflection) was metacognitive, whereas the motivational variable effort showed a ceiling. (Jonker et al., 2010, Introduction)"
+ },
+ {
+  "id": "s10-21",
+  "topic": "S10",
+  "tag": "S10-相关非因果",
+  "q": "Jonker et al. (2010) explicitly acknowledged that they could not tell whether international athletes compete at the highest level as a consequence of well-developed reflection, or whether their reflective skills result from international experience. Which feature of the study's design is responsible for this limitation, and what remedy did the authors propose?",
+  "options": [
+   "The cross-sectional, single-time-point self-report design, which cannot establish temporal precedence; they recommended a longitudinal design",
+   "The use of MANCOVA with age, gender and academic level as covariates removed the variance needed to establish direction; they proposed dropping the covariates",
+   "The reliance on coach ratings rather than athlete self-report; they proposed a validated questionnaire",
+   "The small sample of international athletes (n = 78); they proposed pooling data across European countries"
+  ],
+  "answer": 0,
+  "explain": "All six subscales and competitive level were measured at one time point by questionnaire, so the direction of the reflection-level association is undetermined; the authors call for longitudinal work, which is precisely what the instructor's own 2023 sleeper study later did by measuring self-regulation at 15 and outcomes at 18. The coach-rating option is wrong because Jonker et al. used athlete self-report, not coach ratings (coach ratings were the psychosocial measure in Fortin-Guichard et al., 2022). (Jonker et al., 2010, Discussion)"
+ },
+ {
+  "id": "s10-22",
+  "topic": "S10",
+  "tag": "S10-自我调节",
+  "q": "According to Jonker et al. (2010), which self-regulatory skill was the ONLY one that significantly distinguished junior international from junior national athletes, and how large was the effect?",
+  "options": [
+   "Planning, with a moderate effect (d = 0.44) and 20% of variance explained in the discriminant analysis",
+   "Effort, with a large effect (d = 0.80), consistent with Ericsson's deliberate practice framework",
+   "Reflection, with a moderate effect (d = 0.44); it was the sole variable retained in the discriminant function, classifying 58.1% of athletes correctly, about 8% above chance",
+   "Self-efficacy, with a small effect (d = 0.23), significant only within team sports"
+  ],
+  "answer": 2,
+  "explain": "Reflection was higher in internationals (4.18 vs 3.90 on a 5-point scale, F = 7.395, d = 0.44) and was the only variable kept by the stepwise discriminant analysis, accounting for about 20% of variance; the modest 58.1% classification was interpreted as meaningful because both groups sit near the expert end of the continuum. Option 0 attaches the correct statistics to the wrong subscale (planning differed by type of sport, not level), and option 1 inverts effort, which showed a ceiling (d = 0.04). (Jonker et al., 2010, Results)"
+ },
+ {
+  "id": "s10-23",
+  "topic": "S10",
+  "tag": "S10-自我调节",
+  "q": "A coach reads that Jonker et al. (2010) found individual-sport athletes scored higher than team-sport athletes on planning and effort, and concludes that team-sport players are less disciplined. Based on the authors' explanation, which response is most accurate?",
+  "options": [
+   "The coach is right; team-sport athletes also scored lower on reflection and self-efficacy, confirming a general self-regulation deficit",
+   "The difference is an artefact of age, since the team-sport athletes were significantly younger and age was not controlled",
+   "The difference appeared only at national level and disappeared among internationals, so it is of no practical relevance",
+   "The difference reflects sport demands rather than discipline: individual sports occur in a relatively stable environment where planning strategies apply, performance depends solely on the athlete, and these sports require far more practice hours (about 8,000-10,000 versus 3,000-4,000 h), whereas team-sport skills are executed in a constantly changing environment"
+  ],
+  "answer": 3,
+  "explain": "Jonker et al. attribute higher planning to the stable environments of individual sports and higher effort to the greater training volume and sole responsibility for outcomes in those sports; team sports demand continuous acting and reacting, making pre-planned strategies less applicable. The first option is false (reflection did not differ by sport type, d = -0.10), the age option ignores that age was a non-significant covariate, and the national-level option reverses the finding that sport-type differences became MORE evident at international level. (Jonker et al., 2010, Discussion)"
+ },
+ {
+  "id": "s10-24",
+  "topic": "S10",
+  "tag": "S10-自我调节",
+  "q": "A U15 regional ice-hockey programme can only afford one short psychological screening to supplement its scouts, and the director notes that every candidate already trains hard. Integrating Jonker et al. (2010) with Fortin-Guichard et al. (2023), which recommendation is best supported by Session 10?",
+  "options": [
+   "Screen for effort, because Jonker et al. showed it was the strongest discriminator of competitive level and sleepers were the most effortful late draftees",
+   "Screen for motivational profile with Schmid's clusters, because the 2023 study found that failure-fearing late draftees never became sleepers",
+   "Screen for self-regulation, since reflection distinguished junior internationals from nationals in Jonker et al. and planning (or composite self-regulation) helped identify sleepers among late draftees in 2023, while effort showed a ceiling among already-committed athletes and scout ratings did not discriminate sleepers",
+   "Screen for anticipation and decision-making on video, because these were the only psychological variables that predicted performance at 18 in the full sample of 95"
+  ],
+  "answer": 2,
+  "explain": "Both studies converge on metacognitive self-regulation: reflection separated international from national juniors (Jonker), planning and all six subscales in the latent profile separated sleepers (Fortin-Guichard, 2023), and the authors noted that a composite self-regulation score worked almost as well. Effort was near ceiling in Jonker's sample (all above 3.0 on 4), decision-making and anticipation did not enter the sleeper model, and Schmid's motivational profiles were not part of the hockey study. (Jonker et al., 2010; Fortin-Guichard et al., 2023; S10 slides 19-21)"
+ },
+ {
+  "id": "s11-01",
+  "topic": "S11",
+  "tag": "S11-开场案例",
+  "q": "In the lecture, the Houston Rockets' model rated Jeremy Lin as roughly a 15th pick in 2010, yet the Rockets did not draft him partly because he was Asian, played in the Ivy League, and few if any players of that profile had reached the NBA. Which heuristic did the instructor use to explain why the rational data-driven decision was overridden?",
+  "options": [
+   "Representativeness heuristic, because Lin did not resemble the stereotype of a successful NBA player",
+   "Availability heuristic, because decision-makers estimated his chances by how easily comparable examples came to mind",
+   "Survivorship bias, because the Rockets only studied players who had already succeeded in the NBA",
+   "Linear bias, because they assumed his college performance would not extrapolate into the NBA"
+  ],
+  "answer": 1,
+  "explain": "The slide defines the availability heuristic as estimating probabilities by how quickly and easily relevant information comes to mind; with no recallable precedent of an Asian Ivy League player succeeding in the NBA, the probability was judged very low and the model was overridden. Representativeness is the tempting distractor because it concerns similarity to a stereotype, but the lecture and Mann et al. (2025) explicitly label the Lin case as availability. (S11 slide 10)"
+ },
+ {
+  "id": "s11-02",
+  "topic": "S11",
+  "tag": "S11-开场案例",
+  "q": "Matthijs de Ligt debuted for Ajax and the Netherlands at 17, captained Ajax at 18, won the Golden Boy at 19 as the only defender ever, then was sold for 75M euros and later 67M euros and played below expectations at Juventus and Bayern. What conclusion did the instructor draw from this case?",
+  "options": [
+   "The transfer fees reflect a linear bias, since scouts extrapolated his adolescent growth into adulthood",
+   "The case shows a framing effect, since at Ajax he was compared against biologically younger teammates",
+   "Probably none of the proposed biases applies, because he later performed very well at Manchester United at 25, so decisions are not always biased",
+   "The case demonstrates hindsight bias, which Mann et al. (2025) rated as the most influential bias in talent identification"
+  ],
+  "answer": 2,
+  "explain": "After offering linear bias and framing effect as candidate explanations, the slide concludes 'Probably none of the above' because de Ligt was runner-up player of the month in March 2025 at 25 years old; the methodological lesson is that an outcome below expectations should not automatically be attributed to a bias. Options 1 and 2 are the candidate explanations the instructor raised and then set aside; hindsight bias scored only 3.3 and was not included in the Mann et al. framework. (S11 slides 5-7)"
+ },
+ {
+  "id": "s11-03",
+  "topic": "S11",
+  "tag": "S11-天赋偏好",
+  "q": "According to the lecture, which statement about the naturalness bias as tested in sport by Roy et al. (2023) is FALSE?",
+  "options": [
+   "It was tested from a hypothesis imported from other domains rather than found by chance, unlike the relative age, birthplace and maturation effects",
+   "A small but significant effect favoured 'naturals' over 'strivers' for perceived perseverance",
+   "Coaches were significantly less susceptible to the bias than athletes, fans and uninterested people",
+   "No naturalness bias was found for perceived skills or explosiveness"
+  ],
+  "answer": 2,
+  "explain": "Roy et al. (2023) found no differences between coaches, athletes, fans and uninterested people, which the instructor flagged as concerning for talent identification because experts were as susceptible as novices. The other three statements are exactly what the slide reports, and the instructor suggested the bias applies to characteristics that are harder to observe directly, such as perseverance. (S11 slides 11-12)"
+ },
+ {
+  "id": "s11-04",
+  "topic": "S11",
+  "tag": "S11-偏差分类法",
+  "q": "Which of the following correctly matches a bias-classification framework discussed in the lecture with its method and the instructor's main criticism of it?",
+  "options": [
+   "Oeberst and Imhoff (2023): 285 participants completed 17 bias tasks and exploratory clustering produced three clusters; criticised because the clusters depend on the small number of tasks chosen",
+   "Ceschi et al. (2019): all biases are variants of the confirmation bias arising from six fundamental beliefs; criticised for lacking empirical support",
+   "Mann et al. (2025): a mixed deductive and quantitative approach clustering 38 biases by underlying mechanism; most of the biases have not yet been shown empirically to affect talent identification",
+   "Simon (1956): a cluster analysis of more than 200 biases that produced the 'Cognitive Bias Codex'; criticised as too exclusive to one type of bias"
+  ],
+  "answer": 2,
+  "explain": "Mann, Fortin-Guichard and Müller (2025) used a mixed approach between deductive reasoning and quantitative grouping to cluster 38 biases by mechanism, and the paper acknowledges that most included biases are hypotheses still to be tested in sport. The first two options swap the methods of Ceschi et al. (empirical, 285 participants and 17 tasks) and Oeberst and Imhoff (deductive, confirmation bias and six beliefs); Simon (1956) proposed bounded rationality, not a bias taxonomy. (S11 slides 13-19)"
+ },
+ {
+  "id": "s11-05",
+  "topic": "S11",
+  "tag": "S11-偏差分类法",
+  "q": "Ceschi et al. (2019) suggested individual characteristics that predict who is most susceptible to each of their three bias clusters. Which pairing is correct?",
+  "options": [
+   "Mindware gaps with high self-esteem; valuation bias with lower cognitive abilities; anchoring and adjustment with openness to new experiences",
+   "Mindware gaps with lower cognitive abilities; valuation bias with high self-esteem; anchoring and adjustment with openness to new experiences",
+   "Mindware gaps with openness to new experiences; valuation bias with high self-esteem; anchoring and adjustment with lower cognitive abilities",
+   "Mindware gaps with lower cognitive abilities; valuation bias with openness to new experiences; anchoring and adjustment with high self-esteem"
+  ],
+  "answer": 1,
+  "explain": "Mindware gaps (lack of cognitive reasoning) are linked to lower cognitive abilities, valuation bias (overestimating low-probability events) to high self-esteem, and anchoring and adjustment (over-influence of a reference point) to openness to new experiences. The instructor raised this because, if susceptibility can be predicted, interventions could target groups of biases or change who makes the decision. (S11 slides 17-18)"
+ },
+ {
+  "id": "s11-06",
+  "topic": "S11",
+  "tag": "S11-五簇归属",
+  "q": "In the five-cluster framework of Mann et al. (2025), which option lists a bias together with its CORRECT cluster?",
+  "options": [
+   "Framing effect, sequential effects",
+   "Anchoring bias, cognitive models",
+   "Hot-hand fallacy, association effects",
+   "Bandwagon effect, presentation effects"
+  ],
+  "answer": 2,
+  "explain": "The hot-hand fallacy belongs to association effects because the decision-maker creates a relationship between previous outcomes. The framing effect is a presentation effect (how information is made available), anchoring is a sequential effect (influence of the earliest information), and the bandwagon effect is an egocentric effect (influence of how the scout perceives themselves relative to others). (S11 slide 20)"
+ },
+ {
+  "id": "s11-07",
+  "topic": "S11",
+  "tag": "S11-相似偏差辨析",
+  "q": "A scout gave a 15-year-old a low rating two seasons ago; this season the player has clearly improved on every objective test, but the scout keeps describing him as 'not a prospect' and does not revise the rating. Which bias from the sequential-effects cluster best describes this behaviour?",
+  "options": [
+   "Conservatism, because the scout is hesitant to alter a belief when exposed to relevant new information",
+   "Primacy effect, because the scout selects the first information presented from a list",
+   "Order bias, because the scout overweights the first and last pieces of information",
+   "Status quo bias, because the scout prefers options that maintain the existing situation"
+  ],
+  "answer": 0,
+  "explain": "Conservatism is defined on the slide as hesitating to alter ideas or beliefs when exposed to relevant new information, which is exactly a refusal to update a rating despite new test data. Status quo bias is the tempting distractor, but it concerns preferring options that keep the current situation rather than refusing to update a belief; primacy concerns choosing the first item from a list and order bias concerns first and last information. (S11 slide 24)"
+ },
+ {
+  "id": "s11-08",
+  "topic": "S11",
+  "tag": "S11-相似偏差辨析",
+  "q": "Data shown in the lecture indicated that players whose surnames begin with A to C had significantly higher odds of being in a professional soccer academy, whereas players with surnames T to Z had significantly lower odds. Which bias does this illustrate, and which solution did the instructor propose?",
+  "options": [
+   "Anchoring bias; have scouts record the average performance of each player before rating",
+   "Primacy effect; give each scout a differently randomised list and randomise the order of testing",
+   "Search bias; have scouts who do not share the same social circles observe each player",
+   "Habit bias; rotate the cut-off date yearly to avoid long-term effects"
+  ],
+  "answer": 1,
+  "explain": "Alphabetically ordered scouting lists mean players early in the alphabet are viewed first and become references, which is the primacy effect (selecting the first information presented from a list); the proposed fixes are randomised lists that differ for each scout and randomised testing order so the order effects cancel out. The other solutions belong to the hot-hand, bandwagon and relative age effect sections respectively. (S11 slides 22-23)"
+ },
+ {
+  "id": "s11-09",
+  "topic": "S11",
+  "tag": "S11-RAE框架效应",
+  "q": "A student claims: 'The relative age effect proves that being born late in the year is a cognitive bias, and it belongs to the sequential-effects cluster because the information about younger players arrives later.' According to the lecture, why is this wrong?",
+  "options": [
+   "Because the relative age effect is not a bias at all but a genuine ability difference caused by month of birth",
+   "Because the month of birth itself is not a bias; the bias arises from the interaction between selection systems with cut-off dates and month of birth, and it is classified as a framing effect within presentation effects",
+   "Because the relative age effect belongs to the association-effects cluster, since scouts link month of birth to future success",
+   "Because the relative age effect was tested from a hypothesis imported from other domains, so it is an egocentric effect"
+  ],
+  "answer": 1,
+  "explain": "The slide states that the month of birth in itself is not a cognitive bias; it is the interaction between talent development systems with cut-off dates and month of birth that invites coaches to favour relatively older players, and the same player in a different cut-off context would have higher chances of selection, which is the definition of a framing effect. Framing belongs to presentation effects, the context in which information is presented, not to sequential effects, which concern the order of information. (S11 slides 26-27)"
+ },
+ {
+  "id": "s11-10",
+  "topic": "S11",
+  "tag": "S11-RAE框架效应",
+  "q": "In the hockey table shown in the lecture (n = 95), early-selected players born in January to March made up 56.0% of their group (odds ratio 1.67) while those born in October to December made up only 4.0% (odds ratio 0.30). What was the distinctive pattern among the 'sleepers'?",
+  "options": [
+   "Sleepers showed an even stronger relative age effect than early-selected players, with over 60% born in the first quartile",
+   "Sleepers were almost evenly distributed across birth quartiles, and those born in October to December had an odds ratio of 2.60, so sleeping talent is more likely among relatively younger players",
+   "Sleepers were overwhelmingly goaltenders, which explains why they were selected late",
+   "Sleepers played far fewer games than other late draftees, showing they were not genuinely talented"
+  ],
+  "answer": 1,
+  "explain": "Sleepers were distributed almost uniformly across birth quartiles (26.7, 20.0, 26.7, 26.7%), and the fourth-quartile odds ratio of 2.60 indicates higher odds of finding sleeping talent among relatively younger players. Sleepers also averaged 95.1 games, close to the early-selected group's 117.0 and far above other late draftees' 28.7, so they were real talent the system had missed. (S11 slide 27)"
+ },
+ {
+  "id": "s11-11",
+  "topic": "S11",
+  "tag": "S11-RAE框架效应",
+  "q": "Which statement about the solutions to the relative age effect discussed in the lecture is FALSE?",
+  "options": [
+   "In Mann et al. (2017), giving scouts players' dates of birth did not significantly reduce selection bias compared with giving no age information (d = .21)",
+   "Age-ordered shirt numbering reduced selection bias to approximately zero, with large significant effects relative to both other groups (d = 1.13 and d = 1.44)",
+   "Biobanding (Towlson and Cumming, 2022) groups players by biological rather than chronological age, typically moving the top and bottom 15% to an adjacent category, and is used by English Premier League academies and USA Hockey",
+   "The instructor concluded that educating scouts about the relative age effect is sufficient, so quotas and rotating cut-off dates are unnecessary"
+  ],
+  "answer": 3,
+  "explain": "The slide states that 'education does not seem to be enough' (Mann et al., 2017), lists quotas and a rotating cut-off date as possible solutions, and names age-ordered shirts and biobanding as the two very promising solutions. The date-of-birth condition is the evidence that information alone is ineffective, whereas changing how relative age is presented (shirt numbers) works. (S11 slides 28-30)"
+ },
+ {
+  "id": "s11-12",
+  "topic": "S11",
+  "tag": "S11-光环效应",
+  "q": "In Fortin-Guichard et al. (in press), observers watched an 8-minute soccer video in which only one skill (shooting or passing) was manipulated to be successful or unsuccessful, then rated shooting, passing, dribbling, tactical and physical skills on 1-7 scales. Which pattern of results, considered together, led the instructor to conclude that expertise mitigates the halo effect?",
+  "options": [
+   "In the full sample all five skills were rated higher after good shooting, but when split by expertise only the uninterested group showed a significant halo on non-manipulated skills in the passing manipulation, while fans and scouts did not",
+   "Scouts rated all skills higher than fans and uninterested people regardless of the manipulation",
+   "Only scouts showed the halo effect, because their experience made them generalise from one skill to all others",
+   "The manipulated skill was rated differently between conditions in every expertise group, proving that experts are also biased"
+  ],
+  "answer": 0,
+  "explain": "The halo effect is shown when non-manipulated skills shift with the manipulated one, which occurred in the full sample; when broken down by expertise the effect was significant only for the uninterested group under the passing manipulation, not for fans or scouts, hence 'expertise seems to mitigate the effect' and the recommendation of an actuarial approach with experienced scouts. A difference on the manipulated skill alone is simply a manipulation check and is not evidence of halo. (S11 slides 33-35)"
+ },
+ {
+  "id": "s11-13",
+  "topic": "S11",
+  "tag": "S11-光环效应",
+  "q": "Comparing the naturalness bias study (Roy et al., 2023) with the halo effect study (Fortin-Guichard et al., in press), which conclusion about the protective role of expertise in talent identification is supported?",
+  "options": [
+   "Expertise protects against both biases, which is why the instructor recommends relying on experienced scouts alone",
+   "Expertise protects against neither bias, which is why the instructor recommends removing scouts from the process",
+   "Expertise mitigated the halo effect but offered no protection against the naturalness bias, so its protective role depends on the bias",
+   "Expertise mitigated the naturalness bias but not the halo effect, so actuarial scoring is needed to counter halo"
+  ],
+  "answer": 2,
+  "explain": "Roy et al. (2023) found no difference between coaches, athletes, fans and uninterested people for the naturalness bias, whereas in the halo study only the uninterested group showed a significant effect. The lesson is that expertise is not a general immunity: the instructor still recommended an actuarial approach with experienced scouts rather than trusting expertise alone. (S11 slides 12, 35)"
+ },
+ {
+  "id": "s11-14",
+  "topic": "S11",
+  "tag": "S11-热手谬误",
+  "q": "Gilovich et al. (1985) had 26 Cornell undergraduates each attempt 100 shots while predicting each outcome. The correlation between making the previous shot and predicting the next one was r = .40, whereas the correlation between making the previous shot and actually making the next was r = .05. How did the instructor interpret this, and what qualification did he add?",
+  "options": [
+   "The gap shows regression towards the mean; Raab et al. (2012) later confirmed that hot streaks never exist",
+   "The gap between belief (.40) and reality (.05) is the hot-hand fallacy; but Raab et al. (2012) found mixed results, and sometimes being 'hot' was genuinely shown",
+   "The .40 correlation proves that hot shooters really do shoot better; Raab et al. (2012) replicated this",
+   "The gap shows the availability cascade, since the 'hot hand' idea spreads by public repetition; no later study contradicted it"
+  ],
+  "answer": 1,
+  "explain": "The hot-hand fallacy is the belief that someone successful on previous attempts is more likely to succeed next, and the large predicted association versus the near-zero actual association quantifies that false belief. The instructor nonetheless noted that mixed results exist and that Raab et al. (2012) sometimes found a real hot hand, so the practical point for talent identification is not to treat short streaks as evidence of ability. (S11 slides 39-40)"
+ },
+ {
+  "id": "s11-15",
+  "topic": "S11",
+  "tag": "S11-热手谬误",
+  "q": "A club promotes a scout to head of recruitment because his last three selections all became first-team regulars, reasoning that he 'clearly has an eye for talent'. Which bias is the club most likely committing, and which lecture solution addresses the same bias at the player level?",
+  "options": [
+   "Success bias; attribute good selections to the scout's skill and poor ones to bad luck",
+   "Hot-hand fallacy; have multiple scouts observe each player but not at the same event, and make scouts aware of the player's average performance",
+   "Dunning-Kruger effect; ask less experienced scouts to rate their own accuracy",
+   "Distinction bias; evaluate players separately rather than side by side"
+  ],
+  "answer": 1,
+  "explain": "The slide lists overestimating a scout's ability from a previous track record of successful selections as a hot-hand application, since a short streak may be luck rather than stable ability; the solutions are multiple scouts at different events and awareness of average performance. Success bias is the tempting distractor, but it concerns attributing good performances to personal characteristics and poor ones to external factors, not inferring future success from a streak. (S11 slide 41)"
+ },
+ {
+  "id": "s11-16",
+  "topic": "S11",
+  "tag": "S11-相似偏差辨析",
+  "q": "Three scouts discuss the relative age effect. Scout A says 'other scouts fall for it, but my own picks are not biased.' Scout B says 'I simply see the players as they really are; anyone who disagrees with my rankings must be biased.' Scout C says 'I am sure almost every scout in the room would rank these players the way I do.' Which option correctly matches each scout to an egocentric-cluster bias?",
+  "options": [
+   "A naïve realism; B bias blind spot; C overconfidence bias",
+   "A bias blind spot; B naïve realism; C false consensus",
+   "A false consensus; B overconfidence bias; C bias blind spot",
+   "A overconfidence bias; B false consensus; C naïve realism"
+  ],
+  "answer": 1,
+  "explain": "Bias blind spot is believing others' decisions are biased whereas one's own are not; naïve realism is believing one observes objective reality so that those who disagree must be irrationally influenced by bias; false consensus is overestimating how many others would agree with one's judgements. Overconfidence is overestimating the accuracy of one's judgements against objective reality, which none of the three statements describes. (S11 slide 48)"
+ },
+ {
+  "id": "s11-17",
+  "topic": "S11",
+  "tag": "S11-相似偏差辨析",
+  "q": "A general manager keeps an under-performing academy player on the roster instead of signing a promising newcomer, explaining that if the newcomer failed after he signed him he would feel far worse than if the current player simply continued to disappoint. Which bias best fits, and why is it NOT classified as status quo bias?",
+  "options": [
+   "Action bias, because he prefers to take action rather than not; it is not status quo bias because the outcome changes",
+   "Aversion to regret, because regret for bad outcomes from action feels stronger than for bad outcomes from inaction; status quo bias is a sequential effect based on preferring the existing situation rather than on anticipated regret",
+   "Conservatism, because he refuses to update his belief about the newcomer; status quo bias concerns lists, not rosters",
+   "Habit bias, because he repeats past decisions; status quo bias applies only to players outside the organisation"
+  ],
+  "answer": 1,
+  "explain": "Aversion to regret (egocentric effects) is defined as keeping the status quo because unfavourable outcomes from action produce stronger regret than similar outcomes from inaction, which matches the manager's reasoning. Status quo bias (sequential effects) produces the same inaction but through a plain preference for things to stay the same, so the two share an outcome but differ in mechanism and cluster. (S11 slides 24, 48)"
+ },
+ {
+  "id": "s11-18",
+  "topic": "S11",
+  "tag": "S11-从众与内群体",
+  "q": "Freddy Adu was called 'the next Pelé' at 14 and finished with 35 goals in 255 games, compared with Pelé's 642 in 656. Which statement about the bandwagon effect and the instructor's commentary on this case is correct?",
+  "options": [
+   "The bandwagon effect belongs to cognitive models, and the instructor concluded that public opinion is usually reliable in identifying talent",
+   "The bandwagon effect is adopting beliefs merely because others hold them; the instructor noted that public and media opinion is not always right but also that the pressure of the label itself may have affected Adu's career",
+   "The bandwagon effect has been demonstrated scientifically in sport, which is why the instructor recommended that scouts follow influential journalists closely",
+   "The bandwagon effect is a presentation effect, and the proposed solution is to randomise the order in which scouts view players"
+  ],
+  "answer": 1,
+  "explain": "The bandwagon effect (egocentric effects) is defined as adopting behaviours or beliefs merely because others are doing the same, and the instructor added both that public and media opinion is not always right and that being called the next Pelé at 14 might itself have affected his career. The proposed solutions were scouts who do not share the same social circles and avoiding following popular influencers or journalists too closely, the opposite of option 3. (S11 slides 45-46)"
+ },
+ {
+  "id": "s11-19",
+  "topic": "S11",
+  "tag": "S11-从众与内群体",
+  "q": "Which two biases did the instructor explicitly describe as 'not demonstrated scientifically in sports', supported only by anecdote or by extrapolation from other domains such as politics and the military?",
+  "options": [
+   "Halo effect and hot-hand fallacy",
+   "Correlation bias (the 'pretty girlfriend' example) and in-group favouritism (a general manager preferring players with his own former playing style)",
+   "Primacy effect and the relative age effect",
+   "Naturalness bias and the maturation bias"
+  ],
+  "answer": 1,
+  "explain": "The correlation bias slide (a scout saying a player will be good because he has a pretty girlfriend) and the in-group favouritism slide (a Canadiens general manager acquiring players resembling his own playing style) both carry the caption that the bias is not demonstrated scientifically in sport. In contrast, halo (Fortin-Guichard et al.), hot hand (Gilovich et al., 1985), primacy (surname data), relative age, naturalness (Roy et al., 2023) and maturation all have empirical evidence in the lecture. (S11 slides 42, 47)"
+ },
+ {
+  "id": "s11-20",
+  "topic": "S11",
+  "tag": "S11-Mann2025框架",
+  "q": "In Phase 1 of Mann, Fortin-Guichard and Müller (2025), how was the final set of 38 biases arrived at?",
+  "options": [
+   "A systematic review of 11 scientific papers yielded 38 biases, all of which were retained without any rating step",
+   "A narrative review of 11 scientific papers (118 biases) plus a social-media infographic and The Decision Lab website gave 199 unique biases; those mentioned only once were dropped (83), the three authors rated each 0-10 for potential to impact talent identification, biases averaging 6.0 or more were kept (40), and two duplicates were merged to give 38",
+   "285 participants completed 17 bias tasks and exploratory cluster analysis retained the 38 biases that loaded on three factors",
+   "The authors asked scouts from draft, academy and centralised systems to nominate biases, keeping the 38 nominated most often"
+  ],
+  "answer": 1,
+  "explain": "The paper describes a narrative (not systematic) review producing 118 biases from 11 papers, 199 after adding popular sources, 83 after removing single mentions, 40 after the 6.0 cut-off on the authors' 0-10 ratings, and 38 after merging series position effect with order bias and action regret avoidance with aversion to regret. The 285-participant, 17-task design is Ceschi et al. (2019), not Mann et al. (Mann et al., 2025, Method)"
+ },
+ {
+  "id": "s11-21",
+  "topic": "S11",
+  "tag": "S11-Mann2025框架",
+  "q": "Which statement about the rating and clustering procedures of Mann et al. (2025) is correct?",
+  "options": [
+   "Inter-rater agreement improved from ICC = .65 to ICC = .84 after discussing 27 biases with large disagreements; in Phase 2 each pair of biases received a 0-3 similarity score (number of authors judging them conceptually similar) that was converted to Euclidean distance for Ward hierarchical clustering, with the number of clusters chosen from an elbow plot",
+   "The authors used K-means clustering with five clusters specified in advance because the 'Cognitive Bias Codex' has five sections",
+   "Ratings were based on how biases affect players already inside the organisation, since de-selection is the most common form of talent identification",
+   "Clusters were formed by the frequency with which pairs of biases co-occurred in published sport case studies"
+  ],
+  "answer": 0,
+  "explain": "The paper reports ICC rising from .65 to .84 after discussion of 27 contested biases, pairwise similarity scores of 0-3, Ward's hierarchical method chosen because the number of clusters was not known in advance, and an elbow plot to balance parsimony against variance explained. The authors deliberately used only the ratings for unfamiliar players outside the organisation (scouting context), which is why the sunk-cost effect, important mainly for de-selection, was excluded. (Mann et al., 2025, Method)"
+ },
+ {
+  "id": "s11-22",
+  "topic": "S11",
+  "tag": "S11-Mann2025框架",
+  "q": "Mann et al. (2025) reported that the three-, five- and eight-cluster solutions explained 69.5%, 85.6% and 93.0% of the variance respectively. Why was the five-cluster solution adopted, and how does it relate to the three-cluster solution?",
+  "options": [
+   "Five clusters explained the most variance of any solution; the three-cluster labels (presentation, cognitive, association) were simply renamed",
+   "Five clusters was the most parsimonious solution whose clusters could each be described by a single label: the three-cluster 'agency effects' split into presentation effects (bottom-up) and cognitive models (top-down), and 'interactive effects' split into association effects (relations between external factors) and egocentric effects (relations between the decision-maker and the environment), while sequential effects remained",
+   "Eight clusters was rejected because several clusters contained only one bias, and five was the smallest number with no empty cluster",
+   "Five clusters was chosen to match the five individual-difference traits identified by Ceschi et al. (2019)"
+  ],
+  "answer": 1,
+  "explain": "In the three-cluster solution the second and third clusters were too heterogeneous to label; splitting them produced the five named clusters, and the eight-cluster solution added little variance (85.6% to 93.0%) with a risk of over-fitting. The paper states every cluster had at least two biases and no outliers, so option 3 is not the stated reason. (Mann et al., 2025, Results)"
+ },
+ {
+  "id": "s11-23",
+  "topic": "S11",
+  "tag": "S11-Mann2025框架",
+  "q": "According to Table 1 of Mann et al. (2025), which three biases received the highest average 'potential to impact talent identification' scores, and which commonly cited bias fell well below the 6.0 inclusion threshold?",
+  "options": [
+   "Confirmation bias (9.3), availability heuristic (9.0) and in-group favouritism (8.3); the hot-hand fallacy was excluded",
+   "Framing effect (9.3), halo effect (9.0) and anchoring bias (8.3); hindsight bias (3.3) was excluded",
+   "Relative age effect (9.3), maturation bias (9.0) and birthplace effect (8.3); the naturalness bias was excluded",
+   "Halo effect (9.3), framing effect (9.0) and linear bias (8.3); the sunk-cost fallacy (6.0) was included"
+  ],
+  "answer": 1,
+  "explain": "Framing (9.3), halo (9.0) and anchoring (8.3) top the list, consistent with the lecture's emphasis on the relative age effect as framing and on the halo experiment. Hindsight bias scored only 3.3 and sunk cost 4.7, so neither entered the framework; the relative age, maturation and birthplace effects are phenomena the framework re-explains (for example as framing and linear bias), not biases rated in the table. (Mann et al., 2025, Table 1)"
+ },
+ {
+  "id": "s11-24",
+  "topic": "S11",
+  "tag": "S11-Mann2025框架",
+  "q": "Why do Mann et al. (2025) argue that simply making scouts aware of a bias is insufficient, and what do they recommend instead?",
+  "options": [
+   "Because awareness interventions have never been tested in sport; they recommend waiting for randomised trials before intervening",
+   "Because biases are functional heuristics that should not be removed; they recommend training scouts to trust their intuition",
+   "Because the relative age effect has, if anything, strengthened despite more than 20 years of coach awareness (Helsen et al., 2012) and scouts remained biased even when given relative-age information (Mann and van Ginneken, 2017); they recommend more overt interventions such as age-ordered shirt numbering, player labelling and corrective adjustment of performance scores, and profiling which scouts are susceptible to which cluster",
+   "Because scouts lack the cognitive ability to understand statistics; they recommend replacing scouts with statistical models entirely"
+  ],
+  "answer": 2,
+  "explain": "The practical-implications section cites Helsen et al. (2012) and Mann and van Ginneken (2017) as evidence that awareness alone fails, then proposes making bias-relevant information salient (shirt numbering, player labelling), correcting scores for relative age (Cobley et al., 2019; Romann and Cobley, 2015), and, following Ceschi et al. (2019), identifying which individuals are susceptible to each cluster so that education, correction or team composition can be tailored. This matches the lecture's 'education does not seem to be enough' conclusion. (Mann et al., 2025, Practical implications)"
+ },
+ {
+  "id": "s11-25",
+  "topic": "S11",
+  "tag": "S11-TakeYourPick",
+  "q": "Which description of the pilot sample in Johnston and Baker (2024), 'Take Your Pick!', is correct?",
+  "options": [
+   "285 scouts from three continents, randomly assigned to control (n = 143) or experimental (n = 142) groups",
+   "18 rugby league coaches in the United Kingdom (1 female, 17 male), mean age 47.39 years, mean coaching experience 13.94 years, 15 of whom were former rugby players, assigned to control (n = 10) or experimental (n = 8) groups",
+   "26 undergraduate students who each evaluated 100 athlete profiles",
+   "38 talent identification experts from draft, academy and centralised systems recruited through purposive sampling"
+  ],
+  "answer": 1,
+  "explain": "The pilot used a convenience sample of 18 UK rugby league coaches recruited by email, with the numbers above, and 15 completed the exit survey. The distractors borrow numbers from Ceschi et al. (285 participants), Gilovich et al. (26 students, 100 shots) and Mann et al. (38 biases). (Johnston and Baker, 2024, Method)"
+ },
+ {
+  "id": "s11-26",
+  "topic": "S11",
+  "tag": "S11-TakeYourPick",
+  "q": "In the Take Your Pick experiment (Stage 3), what was the experimental manipulation, and which bias was it designed to test?",
+  "options": [
+   "The experimental group saw 15 athlete profiles with a loaded biography sentence coding each athlete as a 'natural' (9 athletes) or a 'striver' (6 athletes), while the control group received the same profiles without that sentence; this tested the naturalness bias (Tsay and Banaji, 2011)",
+   "The experimental group saw athletes in age-ordered shirt numbers while the control group saw random numbers; this tested the relative age effect",
+   "The experimental group was told each athlete's previous success rate while the control group was not; this tested the hot-hand fallacy",
+   "The experimental group saw athletes presented in alphabetical order while the control group saw a randomised order; this tested the primacy effect"
+  ],
+  "answer": 0,
+  "explain": "Each profile combined an AI-generated photo, name, age, height, sitting height, weight, position, biography and physical test scores (vertical jump, 10-m sprint, midthigh pull, 5-0-5 agility); only the biography differed between groups through a sentence such as 'rugby skills come naturally to him' versus 'work ethic is unparalleled'. Coaches answered two 1-4 questions on likelihood of recruiting and likelihood of success. (Johnston and Baker, 2024, Method)"
+ },
+ {
+  "id": "s11-27",
+  "topic": "S11",
+  "tag": "S11-TakeYourPick",
+  "q": "Which of the following correctly describes the structure of the Take Your Pick tool as piloted by Johnston and Baker (2024)?",
+  "options": [
+   "Three stages: a bias questionnaire, a video-rating task of real academy players, and a focus group",
+   "Four stages: a demographic questionnaire; an attributes-of-expertise questionnaire in which coaches picked the 3 most important of 10 attributes and set a natural-talent-versus-hard-work slider (1-100); an experiment with 15 athlete profiles built from real data; and an exit survey",
+   "Two stages: a 17-task bias battery followed by cluster analysis of coaches' responses",
+   "Four stages: informed consent, a transitivity test of preferences, a mock draft with financial stakes, and a longitudinal follow-up of selected athletes"
+  ],
+  "answer": 1,
+  "explain": "The online platform was built for rugby (league and union) following the staged iterative framework of Nilsson et al. (2015) over a four-year action-research project. Transitivity testing, real stakes and longitudinal follow-up were listed as future directions or lessons learned, not features of the pilot. (Johnston and Baker, 2024, Method)"
+ },
+ {
+  "id": "s11-28",
+  "topic": "S11",
+  "tag": "S11-TakeYourPick",
+  "q": "In Stage 2 of Johnston and Baker (2024), which attributes did the 18 coaches most often select as the most important for elite rugby performance, and how did they position themselves on the natural-talent-versus-hard-work slider?",
+  "options": [
+   "Anthropometrics (n = 13) and physical speed (n = 12); 61% leaned toward naturals",
+   "Personality characteristics (n = 13) and passion and commitment (n = 12), with creative playmaking, physical speed/explosivity and technical efficiencies tied third (n = 6 each); 61% (n = 11) leaned toward strivers",
+   "Technical efficiencies (n = 13) and agility (n = 12); the coaches were evenly split between naturals and strivers",
+   "Family environment (n = 13) and ability to recover quickly (n = 12); 61% leaned toward strivers"
+  ],
+  "answer": 1,
+  "explain": "Coaches stated preferences for psychological attributes and a slight lean toward strivers, which the authors note is consistent with Tsay and Banaji's (2011) finding that professionals say they prefer strivers even though their judgements favour naturals. This stated preference contrasts with the exit-survey finding that the most used information was physical (picture, position, age, height, weight). (Johnston and Baker, 2024, Results)"
+ },
+ {
+  "id": "s11-29",
+  "topic": "S11",
+  "tag": "S11-TakeYourPick",
+  "q": "In the exit survey of Johnston and Baker (2024), which type of information did coaches rate as most important, and what did the authors infer from the biography ratings of the two groups?",
+  "options": [
+   "Physical testing statistics were rated highest (3.46/5); the control group rated the biography lower (2.85) than the experimental group (3.75), suggesting the loaded statement was ignored",
+   "Profile picture, playing position, age, height, sitting height and weight were rated highest (3.46/5), ahead of physical testing (3.4) and biography (3.33); the control group rated the biography higher (3.75) yet said it was not useful, whereas the experimental group rated it lower (2.85) but described using it, suggesting the loaded natural/striver statement may have entered their decisions",
+   "The biography was rated highest (3.75/5) by both groups, confirming a strong naturalness bias",
+   "Family and pet information was rated highest, which the authors linked to in-group favouritism"
+  ],
+  "answer": 1,
+  "explain": "The dominance of appearance- and size-related cues echoes earlier literature on over-emphasis of physical appearance and relative age in selection, and some coaches explicitly said they tried to estimate maturation from these cues. The authors could not test the naturalness bias inferentially because of the small sample (18), unequal groups (8 vs 10), non-independence and non-normal residuals, so the biography-rating contrast is interpretive, not a statistical result. (Johnston and Baker, 2024, Results)"
+ },
+ {
+  "id": "s11-30",
+  "topic": "S11",
+  "tag": "S11-TakeYourPick",
+  "q": "Which of the following is NOT one of the lessons learned reported by Johnston and Baker (2024) for improving methods that test athlete selectors' decision-making?",
+  "options": [
+   "The random assignment of test scores failed: athletes coded as naturals were significantly stronger on the midthigh pull, so future versions should hold each profile constant and change only the loaded statement",
+   "The 'empty roster' scenario was not representative; a scenario with a fixed number of positions to fill from a try-out pool, real stakes such as a financial reward, and an explicit gain-versus-loss framing would be better",
+   "Because biases interact and are hard to isolate, a single study can examine either the accuracy or the behaviour of decisions with full control, but not both",
+   "Coaches found the 10-attribute list complete and the physical testing data fully appropriate for 13-year-olds, so the information set should be left unchanged"
+  ],
+  "answer": 3,
+  "explain": "Eight of the 15 exit-survey respondents said the attribute list was inadequate, four considered physical testing meaningless at 13, and coaches asked for playing performance statistics, video and playing history, so the information set was flagged for revision. The other three options reproduce the paper's reported randomisation failure, the scenario fixes in Table 1 (specificity, representativeness, risk/reward, framing) and the specificity constraint. (Johnston and Baker, 2024, Discussion)"
+ },
+ {
+  "id": "s12-01",
+  "topic": "S12",
+  "tag": "S12-招募漏斗",
+  "q": "In his guest lecture (17 November 2026), NHL player agent Charles-Olivier Roussel described a scouting funnel to illustrate where talent identification starts for his agency. Which of the following reproduces the funnel exactly as presented?",
+  "options": [
+   "1,000 players, 100 prospects, 30 may be NHL-caliber, 1 becomes a successful pro",
+   "1,000 players, 10 prospects, 1 may be NHL-caliber, 1 becomes a successful pro",
+   "1,000 players, 100 prospects, 10 may be NHL-caliber, 1 becomes a successful pro",
+   "100 players, 10 prospects, 1 may be NHL-caliber, 1 becomes a successful pro"
+  ],
+  "answer": 2,
+  "explain": "The slide shows four steps, each a tenfold reduction: 1,000 players, 100 prospects, 10 who may be NHL-caliber and 1 who becomes a successful pro. The number 30 belongs to a different slide, where the agency says it represents only about 30 players across all ages, so option A mixes two facts from the lecture. The 100-to-1 version drops a stage and understates how rare the final outcome is. (S12 slide 5)"
+ },
+ {
+  "id": "s12-02",
+  "topic": "S12",
+  "tag": "S12-年龄窗口",
+  "q": "A 14-year-old Quebec forward has just started to stand out in his age group. According to the age windows Roussel presented for his agency's scouting funnel, how is this player classified and why does the next window matter?",
+  "options": [
+   "He is in the 13–16 \"emerging\" window; the following 16–18 window is the \"critical projection\" period because judgements about whether he projects to the NHL must be made before the draft at 18",
+   "He is in the 16–18 \"critical projection\" window; the following 18+ window is when the agency begins to watch players for the first time",
+   "He is in the 13–16 \"critical projection\" window; the following 16–18 window is called \"emerging\" because players only begin to emerge once drafted",
+   "He is too young for any window; the agency only begins evaluating players at 16 because of the QMJHL draft"
+  ],
+  "answer": 0,
+  "explain": "Roussel's three age windows are 13–16 (emerging), 16–18 (critical projection) and 18+. A 14-year-old therefore sits in the emerging window, and the 16–18 window is where the agency must project what he will become at the professional level, which is why it is labelled critical. Options B and C swap the labels of the two windows, a typical exact-wording trap. (S12 slide 5)"
+ },
+ {
+  "id": "s12-03",
+  "topic": "S12",
+  "tag": "S12-评估维度",
+  "q": "Roussel separated what his agency evaluates \"on-ice\" from what it evaluates \"off-ice\". Which of the following is NOT listed among the on-ice evaluation criteria?",
+  "options": [
+   "Technical skills such as skating mechanics, edge control, puck skills and tempo",
+   "Tactical intelligence such as scanning, anticipation and the ability to adapt",
+   "Family values and culture, work ethic and self-drive",
+   "Physical profile, summarised as \"size DOES matter. Overall athlete ?\""
+  ],
+  "answer": 2,
+  "explain": "The on-ice list has three headings: technical skills, tactical intelligence and physical profile. Family values and culture, work ethic and self-drive, coachability, resilience and growth mindset all belong to the off-ice list, which covers psychological and environmental characteristics rather than observable play. Option D is a real on-ice entry even though its question mark signals that size is a threshold rather than the whole story. (S12 slide 5)"
+ },
+ {
+  "id": "s12-04",
+  "topic": "S12",
+  "tag": "S12-成功指标",
+  "q": "On the slide \"Success Indicators: What Predicts an NHL Player?\", Roussel grouped indicators into pro indicators (real life metrics), personality markers and contextual indicators. Which statement assigns three of his indicators to the correct categories?",
+  "options": [
+   "\"Response to adversity\" is a pro indicator and \"tempo control\" is a personality marker",
+   "\"Quality of competition\" is a personality marker and \"accountability\" is a contextual indicator",
+   "\"Adaptation across levels\" is a contextual indicator and \"multi-sport background\" is a pro indicator",
+   "\"Response to adversity\" is a personality marker, \"quality of competition\" is a contextual indicator and \"tempo control\" is a pro indicator"
+  ],
+  "answer": 3,
+  "explain": "Pro indicators are behaviours observable in real games (compete level, tempo control, decision-making speed, adaptation across levels); personality markers describe the player's attitude (always looking to improve, consistency, response to adversity, accountability, autonomy, processing coaching quickly); contextual indicators are external to the player (family values and education, quality of competition, multi-sport background, background in general). Only option D keeps each indicator in its own column; the other options move an attitude into the game-metric column or an environmental factor into the attitude column. (S12 slide 6)"
+ },
+ {
+  "id": "s12-05",
+  "topic": "S12",
+  "tag": "S12-成功指标",
+  "q": "An agency is comparing two 16-year-olds. Prospect A dominated U15 but has looked ordinary since moving up to U18; Prospect B was never the best player at U15 but has kept pace and improved after every promotion. Based on Roussel's pro indicators and the \"potential vs reality\" distinction from the 1 October scout lecture, which conclusion is most defensible?",
+  "options": [
+   "Prospect A is the safer signing because dominance at any level is the strongest real life metric of NHL potential",
+   "Prospect B is the more promising signing because \"adaptation across levels (U15 → U18 → Junior → Pro)\" is treated as a predictor of becoming an NHL player, whereas A's record reflects past reality rather than future potential",
+   "Neither can be judged before 18 because Roussel argued that projection is impossible until the NHL draft",
+   "Prospect A is more promising because early success is listed as a contextual indicator of future NHL status"
+  ],
+  "answer": 1,
+  "explain": "Roussel lists adaptation across levels as a pro indicator precisely because a trajectory that survives each promotion says more about potential than current dominance does; a U15 star who stalls at U18 shows reality at one level but weak projection. The scout lecture made the same point with potential vs reality. Option D is a trap: early success appears on the \"what destroys prospects\" slide (early success without humility), not among the contextual indicators. (S12 slides 5–7)"
+ },
+ {
+  "id": "s12-06",
+  "topic": "S12",
+  "tag": "S12-经纪公司定位",
+  "q": "Roussel's introduction slide, \"From the most selective… to the most powerful\", described how his agency was built. Which of the following statements about that description is FALSE?",
+  "options": [
+   "The agency committed to representing only about 30 players across all ages so that each one would feel like a priority",
+   "The founders described their selective approach as not just strategic but values driven, expecting families who shared their mindset to be drawn to them",
+   "The agency became \"the most powerful\" after it started delivering results and Wasserman called",
+   "The agency's founding goal was to represent the largest possible number of players in order to maximise its reach in the hockey market"
+  ],
+  "answer": 3,
+  "explain": "The slide states the opposite of option D: the one goal was to be \"the most selective in the world\", with only about 30 players. Options A, B and C each quote the slide accurately, including the sequence in which selectivity produced results, Wasserman called, and the agency moved from most selective to most powerful. The agency's own selectivity is a practitioner's version of the course assumption that talent is rare. (S12 slide 4)"
+ },
+ {
+  "id": "s12-07",
+  "topic": "S12",
+  "tag": "S12-发展计划",
+  "q": "Once a player is signed, Roussel's agency builds an Individual Development Plan. Which of the following is NOT one of the four components he listed for that plan?",
+  "options": [
+   "Technical goals set on a yearly basis",
+   "Quarterly video-occlusion testing of anticipation and decision-making",
+   "Strength and power progression",
+   "Lifestyle support covering sleep, nutrition and recovery"
+  ],
+  "answer": 1,
+  "explain": "The Individual Development Plan has four parts: technical goals (yearly), tactical habits, strength and power progression, and lifestyle support (sleep, nutrition, recovery). Video-occlusion is a research tool from Session 10 for measuring perceptual-cognitive skill; the agent never presented it as part of his development plan, so option B imports a course concept into the wrong lecture. (S12 slide 7)"
+ },
+ {
+  "id": "s12-08",
+  "topic": "S12",
+  "tag": "S12-真实案例",
+  "q": "A junior prospect's parents book his ice time, negotiate with his coaches, manage his equipment and shield him from every selection disappointment. After his first demotion he loses confidence and never recovers. Which of Roussel's real cases and which item from his \"what destroys prospects\" list best describe this pathway?",
+  "options": [
+   "Kid #1 \"Everything Given\": overprotection leading to fragility, reflecting over-management by parents / overprotection",
+   "Kid #2 \"Chip on the Shoulder\": accountability leading to resilience, reflecting a bad environment of friends and family",
+   "Kid #3 \"Mental Health Took Over\": poor support leading to mental collapse, reflecting injury mismanagement",
+   "Kid #4 \"Never Satisfied\": values and autonomy leading to relentless self-drive, reflecting lack of passion"
+  ],
+  "answer": 0,
+  "explain": "The scenario is the overprotection pathway: parents do everything for the player, so he never experiences adversity and becomes fragile, which Roussel summarised as Kid #1 \"Everything Given\" and listed as over-management by parents / overprotection among the failures. It also illustrates his claim that letting the player experience adversity is essential for mental growth. Kid #3 involves poor support, not parents who did too much, and the other two cases are success stories. (S12 slides 7–8)"
+ },
+ {
+  "id": "s12-09",
+  "topic": "S12",
+  "tag": "S12-真实案例",
+  "q": "Roussel summarised four anonymised player cases as a cause-and-outcome chain. Which case is correctly matched to the chain shown on his slide?",
+  "options": [
+   "Kid #2 \"Chip on the Shoulder\": values + autonomy → relentless self-drive",
+   "Kid #4 \"Never Satisfied\": poor support → mental collapse",
+   "Kid #2 \"Chip on the Shoulder\": accountability → resilience",
+   "Kid #1 \"Everything Given\": accountability → resilience"
+  ],
+  "answer": 2,
+  "explain": "The slide reads Kid #1 \"Everything Given\": overprotection → fragility; Kid #2 \"Chip on the Shoulder\": accountability → resilience; Kid #3 \"Mental Health Took Over\": poor support → mental collapse; Kid #4 \"Never Satisfied\": values + autonomy → relentless self-drive. Options A, B and D each attach a real chain to the wrong kid. Kid #2 is also the case closest to the underdog or sleeper mechanism discussed in Session 10. (S12 slide 8)"
+ },
+ {
+  "id": "s12-10",
+  "topic": "S12",
+  "tag": "S12-跨讲整合",
+  "q": "Roussel's funnel ends with 10 players judged \"may be NHL-caliber\" of whom only 1 \"becomes a successful pro\". Using the error terminology from Schorer et al. (2017) presented in Session 8, how should the other 9 players be described, and which error does the funnel NOT make visible?",
+  "options": [
+   "The 9 are Type-II errors (missed talent); the funnel hides Type-I errors because it never shows who was wrongly rejected",
+   "The 9 are Type-I errors (players forecast as talented who did not succeed); the funnel hides Type-II errors because it never counts players among the 1,000 who were not retained but later became pros",
+   "The 9 are not errors at all because Schorer et al. (2017) showed trained coaches are correct more than 75% of the time",
+   "The 9 are Type-I errors, and the funnel also fully displays Type-II errors because the 100 prospects who were not NHL-caliber represent missed talent"
+  ],
+  "answer": 1,
+  "explain": "In Schorer et al. (2017) a Type-I error is forecasting talent for someone who turns out to be a low achiever, which fits the 9 NHL-caliber judgements that did not become successful pros. A Type-II error is a missed talent, and the funnel as drawn only follows the players kept at each stage, so it cannot show how many of the discarded 900 or 90 later succeeded. Option C misuses the 75% figure, which was about ten-year classification accuracy in handball, not a guarantee that any individual projection is correct. (S12 slide 5; S8 slide 17)"
+ },
+ {
+  "id": "s12-11",
+  "topic": "S12",
+  "tag": "S12-跨讲整合",
+  "q": "Roussel said that when his highly selective agency called a player it genuinely believed in, the player \"would immediately understand he was special\", and the agency then builds an Individual Development Plan and lifestyle support around him. In Session 8 the instructor made a related caution about NHL first-round picks. Which option states that caution and its implication for judging the agency's talent identification?",
+  "options": [
+   "First-round picks succeed at 84% because scouts rarely err, so an agency that signs only 30 players can likewise be assumed to identify talent correctly",
+   "Koz et al. (2011) found draft round explained more than 50% of career games played, so being selected has little effect on later success",
+   "Schorer et al. (2017) showed novices predict as well as coaches, so selectivity is irrelevant to prediction accuracy",
+   "First-round picks receive more opportunities even when they perform poorly (Farah & Baker, 2021), so part of their success is produced by the selection itself; likewise, extra resources given to signed players make it hard to separate correct identification from a self-fulfilling prophecy"
+  ],
+  "answer": 3,
+  "explain": "Session 8 noted that although 84.0% of first-round picks played at least one season, teams give high picks more chances regardless of performance (Farah & Baker, 2021), so the hit rate is partly manufactured by the investment. The agency's model, in which being chosen itself signals that the player is special and triggers concentrated support, raises the same evaluation problem: later success cannot be cleanly attributed to the initial judgement. Option B inverts Koz et al. (2011), who found draft round explained less than 17% of variance. (S12 slides 4 and 7; S8 slides 5 and 16)"
+ },
+ {
+  "id": "s12-12",
+  "topic": "S12",
+  "tag": "S12-跨讲整合",
+  "q": "Roussel's on-ice criteria include \"Physical profile: size DOES matter\", and his agency begins following players in the 13–16 \"emerging\" window. A student argues that this combination is harmless because size is a genuine requirement in the NHL. Drawing on Sessions 8 and 11, why is the student's reasoning incomplete?",
+  "options": [
+   "Between 13 and 16, differences in size largely reflect biological maturation and relative age rather than adult potential, so weighting size heavily in that window risks a maturity selection bias and Type-II errors on late maturers; Session 8 therefore suggested delaying (de)selection or correcting for biological age",
+   "Size is irrelevant to hockey at every level, so any reference to physical profile is a halo effect",
+   "The student is correct; Session 11 showed that the maturity selection bias has no empirical support in team sports",
+   "Weighting size at 13–16 produces Type-I errors only, because early maturers always fail to reach the NHL"
+  ],
+  "answer": 0,
+  "explain": "Hockey does have an anthropometrical threshold, and Roussel's own question mark (\"Overall athlete ?\") shows he treats size as a threshold rather than the whole picture; the problem is timing. At 13–16 size is confounded with maturation and relative age, which Session 11 identified as empirically supported selection biases, and Session 8 warned that deselecting on such traits before puberty misses late maturers (Type-II errors), hence proposals to delay deselection or use bio-banding. Option D is wrong because early maturers do not always fail; the risk is systematic, not absolute. (S12 slide 5; S8 slide 33; S11 maturation slides)"
+ },
+ {
+  "id": "s8-01",
+  "topic": "S8",
+  "tag": "S8-预测命中率",
+  "q": "Using the NHL draft data presented in Session 8 (2324 players drafted between 2007 and 2017), which of the following statements is FALSE?",
+  "options": [
+   "48.4% of all drafted players never played a single NHL game.",
+   "Using 82 games as the success criterion, 33.8% of all drafted players played at least a full season.",
+   "Among first-round picks, 84.0% played at least 82 games, a figure that may be inflated because first-rounders receive more opportunities even when they underperform.",
+   "Among first-round picks, 48.4% never played a game, which is why the instructor concluded that scouts are wrong roughly half of the time."
+  ],
+  "answer": 3,
+  "explain": "The 48.4% figure refers to ALL drafted players who never played a game, not to first-rounders; first-rounders reached the 82-game criterion 84.0% of the time. The instructor explicitly rejected the naive reading that scouts are wrong half the time, arguing that the numbers must be read relative to expectations. Options A to C reproduce the slide figures with the correct denominators. (S8 slides 3-5)"
+ },
+ {
+  "id": "s8-02",
+  "topic": "S8",
+  "tag": "S8-基准率推理",
+  "q": "A professional basketball league drafts 120 players per year. Across the league there are 450 roster spots, but only about 36 spots open up each year through retirement and contract termination. Records show that 40% of drafted players eventually play a full season. Following the reasoning the instructor used for the NHL, what is the most defensible conclusion?",
+  "options": [
+   "Since 120 draftees compete for 450 spots, all of them should make it, so a 40% success rate shows the scouts are performing poorly.",
+   "Roughly 30% of draftees could be expected to find a job given the openings, so a 40% success rate (a ratio of about 1.3) suggests the scouts add value.",
+   "Scouts are wrong 60% of the time, so the league should abandon the draft and rely on free agency.",
+   "The 40% figure cannot be interpreted until first-round picks are analysed separately."
+  ],
+  "answer": 1,
+  "explain": "The instructor's logic is that only newly vacated spots are available each year, so the expected (base-rate) success is openings divided by draftees: 36/120 = 30%. An observed 40% is about 1.3 times that expectation, paralleling the NHL calculation of 33.8/24.2 ≈ 1.4. Option A repeats the error of comparing draftees to total roster spots, which the instructor dismissed because not everyone retires or is released every year. (S8 slides 6-7)"
+ },
+ {
+  "id": "s8-03",
+  "topic": "S8",
+  "tag": "S8-赛艇学院",
+  "q": "Which of the following statements about the GB Performance Development Academy (British Rowing) presented in Session 8 is FALSE?",
+  "options": [
+   "It was established in 2001, notably in prevision of the 2012 London Olympic Games, and comprises six academies across the U.K.",
+   "Entry requires a minimum height of 178 cm (5'10\") for females aged 14-22 and 188 cm (6'2\") for males aged 14-20, with no prior rowing experience needed.",
+   "Applicants are measured on height, arm span and weight, sport history, an incremental endurance test (65 rpm for one minute, +5 rpm every minute) and work (3 max reps of leg press, arm press and arm pull).",
+   "Recruitment relies on scouts observing rowers in regional regattas before inviting them to anthropometric testing."
+  ],
+  "answer": 3,
+  "explain": "The academy system was presented precisely as a context in which scouts are not (or little) involved: entry is based on published anthropometric thresholds and open recruitment, not on scouts watching competitions. Options A to C restate the slide details accurately, including the training load tailored by age (4x/week at 14 to 12x/week at 18). The distractor is tempting because the NHL example that preceded it was scout-driven. (S8 slides 8-12)"
+ },
+ {
+  "id": "s8-04",
+  "topic": "S8",
+  "tag": "S8-赛艇学院",
+  "q": "Across London 2012 and Rio 2016, rowers who came through the GB academies made up 14.9% of the U.K. rowing team but won 24.6% of the medals and 56.3% of the gold medals. Which conclusion did the instructor draw from these figures, and how does it connect to the earlier NHL example?",
+  "options": [
+   "Both examples show that, judged relative to expectations, talent identification adds value: academy rowers are over-represented among medallists just as drafted NHL players find jobs at about 1.4 times the base rate.",
+   "Both examples show that talent identification programs waste resources because most entrants do not make it past the first year.",
+   "The rowing example contradicts the NHL example, because anthropometric screening works whereas scouts do not.",
+   "The rowing figures show that the coach's eye is more valid than objective testing in individual sports."
+  ],
+  "answer": 0,
+  "explain": "Both cases carry the same message, 'mistakes happen in talent identification, but scouts and other programs are not so bad', and both depend on reading outcomes relative to a baseline (share of rowers, or available roster spots). The high first-year attrition at the academies was raised as a possible objection ('Wasted resources?') and then answered by the medal data. Option C misreads the two cases as opposed, and option D inverts the rowing context, which involved almost no coach's eye at all. (S8 slides 7, 12, 14)"
+ },
+ {
+  "id": "s8-05",
+  "topic": "S8",
+  "tag": "S8-文献归属",
+  "q": "Which author-finding pairing from Session 8 is correctly matched?",
+  "options": [
+   "Koz et al. (2011): trained coaches can predict with more than 75% accuracy who will make it ten years later, but a predictive model outperforms them.",
+   "Schorer et al. (2017): across the NFL, NHL, NBA and MLB, draft round explained less than 17% of the variance in career games played for players drafted between 1980 and 1989.",
+   "Parent-Harvey et al. (2014): NHL careers begin on average at 20.6 years (±2.1), so recent drafts should not be used to evaluate scouts.",
+   "Farah and Baker (2021): coaches rank their players consistently using the subjective talent criteria they claim to use."
+  ],
+  "answer": 2,
+  "explain": "Parent-Harvey et al. (2014) supplied the career-start age that justified restricting the NHL analysis to 2007-2017 drafts. Options A and B swap the Koz et al. (2011) macro-level draft-round finding with the Schorer et al. (2017) coach-forecast finding, and option D attributes the Jokuschies et al. (2017) result to Farah and Baker (2021), whose actual contribution was that first-rounders receive more opportunities even when they underperform. (S8 slides 3, 5, 16-17, 26)"
+ },
+ {
+  "id": "s8-06",
+  "topic": "S8",
+  "tag": "S8-文献归属",
+  "q": "In Schorer et al. (2017), a regional handball coach forecasts a 14-year-old as 'non-talent'; ten years later the player is a high achiever. A student says this error shows coaches are no better than guessing. Which statement correctly describes both the error and the study's overall findings?",
+  "options": [
+   "This is a Type-I error; the study found trained coaches classified fewer than 50% of cases correctly, which supports the student.",
+   "This is a Type-II error; the study found trained coaches classified more than 75% of cases correctly, but novices and laypersons did about as well and a predictive model based on motor tests outperformed everyone.",
+   "This is a Type-II error; the study found trained coaches were clearly superior to novices and laypersons, and no statistical model matched them.",
+   "This is a Type-I error; the study found that national coaches outperformed the predictive model but regional coaches did not."
+  ],
+  "answer": 1,
+  "explain": "Forecasting non-talent for a player who becomes a high achiever is a Type-II error (missed talent); a Type-I error is forecasting talent for a future low achiever. Schorer et al. (2017) showed trained coaches exceeding 75% correct classification, but 'novices and laypersons too', and all groups were outperformed by the motor-test model. Option C overstates the benefit of coaching experience, which the study found to be smaller than expected. (S8 slide 17)"
+ },
+ {
+  "id": "s8-07",
+  "topic": "S8",
+  "tag": "S8-教练之眼",
+  "q": "A student claims that Jokuschies et al. (2017) demonstrated the validity of the coach's eye because the same coaches gave similar criterion ratings at t3 and t4, eight to fourteen weeks apart. Why is this claim imprecise?",
+  "options": [
+   "Repeated ratings over time are evidence of reliability; validity was shown separately by the negative correlations (r = -.57 to -.81) between coaches' initial potential rankings and their later criterion-based ratings, indicating they actually use the criteria they claim to use.",
+   "The study only measured validity, not reliability, because coaches were interviewed only once.",
+   "The correlations between t3 and t4 were negative, which shows the coaches contradicted themselves and the coach's eye is invalid.",
+   "Jokuschies et al. (2017) studied motor tests rather than coaches, so the claim refers to the wrong study."
+  ],
+  "answer": 0,
+  "explain": "Test-retest agreement between t3 and t4 (correlations roughly .5 to .85) addresses reliability, the consistency of the judgement. Validity was established by relating the t1 overall ranking (1 = best) to the t3 criterion ratings (higher = better), which is why the coefficients are negative; the negative sign reflects opposite scale directions, not contradiction. Both components together support the instructor's point that 'they actually use the criteria they claim to use when ranking their players, consistently even'. (S8 slide 26)"
+ },
+ {
+  "id": "s8-08",
+  "topic": "S8",
+  "tag": "S8-改进而非取代",
+  "q": "Sieghartsleitner et al. (2019) tested 117 soccer players at 13 years of age to predict professional status at 18 (20 played pro or national team; 97 played 4th league or lower). Which ordering of Nagelkerke R² values is correct AND supports the lecture's conclusion 'we can probably improve, but not replace'?",
+  "options": [
+   "Motor performance model .31 > coaches' eye model .14; the multidimensional objective model .55 was best.",
+   "Coaches' eye model .55 alone was best, so objective tests added nothing.",
+   "Coaches' eye model .31 > motor performance model .14; combining coaches with motor tests gave .45 and the holistic model gave .55, the best fit.",
+   "All five models fell below .17, consistent with Koz et al. (2011)."
+  ],
+  "answer": 2,
+  "explain": "Coaches on their own (.31) outperformed general motor tests (.14) and were nearly as good as the multidimensional objective model (.33), but the models that combined coaches with objective measures (.45 and .55) fit best, which is the basis for 'improve, but not replace'. Option A reverses the coach and motor values, and option D imports the Koz et al. (2011) threshold, which concerned draft round and career games, not this study. (S8 slide 28)"
+ },
+ {
+  "id": "s8-09",
+  "topic": "S8",
+  "tag": "S8-TID挑战",
+  "q": "Session 8 listed several challenges that explain why talent identification mistakes still happen even though predictors are 'not so bad'. Which of the following was NOT presented as one of these challenges?",
+  "options": [
+   "Lack of time and financial resources to assess everyone, as reported by scouts (Guenter et al., 2018), although regional scouts in fact have limited travel and the real issue is that marginal, atypical players receive less attention.",
+   "Depending on the system there is no second chance: scouts 'play' one game per year, and players obtained later through trades or free agency have a changed market value.",
+   "Sport performance is multidimensional, non-linear and complex, which makes predicting future performance even harder.",
+   "Coaches lack formal criteria and rank players at random, so their judgements cannot be studied scientifically."
+  ],
+  "answer": 3,
+  "explain": "The five challenges were limited resources, no second chance, the complexity of sport performance, scouts' cognitive biases, and incomplete assessment methods (heavy on physical/technical/anthropometric measures, with only 30 minutes each for cognitive and psychological skills). Option D contradicts the lecture: Jokuschies et al. (2017) showed coaches use identifiable criteria consistently, which is why the question became how to improve rather than replace the coach's eye. (S8 slides 19-23, 26-27)"
+ },
+ {
+  "id": "s8-10",
+  "topic": "S8",
+  "tag": "S8-教练之眼",
+  "q": "According to Lath et al. (2021), as presented in Session 8, the coach's eye is characterised by four attributes, and athletes must be good at what is considered important in their sport to attract it. Which attribute below does NOT belong to this description?",
+  "options": [
+   "Intuitive",
+   "Subjective",
+   "Actuarial",
+   "Holistic"
+  ],
+  "answer": 2,
+  "explain": "Lath et al. (2021) describe the coach's eye as intuitive, subjective, experience-based and holistic. 'Actuarial' is the opposite approach, the statistical combination of a small number of criteria (max 7) proposed by Peringa et al. (2025) as a way to help scouts; it is the method recommended to complement the coach's eye, not a property of it. (S8 slides 25, 32)"
+ },
+ {
+  "id": "s8-11",
+  "topic": "S8",
+  "tag": "S8-减少认知偏差",
+  "q": "A U15 soccer federation wants to reduce the relative age effect in its scouts' ratings. One director proposes printing each player's date of birth on the scouting sheet; another proposes assigning shirt numbers in order of age so that the youngest player in the cohort wears the highest number. Based on Mann et al. (2017), which option is better supported and why?",
+  "options": [
+   "Printing dates of birth, because explicit information removed the selection bias (d = 1.44) whereas shirt numbering had no significant effect (d = .21).",
+   "Both are equally effective, since each reduced the selection bias to approximately zero.",
+   "Neither, because Mann et al. (2017) found the bias persisted under all three conditions.",
+   "Age-ordered shirt numbering, because it reduced the selection bias to approximately zero (d = 1.44 versus the no-age group), whereas providing dates of birth did not significantly reduce it (d = .21)."
+  ],
+  "answer": 3,
+  "explain": "Mann et al. (2017) compared a no-age group, a date-of-birth group and an age-ordered shirt-numbering group; only the shirt-numbering condition eliminated the bias (d = 1.44 versus no-age, d = 1.13 versus date-of-birth), while date of birth alone gave a non-significant d = .21. Information that must be actively processed is easily ignored, whereas embedding age in a cue scouts already attend to corrects the bias automatically. Option A swaps the effect sizes between the two interventions. (S8 slide 36)"
+ },
+ {
+  "id": "s8-12",
+  "topic": "S8",
+  "tag": "S8-精算式组合",
+  "q": "In the Brunswik lens model analysis of soccer scouts by Peringa et al. (2025), the scouts' own accuracy index was r_a = .62, the accuracy of a linear model of the scouts was r_m = .68, the matching index was G = .88, and unmodelled knowledge was C = -.04. Which interpretation is correct?",
+  "options": [
+   "Scouts weight the cues very differently from the environment (low matching), which is why the model of the scout is less accurate than the scouts themselves.",
+   "A model that applies the scouts' own cue weights consistently is more accurate than the scouts, because the scouts' weighting structure matches the environment well (G = .88) and the scouts contribute almost no valid information beyond the linear model (C ≈ 0); their inconsistency, not their criteria, limits accuracy.",
+   "Scouts possess substantial intuitive knowledge not captured by the model (C = -.04), which explains why they outperform the model.",
+   "The results show that sprinting speed is the cue most valued by both the market and the scouts."
+  ],
+  "answer": 1,
+  "explain": "The modelled scout (r_m = .68) beating the real scout (r_a = .62) is the classic actuarial-versus-clinical finding: fixing the weights removes noise. The high matching index shows the scouts' weights are appropriate, and the near-zero unmodelled knowledge shows there is little intuition beyond the linear combination. On the slide, market value weighted Tackles most heavily (44%) and scouts weighted Game Insight most (35%), so option D is also wrong. (S8 slide 32)"
+ },
+ {
+  "id": "s8-13",
+  "topic": "S8",
+  "tag": "S8-GameSense",
+  "q": "Which description of the sample in Fortin-Guichard et al. (2025), 'Beyond the trained eye', is correct?",
+  "options": [
+   "Forty male youth ice-hockey players (mean age 16.0 years) from three teams competing at the highest national level for their age, comprising 14 defensemen and 26 forwards, tested early in the season.",
+   "One hundred and seventeen male soccer players tested at 13 years of age and followed up at 18 to determine professional status.",
+   "Forty mixed-sex ice-hockey players from one Major Junior team, tested at the end of the season after scout ratings were finalised.",
+   "Eighty-six NHL draft prospects evaluated by five scouts and two coaches during the draft combine."
+  ],
+  "answer": 0,
+  "explain": "The study recruited 40 highly trained male youth players (M18 AAA level in the lecture's terms; Mage = 16.0, range 14.9-17.4) from three teams, with 14 defensemen and 26 forwards, who had played organised hockey for about 10.5 years; testing ran from October to December. Option B describes Sieghartsleitner et al. (2019), the other 'improve, but not replace' study in Session 8, and option D confuses the number of predictors (78) with a sample. (S8 slide 29; reading Methods)"
+ },
+ {
+  "id": "s8-14",
+  "topic": "S8",
+  "tag": "S8-GameSense",
+  "q": "In 'Beyond the trained eye', the six sets of predictors were ordered from least to most ecological (representative). Which ordering matches the one presented in Session 8?",
+  "options": [
+   "Socio-demographic < Neuropsychological battery < NeuroTracker < Temporal occlusion < Virtual reality < Small-sided games",
+   "Small-sided games < Virtual reality < Temporal occlusion < NeuroTracker < Neuropsychological battery < Socio-demographic",
+   "Socio-demographic < NeuroTracker < Neuropsychological battery < Virtual reality < Temporal occlusion < Small-sided games",
+   "Neuropsychological battery < Socio-demographic < Temporal occlusion < NeuroTracker < Small-sided games < Virtual reality"
+  ],
+  "answer": 0,
+  "explain": "Following the Hadlow et al. (2018) representativeness framework (perceptual function, stimuli, perception-action coupling), generic computer tasks (Creyos CBS battery) sit lowest, 3D-MOT NeuroTracker and video-based temporal occlusion are intermediate because they use verbal responses, VR SenseArena adds a real stick and natural movement, and 3v3 small-sided games on ice are most representative. Option B is the exact reverse. (S8 slide 29; reading Table 1)"
+ },
+ {
+  "id": "s8-15",
+  "topic": "S8",
+  "tag": "S8-GameSense",
+  "q": "Which statement about how in-match perceptual-cognitive skill ('Hockey sense') was measured as the criterion variable in 'Beyond the trained eye' is correct?",
+  "options": [
+   "Two NHL scouts watching the 3v3 small-sided games ranked the players live, and these rankings served as the criterion because of their excellent reliability.",
+   "Each team's coaches (2-3 per team) ranked their own players from 1st to 18th on a definition written with a 30-year head scout; inter-coach agreement was high (ICC ≥ .90) and the averaged ranking served as the criterion.",
+   "Five Major Junior scouts rated players on a 1-5 scale after a full season of weekly observation, and this rating was the criterion variable.",
+   "Players ranked themselves and their teammates using the Team Sport Assessment Procedure."
+  ],
+  "answer": 1,
+  "explain": "The dependent variable was the average of the coaches' rankings, justified by very high inter-coach agreement. The Major Junior scout ratings (ICC = .93) were a predictor, in fact the strongest one, not the criterion. The two NHL scouts' live rankings during the 3v3 games showed poor intra- (ICC .30-.69) and inter-rater (ICC .05-.38) reliability and were not among the best predictors, so option A is wrong on both counts. (reading Methods)"
+ },
+ {
+  "id": "s8-16",
+  "topic": "S8",
+  "tag": "S8-GameSense",
+  "q": "The Session 8 slide summarising Fortin-Guichard et al. (2025) frames three hierarchical regression models as three scout scenarios. Which statement about these models is FALSE?",
+  "options": [
+   "'I've never seen these players play': laboratory and VR measures only (Odd One Out² .16 + VR player tracking .17) reached Adj R² = .33, with NeuroTracker not entering the model.",
+   "'I've only seen them play once': adding small-sided game data (log received passes per minute) to the laboratory measures raised Adj R² to .54.",
+   "'Can this add to my weekly observations?': scout ratings alone explained .45, and objective on- and off-ice measures added about .25 more for a total Adj R² of .70.",
+   "In the full model, NeuroTracker was the strongest objective predictor after the scout ratings, contributing ΔR² = .24."
+  ],
+  "answer": 3,
+  "explain": "NeuroTracker (3D-MOT) correlated near zero with coach rankings (r ≈ -.01 to -.08) and did not enter any of the three hierarchical models; the .24 increment belongs to received passes per minute in the laboratory-plus-small-sided-games model. Options A to C reproduce the slide's three scenarios correctly (.33, .54, .70). The slide's bottom line is that on- and off-ice tests can help scouts measure Hockey IQ 'but we cannot replace them'. (S8 slide 30; reading Table 3)"
+ },
+ {
+  "id": "s8-17",
+  "topic": "S8",
+  "tag": "S8-GameSense",
+  "q": "In 'Beyond the trained eye', the Odd One Out task from the domain-general CBS battery was the least representative task yet ranked third among predictors of coach rankings. Which statement correctly describes this finding and its interpretation?",
+  "options": [
+   "The relationship was linear and positive: the better the deductive reasoning, the better the Hockey sense, supporting the view that general intelligence drives game sense.",
+   "The relationship was null, which is why the authors concluded that domain-general cognition is irrelevant to game sense.",
+   "The relationship was quadratic (R² = .22), with average deductive reasoning most favourable; players with very low scores may be cognitively inflexible, while players with very high scores may see options when or where there are none.",
+   "The relationship was linear and negative, showing that strong reasoning interferes with fast on-ice decisions."
+  ],
+  "answer": 2,
+  "explain": "Curvilinear regressions identified a quadratic (inverted-U) link between Odd One Out and coach rankings, which is why the term entered the hierarchical models as 'Odd One Out²'. This partially challenges the representativeness framework, since a generic neuropsychological task outperformed temporal occlusion and NeuroTracker, both of which lack a sport-specific motor response. Options A and D each describe a linear pattern the data did not show. (reading Table 4 and Discussion)"
+ },
+ {
+  "id": "s8-18",
+  "topic": "S8",
+  "tag": "S8-GameSense",
+  "q": "A Major Junior scout argues that because received passes per minute in 3v3 games predicted coaches' Hockey sense rankings (r = -.39), it must reflect reputation, since teammates pass to players they already know are good. Based on 'Beyond the trained eye', which response is best?",
+  "options": [
+   "The scout is right, which is why the authors recommended replacing scouts with small-sided game statistics.",
+   "The scout is right, and this explains why the two NHL scouts' live rankings of the 3v3 games were the strongest predictor in the study.",
+   "Reputation is unlikely because teams were randomised for each of the ten games; received passes more plausibly reflects the ability to make oneself available, lose a marker and use space without the puck, which is part of the authors' empirical definition of game sense.",
+   "Received passes was discarded from all models because it correlated too highly with the scout ratings."
+  ],
+  "answer": 2,
+  "explain": "Because players were re-assigned to teams randomly in each 3v3 game, a reputation effect is implausible; the authors interpret received passes as off-puck availability and spatial awareness, while acknowledging coaches might partly confound involvement with game sense. The predictor stayed in the models (ΔR² .24 without scouts, .08 with scouts). The study's conclusion was 'improve, but not replace': scouts identify good in-match perceptual-cognitive skill, and objective measures add to rather than supersede them. (reading Results and Discussion)"
+ },
+ {
+  "id": "s9-01",
+  "topic": "S9",
+  "tag": "S9-刻意练习元分析",
+  "q": "Macnamara, Hambrick and Oswald (2014) described their study as the first formal meta-analysis of the relationship between deliberate practice and performance. Which of the following correctly describes the scope of the data they analysed?",
+  "options": [
+   "88 studies, 111 independent samples and 157 effect sizes (total N = 11,135) spanning music, games, sports, education and professions",
+   "157 studies and 88 effect sizes drawn exclusively from music and chess, the two domains Ericsson originally studied",
+   "88 studies in which participants were randomly assigned to different amounts of structured training over 20 weeks",
+   "11,135 studies screened through PRISMA, of which 157 met the criterion of including a sport sample"
+  ],
+  "answer": 0,
+  "explain": "The PRISMA flow went from 9,331 records to 88 studies containing 111 independent samples and 157 effect sizes, with 11,135 participants across all five major domains. The meta-analysis only included individual-differences studies that measured accumulated deliberate practice; studies that experimentally manipulated training were excluded, so the third option describes a design the authors deliberately left out. The other options swap the numbers for studies and effect sizes or restrict the domains incorrectly. (Macnamara et al., 2014, Fig. 1 and Table 1)"
+ },
+ {
+  "id": "s9-02",
+  "topic": "S9",
+  "tag": "S9-刻意练习元分析",
+  "q": "In Macnamara et al. (2014), deliberate practice was measured in three ways: retrospective questionnaire, retrospective interview and log. Which method did the authors presume to be the most valid, and what did it reveal about the deliberate practice–performance relationship?",
+  "options": [
+   "Retrospective interview was presumed most valid and produced the largest effect, explaining about 20% of performance variance",
+   "Retrospective questionnaire was presumed most valid because it was used in the most samples, and it explained about 12% of variance",
+   "Log methods were presumed most valid because people do not have perfect memory for the past, yet they produced the smallest effect, explaining about 5% of variance",
+   "Log methods were presumed least valid because only elite performers keep practice diaries, so their 5% estimate was discarded"
+  ],
+  "answer": 2,
+  "explain": "Logs (diaries or real-time computer records) do not depend on memory, so the authors presumed they yield more accurate estimates; the fact that log studies gave the smallest effect (r = .22, about 5%) led them to argue that retrospective methods probably inflate the apparent importance of deliberate practice and the true relationship may be weaker than the overall meta-analytic average. Interview studies did show the largest effect (about 20%), but that is a methodological moderator result, not a validity claim. The log estimate was reported, not discarded. (Macnamara et al., 2014, DP measurement moderator)"
+ },
+ {
+  "id": "s9-03",
+  "topic": "S9",
+  "tag": "S9-刻意练习元分析",
+  "q": "Which of the following statements about how the sports domain was handled in Macnamara et al. (2014) is FALSE?",
+  "options": [
+   "Sports contributed 60 effect sizes from 2,633 participants, more effect sizes than any domain except education",
+   "Ballet studies were classified within the sports domain",
+   "A supplementary model excluded 38 team-sport effect sizes because an individual's performance in a team sport is not independent of the team's performance",
+   "Sports was the domain with the fewest effect sizes, which is why the authors cautioned that the sports estimate was unstable"
+  ],
+  "answer": 3,
+  "explain": "Table 1 lists sports with 60 effect sizes and 2,633 participants; the domain with the fewest effect sizes was professions (7 effect sizes, 321 participants), not sports. Ballet was coded as a sport, and the team-sport exclusion (citing Hutchinson, Sachs-Ericsson and Ericsson, 2013) was one of three supplementary models that left the conclusions unchanged. The tempting distractor reuses real features of the paper but attaches the 'fewest effect sizes' problem to the wrong domain. (Macnamara et al., 2014, Table 1 and Note 1)"
+ },
+ {
+  "id": "s9-04",
+  "topic": "S9",
+  "tag": "S9-刻意练习元分析",
+  "q": "According to the original 2014 results of Macnamara, Hambrick and Oswald, accumulated deliberate practice explained approximately what percentage of the variance in sports performance?",
+  "options": [
+   "26%, the highest of the five domains",
+   "18%, leaving roughly 82% of sports performance variance unexplained by deliberate practice",
+   "12%, identical to the overall meta-analytic estimate across all domains",
+   "4%, barely above the value found for professions"
+  ],
+  "answer": 1,
+  "explain": "The domain moderator gave games 26% (r = .51), music 21% (r = .46), sports 18% (r = .42), education 4% (r = .21) and professions under 1% (not significant). The 26% figure belongs to games, 12% is the overall estimate (r = .35), and 4% is education; the exam habitually swaps these real numbers across domains, so the ordering games > music > sports > education > professions should be memorised. (Macnamara et al., 2014, Fig. 3; S9 slide 6 notes)"
+ },
+ {
+  "id": "s9-05",
+  "topic": "S9",
+  "tag": "S9-刻意练习元分析",
+  "q": "A kinesiology student compares the deliberate practice–performance correlations she expects to find for three activities: distance running, fencing and handling an aviation emergency. Based on the predictability-of-task-environment moderator reported by Macnamara et al. (2014), which ranking and explanation is correct?",
+  "options": [
+   "Aviation emergency > fencing > running, because unpredictable tasks require far more practice to master",
+   "All three should be equal, because predictability was tested and found not to be a significant moderator",
+   "Running > fencing > aviation emergency, because in highly predictable environments practised automatic responses can be reused directly, so deliberate practice explained 24% versus 12% and 4% of variance",
+   "Fencing > running > aviation emergency, because moderately predictable tasks combine the benefits of structure and adaptation"
+  ],
+  "answer": 2,
+  "explain": "Running was the paper's example of a high-predictability task, fencing of moderate predictability and an aviation emergency of low predictability; deliberate practice explained 24%, 12% and 4% of variance respectively (Q(1) = 20.49, p < .001). The mechanism is that stable environments allow trained responses to transfer directly, whereas changing environments place more weight on real-time adaptation and other abilities. The first option reverses the direction and the second denies a significant moderator. (Macnamara et al., 2014, predictability moderator)"
+ },
+ {
+  "id": "s9-06",
+  "topic": "S9",
+  "tag": "S9-刻意练习元分析",
+  "q": "A student claims that because Macnamara et al. (2014) found 88% of performance variance unexplained by deliberate practice, the meta-analysis proves Galton (1869) was right that experts are 'born'. Why is this claim wrong?",
+  "options": [
+   "The authors concluded that deliberate practice is 'important, but not as important as has been argued'; the unexplained variance includes starting age, general intelligence and working memory capacity as well as other environmental and chance factors, not genetics alone",
+   "The 88% figure was an artefact of publication bias, which the trim-and-fill analysis showed had suppressed many large effects",
+   "The meta-analysis found that solitary deliberate practice explained almost all of the remaining variance once it was analysed separately",
+   "After correcting for measurement unreliability, deliberate practice explained more than half of the reliable variance, so the 'born' view was rejected outright"
+  ],
+  "answer": 0,
+  "explain": "The paper rejects Ericsson's strong claim that individual differences in performance are 'largely accounted for' by deliberate practice, but it does not endorse the opposite extreme: r = .35 is described as unquestionably important, and the candidates for the remaining variance (starting age independent of practice hours, general intelligence, working memory capacity per Meinz and Hambrick, 2010) include heritable and non-heritable factors. Publication bias was found to be absent, solitary practice was not a stronger predictor than practice with others, and the reliability-corrected estimate was 19%, still leaving about 81% unexplained. (Macnamara et al., 2014, Discussion)"
+ },
+ {
+  "id": "s9-07",
+  "topic": "S9",
+  "tag": "S9-刻意练习元分析",
+  "q": "Macnamara et al. (2014) reviewed earlier critiques of Ericsson's deliberate-practice framework. Which author is correctly matched to the argument attributed to them in the paper?",
+  "options": [
+   "Gobet and Campitelli (2007): deliberate practice explains only about one third of the reliable variance in chess and music performance",
+   "Sternberg (1996): deliberate practice may be correlated with success because it is a proxy for ability, since we stop doing what we do not do well and feel unrewarded for",
+   "Hambrick et al. (2014): master-level chess players varied in accumulated deliberate practice from slightly more than 3,000 hours to more than 23,000 hours",
+   "Watson (1930): innate ability limits the ultimate level of performance a person can achieve, even though training is necessary"
+  ],
+  "answer": 1,
+  "explain": "Sternberg's critique is the reverse-causation or selection argument that ability drives persistence in practice. The other options swap claims between authors: the 3,000 to 23,000 hour range in chess masters comes from Gobet and Campitelli (2007), the 'about one third of reliable variance' re-analysis is Hambrick et al. (2014), and the claim that innate ability limits ultimate performance is the Galton (1869) 'born' position, whereas Watson (1930) argued that more intensive practice is the most reasonable explanation for success and even genius. (Macnamara et al., 2014, Introduction)"
+ },
+ {
+  "id": "s9-08",
+  "topic": "S9",
+  "tag": "S9-理论框架",
+  "q": "A talent-development analyst sorts the following factors using Baker and Horton's (2004) framework: amount of training, genetics, psychological characteristics, place of birth, relative age and family support. Which group correctly contains ONLY secondary influences?",
+  "options": [
+   "Genetics, place of birth and relative age, because none can be changed by the athlete",
+   "Amount of training, psychological characteristics and family support, because all depend on the athlete's household",
+   "Genetics and psychological characteristics, because they constrain how much training can achieve",
+   "Place of birth, relative age and family support, because they constrain the influence of the primary factors without directly producing performance"
+  ],
+  "answer": 3,
+  "explain": "Baker and Horton define primary influences as factors that directly influence performance or skill acquisition and are under the athlete's control, intentionally or unintentionally: training, genetics and psychology. Secondary influences 'constrain' the effect of the primary factors and include contextual variables (place of birth, relative age) and socio-cultural variables (access to resources, family support). The tempting error is to treat genetics as secondary because it cannot be changed, but the slide places it among the primary influences. (S9 slide 7)"
+ },
+ {
+  "id": "s9-09",
+  "topic": "S9",
+  "tag": "S9-国家投入",
+  "q": "The lecture used Australia and Great Britain as evidence that national investment ('nurture' at the government level) can change elite sporting output. Which of the following statements about these cases is FALSE?",
+  "options": [
+   "At the 1976 Montreal Olympics Australia won 4 bronze medals and 1 silver but no gold medals",
+   "The Australian Institute of Sport, established in Canberra after a decision by Prime Minister Malcolm Fraser, commenced in 1981",
+   "Great Britain's low point was the 1996 Atlanta Games, with a single gold medal, before medal totals rose to around 65 in 2012",
+   "The Australian Institute of Sport was established in Melbourne immediately after the 1956 home Olympics to protect Australia's medal lead"
+  ],
+  "answer": 3,
+  "explain": "The AIS was a reaction to failure, not success: the 1976 Montreal result of 4 bronze, 1 silver and no gold led Malcolm Fraser to create the Institute in Canberra, which commenced in 1981 as a sporting campus with facilities, housing and dining, education resources, and sports science and medicine. The British curve shows the same pattern, with the 1996 Atlanta trough (1 gold, about 15 medals) followed by UK Sport investment and about 65 medals in 2012. The false option reuses the real 1956 Melbourne data point but attaches the wrong city, year and motive. (S9 slides 8, 10, 11)"
+ },
+ {
+  "id": "s9-10",
+  "topic": "S9",
+  "tag": "S9-国家投入",
+  "q": "A sports minister cites De Bosscher and Shibli's (2021) Tokyo 2020 evaluation and argues that because expenditure and medals are strongly related, raising the national elite-sport budget by 20% between two Games will reliably produce a proportional rise in medal share. Which response best reflects the two figures shown in the lecture?",
+  "options": [
+   "The minister is correct: both the level of spending and the change in spending predicted medals with R² close to 0.80",
+   "The minister is wrong because the report found no relationship at all between national expenditure and medals won",
+   "The level of expenditure and medals won correlated strongly (R² of about 0.80), but the percentage change in funding 2016–2020 explained only about 14% of the variance in change in medal share, with countries such as Portugal and Sweden far from the trend line",
+   "The relationship held only for the host nation Japan, which spent the most and won the most medals"
+  ],
+  "answer": 2,
+  "explain": "The first scatterplot of 14 nations gave y = 3E-07x − 1.29 with R² = 0.80 for absolute expenditure versus medals; the second plot of change in funding versus change in medal share gave R² = 0.14, with Portugal gaining about 260% medal share on a 20% funding increase while Sweden lost share despite a 17% increase. Spending more is associated with winning more, but marginal increases do not convert quickly or linearly into medals. Japan spent the most but the United Kingdom won the most medals. (S9 slides 12–13)"
+ },
+ {
+  "id": "s9-11",
+  "topic": "S9",
+  "tag": "S9-出生地效应",
+  "q": "According to Côté et al. (2006), what is the key population-versus-athlete finding that defines the city-level birthplace effect in the United States?",
+  "options": [
+   "Cities of 50,000 to 499,999 inhabitants contain about 20% of the U.S. population but produce about 45% of professional athletes in the NHL, NBA, MLB and PGA",
+   "Cities of 50,000 to 499,999 inhabitants contain about 45% of the U.S. population but produce only about 20% of professional athletes",
+   "Cities of more than 5,000,000 inhabitants show odds ratios well above 1 in all four leagues because of their superior coaching",
+   "Towns of fewer than 50,000 inhabitants produce almost no professional athletes because they lack basic infrastructure"
+  ],
+  "answer": 0,
+  "explain": "The red box on the slide states that roughly 20% of the U.S. population (males under 14 in the 1980 census) come from small-to-medium cities of 50,000 to 499,999, yet these cities produced about 45% of professional athletes active in 2002–2004. The very largest cities (over 5 million) had odds ratios far below 1 (for example NHL 0.06, PGA 0.04), the reverse of the third option. The 'too small' problem concerns Canadian places under 1,000 inhabitants, not U.S. towns under 50,000, which still had odds ratios above 1. (S9 slide 16)"
+ },
+ {
+  "id": "s9-12",
+  "topic": "S9",
+  "tag": "S9-出生地效应",
+  "q": "Using the procedure taught in the lecture, a student calculates the odds ratio for Canadian NHL players born in cities of 100,000 to 499,999 inhabitants, which contain 13.3% of the under-14 population but produced 33.2% of NHL players. Which value is correct?",
+  "options": [
+   "2.50, obtained by dividing 33.2 by 13.3",
+   "0.31, indicating that these cities are under-represented",
+   "1.00, because 13.3% and 33.2% are both percentages of the same census",
+   "3.24, obtained by dividing the odds among players (33.2/66.8 = 0.497) by the odds in the population (13.3/86.7 = 0.153)"
+  ],
+  "answer": 3,
+  "explain": "The slide's method converts each percentage to odds, p/(100 − p), before dividing: odds of an NHL player coming from such a city are 0.497, odds of a Canadian child being born there are 0.153, and 0.497/0.153 = 3.24, matching Table III. Dividing the raw percentages (2.50) is the common shortcut error; 0.31 would describe under-representation, which is wrong for this city band, while 0.37 and 0.13 are the real odds ratios for cities over 500,000 and places under 1,000. (S9 slides 17 and 19)"
+ },
+ {
+  "id": "s9-13",
+  "topic": "S9",
+  "tag": "S9-出生地效应",
+  "q": "A town of about 20,000 people has one arena and a sign at its entrance celebrating a local player who reached the NHL; nearly every child plays hockey because few other organised activities exist, and the municipality spends most of its recreation budget on the rink. Which two mechanisms of the birthplace effect from the lecture does this scenario most directly illustrate?",
+  "options": [
+   "More individualized coaching and more space to move",
+   "Fewer alternatives (children are 'funneled' to the most popular activity) and cultural importance (resources allocated to culturally relevant sports)",
+   "'Big fish small pond' and more opportunities to be noticed by scouts",
+   "Secondary influence and primary influence in Baker and Horton's (2004) framework"
+  ],
+  "answer": 1,
+  "explain": "The lecture lists five mechanisms: fewer alternatives, cultural importance, more space to move, more individualized coaching and more opportunities ('big fish small pond'). A town where limited options funnel children into one sport and where infrastructure spending concentrates on that sport matches the first two, and the welcome sign echoes the slide's point that such towns show pride in their few successful activities. The coaching and competition mechanisms are not described in the scenario, and the fourth option is a different framework rather than a mechanism. (S9 slides 21–22)"
+ },
+ {
+  "id": "s9-14",
+  "topic": "S9",
+  "tag": "S9-遗传证据",
+  "q": "A student states: 'The HERITAGE family study compared identical twins reared apart and found that about half of the variance in personality and intelligence is heritable.' Why is this statement wrong?",
+  "options": [
+   "The HERITAGE study used twins reared apart but measured only resting heart rate, not psychological traits",
+   "The statement is actually correct; HERITAGE and the Minnesota study are two names for the same project",
+   "HERITAGE (Bouchard et al., 1995) studied intact families of two biological parents and at least three biological children who completed a 20-week aerobic training programme, and found that about half of the variability in the response to training was genetic; twins reared apart and psychological traits belong to the Minnesota study",
+   "HERITAGE found that genetics explained 66% of athlete status, not 50% of training response"
+  ],
+  "answer": 2,
+  "explain": "The student has fused two different designs. The Minnesota Study of Twins Reared Apart (from the 1970s) separated nature from nurture by studying genetically identical twins raised in different environments and found substantial heritability for intelligence, work values, job satisfaction and personality. HERITAGE (HEalth, RIsk factors, exercise Training, And GEnetics) used healthy but untrained families tested before and after 20 weeks of aerobic training and showed that resting heart rate and maximal aerobic capacity are influenced by genetics and that roughly half of the variability in training response is genetic. The 66% heritability of athlete status is a third source, de Moor et al. (2007). (S9 slides 25–28)"
+ },
+ {
+  "id": "s9-15",
+  "topic": "S9",
+  "tag": "S9-遗传证据",
+  "q": "The lecture cited de Moor et al. (2007) as evidence that about 66% of athlete status would be heritable. From a talent identification perspective, what did the instructor conclude follows from this finding?",
+  "options": [
+   "Scouts should request a quick blood sample, because a heritability of 66% means two thirds of talent can be read from an athlete's genes",
+   "Looking at parents' height or sporting background (and other heritable traits linked to sport performance) could be a relevant talent indicator, but heritability does not tell us which genes are involved",
+   "Heritability of 66% means that for any given athlete, 66% of performance is caused by genes and 34% by the environment",
+   "The finding is irrelevant to talent identification because heritability applies only to health outcomes"
+  ],
+  "answer": 1,
+  "explain": "The slide moves directly from the 66% estimate to the practical suggestion that parents' height and sporting history are usable talent indicators, and the summary slide repeats that this family-history route is a scout's 'best bet' if they want to test genetics. The same slide warns that heritability does not identify which genes matter, which is why the blood-sample scenario leads into the ACE/ACTN3 discussion and ultimately to the conclusion that genetic testing is not a promising avenue. The third option commits the error Kimble's (1993) rectangle analogy targets: heritability is a population variance statistic, not an individual causal split. (S9 slides 28, 42, 44)"
+ },
+ {
+  "id": "s9-16",
+  "topic": "S9",
+  "tag": "S9-候选基因",
+  "q": "Which of the following correctly matches a candidate gene discussed in the lecture with its locus, polymorphism and hypothesised performance association?",
+  "options": [
+   "ACE, long arm of chromosome 11, R/X polymorphism; the RR genotype (about 35% of the population) is linked to endurance",
+   "ACTN3, long arm of chromosome 17, insertion/deletion polymorphism; the II genotype (about 25%) is linked to power sports",
+   "ACTN3, long arm of chromosome 11, R/X polymorphism; the RR and RX genotypes (about 35% and 45%) express the α-actinin-3 protein and are linked to speed and power performance",
+   "ACE, long arm of chromosome 17, insertion/deletion polymorphism; the DD genotype (about 25%) lowers ACE activity and is linked to endurance"
+  ],
+  "answer": 2,
+  "explain": "ACTN3 sits on the long arm of chromosome 11 and its R/X polymorphism determines whether α-actinin-3 is produced (RR and RX) or not (XX, about 20%), affecting fast-twitch fibre function and repair; Yang et al. (2017) found higher proportions of RR and RX in speed, power and strength tasks. ACE sits on the long arm of chromosome 17 with an insertion/deletion polymorphism, and it is the II genotype (about 25%) that lowers ACE activity, reduces vasoconstriction and is hypothesised to favour endurance, while DD raises ACE and is theoretically linked to sprinting. The distractors mix the chromosomes, polymorphisms and direction of the two genes. (S9 slides 33–36)"
+ },
+ {
+  "id": "s9-17",
+  "topic": "S9",
+  "tag": "S9-候选基因",
+  "q": "The instructor repeatedly noted that candidate-gene results in sport are 'not systematic'. Which cited finding most directly illustrates a result that contradicts the predicted direction of a gene–performance association?",
+  "options": [
+   "Amir et al. (2007) found that marathon runners had more DD genotypes than sprinters, even though low-ACE (II) activity was predicted to favour endurance",
+   "Cieszczyk et al. (2009) found a higher proportion of low-ACE individuals in rowing, Ironman triathlon and mountain climbing",
+   "Yang et al. (2017) found higher proportions of RR and RX genotypes in speed, power and strength tasks",
+   "Ruiz et al. (2009) found that none of 46 world-class endurance athletes carried all 7 favourable genotypes examined"
+  ],
+  "answer": 0,
+  "explain": "The ACE hypothesis is that II (low ACE activity, less vasoconstriction, more oxygenated blood to muscle) favours endurance and DD favours short bursts of power, so marathoners carrying more DD than sprinters is a direct reversal, which is why the slide labels the evidence 'not systematic'. Cieszczyk et al. and Yang et al. are the supporting findings for ACE and ACTN3 respectively. Ruiz et al. illustrates a different problem, the 'one gene or several?' issue, showing that even elite athletes lack a complete favourable profile rather than contradicting a single gene's direction. (S9 slides 34, 36, 40)"
+ },
+ {
+  "id": "s9-18",
+  "topic": "S9",
+  "tag": "S9-基因检测",
+  "q": "A scout argues that a genetic test at age 10 gives a permanent, environment-proof reading of an athlete's potential, so academies should screen children once and then rank them. Which combination of Session 9 concepts most directly undermines this argument?",
+  "options": [
+   "The birthplace effect, because Côté et al. (2006) showed that genotype frequencies differ between large and small cities",
+   "The HERITAGE study, because it showed that genotype has no effect on how people respond to training",
+   "The Minnesota twin study, because it showed that shared family environment explains most of the variance in psychological traits",
+   "Epigenetics, illustrated by the Dutch Famine Study in which babies born during the hongerwinter had low birth weight and so did their own children, together with the polygenic problem that the 23 endurance-related genes identified by Williams and Folland (2008) give odds of 1 in 20,000,000 of holding every favourable genotype"
+  ],
+  "answer": 3,
+  "explain": "Issue 3 (epigenetics) states that gene expression can change with environmental conditions and can carry across generations, so DNA is not as 'unchangeable' as assumed, and Issue 2 shows that a 'perfect' profile would require an implausible combination of many genes; Ruiz et al. (2009) found none of 46 world-class endurance athletes had all 7 favourable genotypes examined. The lecture's conclusion is that genetic profiling is possible in principle but far from a widespread reality and not a promising avenue for talent identification. The other options misstate the studies: the birthplace effect concerns environment, not genotype frequencies; HERITAGE showed that genetics explains about half of training response; and the Minnesota study attributed little variance to shared environment. (S9 slides 39–42)"
+ }
+]
