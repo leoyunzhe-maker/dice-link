@@ -342,29 +342,15 @@
   "q": "In the lecture, the Houston Rockets' model rated Jeremy Lin as roughly a 15th pick in 2010, yet the Rockets did not draft him partly because he was Asian, played in the Ivy League, and few if any players of that profile had reached the NBA. Which heuristic did the instructor use to explain why the rational data-driven decision was overridden?",
   "options": [
    "Representativeness heuristic, because Lin did not resemble the stereotype of a successful NBA player",
-   "Availability heuristic, because decision-makers estimated his chances by how easily comparable examples came to mind",
+   "Availability heuristic, because decision-makers estimated his chances by how quickly and easily comparable examples came to mind",
    "Survivorship bias, because the Rockets only studied players who had already succeeded in the NBA",
    "Linear bias, because they assumed his college performance would not extrapolate into the NBA"
   ],
   "answer": 1,
-  "explain": "The slide defines the availability heuristic as estimating probabilities by how quickly and easily relevant information comes to mind; with no recallable precedent of an Asian Ivy League player succeeding in the NBA, the probability was judged very low and the model was overridden. Representativeness is the tempting distractor because it concerns similarity to a stereotype, but the lecture and Mann et al. (2025) explicitly label the Lin case as availability. (S11 slide 10)"
+  "explain": "The slide defines the availability heuristic as estimating probabilities about the future by how quickly and easily relevant information comes to mind; with no recallable precedent of an Asian Ivy League player succeeding in the NBA, the probability was judged very low and the model was overridden. Representativeness is the tempting distractor because it concerns similarity to a stereotype, but both the lecture and Mann et al. (2025) label the Lin case as availability. The de Ligt case, by contrast, was used to show that decisions are not always biased. (S11 slides 7, 10)"
  },
  {
   "id": "s11-02",
-  "topic": "S11",
-  "tag": "S11-开场案例",
-  "q": "Matthijs de Ligt debuted for Ajax and the Netherlands at 17, captained Ajax at 18, won the Golden Boy at 19 as the only defender ever, then was sold for 75M euros and later 67M euros and played below expectations at Juventus and Bayern. What conclusion did the instructor draw from this case?",
-  "options": [
-   "The transfer fees reflect a linear bias, since scouts extrapolated his adolescent growth into adulthood",
-   "The case shows a framing effect, since at Ajax he was compared against biologically younger teammates",
-   "Probably none of the proposed biases applies, because he later performed very well at Manchester United at 25, so decisions are not always biased",
-   "The case demonstrates hindsight bias, which Mann et al. (2025) rated as the most influential bias in talent identification"
-  ],
-  "answer": 2,
-  "explain": "After offering linear bias and framing effect as candidate explanations, the slide concludes 'Probably none of the above' because de Ligt was runner-up player of the month in March 2025 at 25 years old; the methodological lesson is that an outcome below expectations should not automatically be attributed to a bias. Options 1 and 2 are the candidate explanations the instructor raised and then set aside; hindsight bias scored only 3.3 and was not included in the Mann et al. framework. (S11 slides 5-7)"
- },
- {
-  "id": "s11-03",
   "topic": "S11",
   "tag": "S11-天赋偏好",
   "q": "According to the lecture, which statement about the naturalness bias as tested in sport by Roy et al. (2023) is FALSE?",
@@ -378,7 +364,7 @@
   "explain": "Roy et al. (2023) found no differences between coaches, athletes, fans and uninterested people, which the instructor flagged as concerning for talent identification because experts were as susceptible as novices. The other three statements are exactly what the slide reports, and the instructor suggested the bias applies to characteristics that are harder to observe directly, such as perseverance. (S11 slides 11-12)"
  },
  {
-  "id": "s11-04",
+  "id": "s11-03",
   "topic": "S11",
   "tag": "S11-偏差分类法",
   "q": "Which of the following correctly matches a bias-classification framework discussed in the lecture with its method and the instructor's main criticism of it?",
@@ -389,24 +375,10 @@
    "Simon (1956): a cluster analysis of more than 200 biases that produced the 'Cognitive Bias Codex'; criticised as too exclusive to one type of bias"
   ],
   "answer": 2,
-  "explain": "Mann, Fortin-Guichard and Müller (2025) used a mixed approach between deductive reasoning and quantitative grouping to cluster 38 biases by mechanism, and the paper acknowledges that most included biases are hypotheses still to be tested in sport. The first two options swap the methods of Ceschi et al. (empirical, 285 participants and 17 tasks) and Oeberst and Imhoff (deductive, confirmation bias and six beliefs); Simon (1956) proposed bounded rationality, not a bias taxonomy. (S11 slides 13-19)"
+  "explain": "Mann, Fortin-Guichard and Müller (2025) used a mixed approach between deductive reasoning and quantitative grouping to cluster 38 biases by mechanism, and the paper acknowledges that most included biases are hypotheses still to be tested in sport. The first two options swap the methods of Ceschi et al. (empirical, 285 participants and 17 tasks, with mindware gaps linked to lower cognitive ability, valuation bias to high self-esteem and anchoring to openness) and Oeberst and Imhoff (deductive, confirmation bias and six beliefs); Simon (1956) proposed bounded rationality and satisficing, not a bias taxonomy. (S11 slides 13-19)"
  },
  {
-  "id": "s11-05",
-  "topic": "S11",
-  "tag": "S11-偏差分类法",
-  "q": "Ceschi et al. (2019) suggested individual characteristics that predict who is most susceptible to each of their three bias clusters. Which pairing is correct?",
-  "options": [
-   "Mindware gaps with high self-esteem; valuation bias with lower cognitive abilities; anchoring and adjustment with openness to new experiences",
-   "Mindware gaps with lower cognitive abilities; valuation bias with high self-esteem; anchoring and adjustment with openness to new experiences",
-   "Mindware gaps with openness to new experiences; valuation bias with high self-esteem; anchoring and adjustment with lower cognitive abilities",
-   "Mindware gaps with lower cognitive abilities; valuation bias with openness to new experiences; anchoring and adjustment with high self-esteem"
-  ],
-  "answer": 1,
-  "explain": "Mindware gaps (lack of cognitive reasoning) are linked to lower cognitive abilities, valuation bias (overestimating low-probability events) to high self-esteem, and anchoring and adjustment (over-influence of a reference point) to openness to new experiences. The instructor raised this because, if susceptibility can be predicted, interventions could target groups of biases or change who makes the decision. (S11 slides 17-18)"
- },
- {
-  "id": "s11-06",
+  "id": "s11-04",
   "topic": "S11",
   "tag": "S11-五簇归属",
   "q": "In the five-cluster framework of Mann et al. (2025), which option lists a bias together with its CORRECT cluster?",
@@ -420,7 +392,7 @@
   "explain": "The hot-hand fallacy belongs to association effects because the decision-maker creates a relationship between previous outcomes. The framing effect is a presentation effect (how information is made available), anchoring is a sequential effect (influence of the earliest information), and the bandwagon effect is an egocentric effect (influence of how the scout perceives themselves relative to others). (S11 slide 20)"
  },
  {
-  "id": "s11-07",
+  "id": "s11-05",
   "topic": "S11",
   "tag": "S11-相似偏差辨析",
   "q": "A scout gave a 15-year-old a low rating two seasons ago; this season the player has clearly improved on every objective test, but the scout keeps describing him as 'not a prospect' and does not revise the rating. Which bias from the sequential-effects cluster best describes this behaviour?",
@@ -434,21 +406,21 @@
   "explain": "Conservatism is defined on the slide as hesitating to alter ideas or beliefs when exposed to relevant new information, which is exactly a refusal to update a rating despite new test data. Status quo bias is the tempting distractor, but it concerns preferring options that keep the current situation rather than refusing to update a belief; primacy concerns choosing the first item from a list and order bias concerns first and last information. (S11 slide 24)"
  },
  {
-  "id": "s11-08",
+  "id": "s11-06",
   "topic": "S11",
   "tag": "S11-相似偏差辨析",
   "q": "Data shown in the lecture indicated that players whose surnames begin with A to C had significantly higher odds of being in a professional soccer academy, whereas players with surnames T to Z had significantly lower odds. Which bias does this illustrate, and which solution did the instructor propose?",
   "options": [
    "Anchoring bias; have scouts record the average performance of each player before rating",
-   "Primacy effect; give each scout a differently randomised list and randomise the order of testing",
    "Search bias; have scouts who do not share the same social circles observe each player",
-   "Habit bias; rotate the cut-off date yearly to avoid long-term effects"
+   "Habit bias; rotate the cut-off date yearly to avoid long-term effects",
+   "Primacy effect; give each scout a differently randomised list and randomise the order of testing"
   ],
-  "answer": 1,
+  "answer": 3,
   "explain": "Alphabetically ordered scouting lists mean players early in the alphabet are viewed first and become references, which is the primacy effect (selecting the first information presented from a list); the proposed fixes are randomised lists that differ for each scout and randomised testing order so the order effects cancel out. The other solutions belong to the hot-hand, bandwagon and relative age effect sections respectively. (S11 slides 22-23)"
  },
  {
-  "id": "s11-09",
+  "id": "s11-07",
   "topic": "S11",
   "tag": "S11-RAE框架效应",
   "q": "A student claims: 'The relative age effect proves that being born late in the year is a cognitive bias, and it belongs to the sequential-effects cluster because the information about younger players arrives later.' According to the lecture, why is this wrong?",
@@ -459,24 +431,10 @@
    "Because the relative age effect was tested from a hypothesis imported from other domains, so it is an egocentric effect"
   ],
   "answer": 1,
-  "explain": "The slide states that the month of birth in itself is not a cognitive bias; it is the interaction between talent development systems with cut-off dates and month of birth that invites coaches to favour relatively older players, and the same player in a different cut-off context would have higher chances of selection, which is the definition of a framing effect. Framing belongs to presentation effects, the context in which information is presented, not to sequential effects, which concern the order of information. (S11 slides 26-27)"
+  "explain": "The slide states that the month of birth in itself is not a cognitive bias; it is the interaction between talent development systems with cut-off dates and month of birth that invites coaches to favour relatively older players, and the same player in a different cut-off context would have higher chances of selection, which is the definition of a framing effect. Framing belongs to presentation effects, the context in which information is presented, not to sequential effects, which concern the order of information. The hockey table on the same slide shows sleepers spread evenly across birth quartiles (fourth-quartile odds ratio 2.60), so sleeping talent is more likely among relatively younger players. (S11 slides 26-27)"
  },
  {
-  "id": "s11-10",
-  "topic": "S11",
-  "tag": "S11-RAE框架效应",
-  "q": "In the hockey table shown in the lecture (n = 95), early-selected players born in January to March made up 56.0% of their group (odds ratio 1.67) while those born in October to December made up only 4.0% (odds ratio 0.30). What was the distinctive pattern among the 'sleepers'?",
-  "options": [
-   "Sleepers showed an even stronger relative age effect than early-selected players, with over 60% born in the first quartile",
-   "Sleepers were almost evenly distributed across birth quartiles, and those born in October to December had an odds ratio of 2.60, so sleeping talent is more likely among relatively younger players",
-   "Sleepers were overwhelmingly goaltenders, which explains why they were selected late",
-   "Sleepers played far fewer games than other late draftees, showing they were not genuinely talented"
-  ],
-  "answer": 1,
-  "explain": "Sleepers were distributed almost uniformly across birth quartiles (26.7, 20.0, 26.7, 26.7%), and the fourth-quartile odds ratio of 2.60 indicates higher odds of finding sleeping talent among relatively younger players. Sleepers also averaged 95.1 games, close to the early-selected group's 117.0 and far above other late draftees' 28.7, so they were real talent the system had missed. (S11 slide 27)"
- },
- {
-  "id": "s11-11",
+  "id": "s11-08",
   "topic": "S11",
   "tag": "S11-RAE框架效应",
   "q": "Which statement about the solutions to the relative age effect discussed in the lecture is FALSE?",
@@ -487,10 +445,10 @@
    "The instructor concluded that educating scouts about the relative age effect is sufficient, so quotas and rotating cut-off dates are unnecessary"
   ],
   "answer": 3,
-  "explain": "The slide states that 'education does not seem to be enough' (Mann et al., 2017), lists quotas and a rotating cut-off date as possible solutions, and names age-ordered shirts and biobanding as the two very promising solutions. The date-of-birth condition is the evidence that information alone is ineffective, whereas changing how relative age is presented (shirt numbers) works. (S11 slides 28-30)"
+  "explain": "The slide states that 'education does not seem to be enough' (Mann et al., 2017), lists quotas and a rotating cut-off date as possible solutions, and names age-ordered shirts and biobanding as the two very promising solutions. The date-of-birth condition is the evidence that information alone is ineffective, whereas changing how relative age is presented (shirt numbers) works; biobanding additionally lets players who 'descend' develop leadership and those who 'ascend' develop perceptual-cognitive skills. (S11 slides 28-30)"
  },
  {
-  "id": "s11-12",
+  "id": "s11-09",
   "topic": "S11",
   "tag": "S11-光环效应",
   "q": "In Fortin-Guichard et al. (in press), observers watched an 8-minute soccer video in which only one skill (shooting or passing) was manipulated to be successful or unsuccessful, then rated shooting, passing, dribbling, tactical and physical skills on 1-7 scales. Which pattern of results, considered together, led the instructor to conclude that expertise mitigates the halo effect?",
@@ -501,66 +459,38 @@
    "The manipulated skill was rated differently between conditions in every expertise group, proving that experts are also biased"
   ],
   "answer": 0,
-  "explain": "The halo effect is shown when non-manipulated skills shift with the manipulated one, which occurred in the full sample; when broken down by expertise the effect was significant only for the uninterested group under the passing manipulation, not for fans or scouts, hence 'expertise seems to mitigate the effect' and the recommendation of an actuarial approach with experienced scouts. A difference on the manipulated skill alone is simply a manipulation check and is not evidence of halo. (S11 slides 33-35)"
+  "explain": "The halo effect is shown when non-manipulated skills shift with the manipulated one, which occurred in the full sample; when broken down by expertise the effect was significant only for the uninterested group under the passing manipulation, not for fans or scouts, hence 'expertise seems to mitigate the effect' and the recommendation of an actuarial approach with experienced scouts. This contrasts with the naturalness bias, where experts were as susceptible as novices. A difference on the manipulated skill alone is simply a manipulation check and is not evidence of halo. (S11 slides 33-35)"
  },
  {
-  "id": "s11-13",
-  "topic": "S11",
-  "tag": "S11-光环效应",
-  "q": "Comparing the naturalness bias study (Roy et al., 2023) with the halo effect study (Fortin-Guichard et al., in press), which conclusion about the protective role of expertise in talent identification is supported?",
-  "options": [
-   "Expertise protects against both biases, which is why the instructor recommends relying on experienced scouts alone",
-   "Expertise protects against neither bias, which is why the instructor recommends removing scouts from the process",
-   "Expertise mitigated the halo effect but offered no protection against the naturalness bias, so its protective role depends on the bias",
-   "Expertise mitigated the naturalness bias but not the halo effect, so actuarial scoring is needed to counter halo"
-  ],
-  "answer": 2,
-  "explain": "Roy et al. (2023) found no difference between coaches, athletes, fans and uninterested people for the naturalness bias, whereas in the halo study only the uninterested group showed a significant effect. The lesson is that expertise is not a general immunity: the instructor still recommended an actuarial approach with experienced scouts rather than trusting expertise alone. (S11 slides 12, 35)"
- },
- {
-  "id": "s11-14",
-  "topic": "S11",
-  "tag": "S11-热手谬误",
-  "q": "Gilovich et al. (1985) had 26 Cornell undergraduates each attempt 100 shots while predicting each outcome. The correlation between making the previous shot and predicting the next one was r = .40, whereas the correlation between making the previous shot and actually making the next was r = .05. How did the instructor interpret this, and what qualification did he add?",
-  "options": [
-   "The gap shows regression towards the mean; Raab et al. (2012) later confirmed that hot streaks never exist",
-   "The gap between belief (.40) and reality (.05) is the hot-hand fallacy; but Raab et al. (2012) found mixed results, and sometimes being 'hot' was genuinely shown",
-   "The .40 correlation proves that hot shooters really do shoot better; Raab et al. (2012) replicated this",
-   "The gap shows the availability cascade, since the 'hot hand' idea spreads by public repetition; no later study contradicted it"
-  ],
-  "answer": 1,
-  "explain": "The hot-hand fallacy is the belief that someone successful on previous attempts is more likely to succeed next, and the large predicted association versus the near-zero actual association quantifies that false belief. The instructor nonetheless noted that mixed results exist and that Raab et al. (2012) sometimes found a real hot hand, so the practical point for talent identification is not to treat short streaks as evidence of ability. (S11 slides 39-40)"
- },
- {
-  "id": "s11-15",
+  "id": "s11-10",
   "topic": "S11",
   "tag": "S11-热手谬误",
   "q": "A club promotes a scout to head of recruitment because his last three selections all became first-team regulars, reasoning that he 'clearly has an eye for talent'. Which bias is the club most likely committing, and which lecture solution addresses the same bias at the player level?",
   "options": [
    "Success bias; attribute good selections to the scout's skill and poor ones to bad luck",
-   "Hot-hand fallacy; have multiple scouts observe each player but not at the same event, and make scouts aware of the player's average performance",
    "Dunning-Kruger effect; ask less experienced scouts to rate their own accuracy",
-   "Distinction bias; evaluate players separately rather than side by side"
+   "Distinction bias; evaluate players separately rather than side by side",
+   "Hot-hand fallacy; have multiple scouts observe each player but not at the same event, and make scouts aware of the player's average performance"
   ],
-  "answer": 1,
-  "explain": "The slide lists overestimating a scout's ability from a previous track record of successful selections as a hot-hand application, since a short streak may be luck rather than stable ability; the solutions are multiple scouts at different events and awareness of average performance. Success bias is the tempting distractor, but it concerns attributing good performances to personal characteristics and poor ones to external factors, not inferring future success from a streak. (S11 slide 41)"
+  "answer": 3,
+  "explain": "The slide lists overestimating a scout's ability from a previous track record of successful selections as a hot-hand application, since a short streak may be luck rather than stable ability; the solutions are multiple scouts at different events and awareness of average performance. Gilovich et al. (1985) quantified the fallacy with 26 Cornell students taking 100 shots each: the previous shot predicted their expectations (r = .40) but barely predicted the actual next shot (r = .05), although Raab et al. (2012) later reported mixed results. Success bias is the tempting distractor, but it concerns attributing good performances to personal characteristics and poor ones to external factors. (S11 slides 39-41)"
  },
  {
-  "id": "s11-16",
+  "id": "s11-11",
   "topic": "S11",
   "tag": "S11-相似偏差辨析",
   "q": "Three scouts discuss the relative age effect. Scout A says 'other scouts fall for it, but my own picks are not biased.' Scout B says 'I simply see the players as they really are; anyone who disagrees with my rankings must be biased.' Scout C says 'I am sure almost every scout in the room would rank these players the way I do.' Which option correctly matches each scout to an egocentric-cluster bias?",
   "options": [
    "A naïve realism; B bias blind spot; C overconfidence bias",
-   "A bias blind spot; B naïve realism; C false consensus",
    "A false consensus; B overconfidence bias; C bias blind spot",
+   "A bias blind spot; B naïve realism; C false consensus",
    "A overconfidence bias; B false consensus; C naïve realism"
   ],
-  "answer": 1,
+  "answer": 2,
   "explain": "Bias blind spot is believing others' decisions are biased whereas one's own are not; naïve realism is believing one observes objective reality so that those who disagree must be irrationally influenced by bias; false consensus is overestimating how many others would agree with one's judgements. Overconfidence is overestimating the accuracy of one's judgements against objective reality, which none of the three statements describes. (S11 slide 48)"
  },
  {
-  "id": "s11-17",
+  "id": "s11-12",
   "topic": "S11",
   "tag": "S11-相似偏差辨析",
   "q": "A general manager keeps an under-performing academy player on the roster instead of signing a promising newcomer, explaining that if the newcomer failed after he signed him he would feel far worse than if the current player simply continued to disappoint. Which bias best fits, and why is it NOT classified as status quo bias?",
@@ -574,77 +504,63 @@
   "explain": "Aversion to regret (egocentric effects) is defined as keeping the status quo because unfavourable outcomes from action produce stronger regret than similar outcomes from inaction, which matches the manager's reasoning. Status quo bias (sequential effects) produces the same inaction but through a plain preference for things to stay the same, so the two share an outcome but differ in mechanism and cluster. (S11 slides 24, 48)"
  },
  {
-  "id": "s11-18",
-  "topic": "S11",
-  "tag": "S11-从众与内群体",
-  "q": "Freddy Adu was called 'the next Pelé' at 14 and finished with 35 goals in 255 games, compared with Pelé's 642 in 656. Which statement about the bandwagon effect and the instructor's commentary on this case is correct?",
-  "options": [
-   "The bandwagon effect belongs to cognitive models, and the instructor concluded that public opinion is usually reliable in identifying talent",
-   "The bandwagon effect is adopting beliefs merely because others hold them; the instructor noted that public and media opinion is not always right but also that the pressure of the label itself may have affected Adu's career",
-   "The bandwagon effect has been demonstrated scientifically in sport, which is why the instructor recommended that scouts follow influential journalists closely",
-   "The bandwagon effect is a presentation effect, and the proposed solution is to randomise the order in which scouts view players"
-  ],
-  "answer": 1,
-  "explain": "The bandwagon effect (egocentric effects) is defined as adopting behaviours or beliefs merely because others are doing the same, and the instructor added both that public and media opinion is not always right and that being called the next Pelé at 14 might itself have affected his career. The proposed solutions were scouts who do not share the same social circles and avoiding following popular influencers or journalists too closely, the opposite of option 3. (S11 slides 45-46)"
- },
- {
-  "id": "s11-19",
-  "topic": "S11",
-  "tag": "S11-从众与内群体",
-  "q": "Which two biases did the instructor explicitly describe as 'not demonstrated scientifically in sports', supported only by anecdote or by extrapolation from other domains such as politics and the military?",
-  "options": [
-   "Halo effect and hot-hand fallacy",
-   "Correlation bias (the 'pretty girlfriend' example) and in-group favouritism (a general manager preferring players with his own former playing style)",
-   "Primacy effect and the relative age effect",
-   "Naturalness bias and the maturation bias"
-  ],
-  "answer": 1,
-  "explain": "The correlation bias slide (a scout saying a player will be good because he has a pretty girlfriend) and the in-group favouritism slide (a Canadiens general manager acquiring players resembling his own playing style) both carry the caption that the bias is not demonstrated scientifically in sport. In contrast, halo (Fortin-Guichard et al.), hot hand (Gilovich et al., 1985), primacy (surname data), relative age, naturalness (Roy et al., 2023) and maturation all have empirical evidence in the lecture. (S11 slides 42, 47)"
- },
- {
-  "id": "s11-20",
+  "id": "s11-13",
   "topic": "S11",
   "tag": "S11-Mann2025框架",
   "q": "In Phase 1 of Mann, Fortin-Guichard and Müller (2025), how was the final set of 38 biases arrived at?",
   "options": [
    "A systematic review of 11 scientific papers yielded 38 biases, all of which were retained without any rating step",
-   "A narrative review of 11 scientific papers (118 biases) plus a social-media infographic and The Decision Lab website gave 199 unique biases; those mentioned only once were dropped (83), the three authors rated each 0-10 for potential to impact talent identification, biases averaging 6.0 or more were kept (40), and two duplicates were merged to give 38",
    "285 participants completed 17 bias tasks and exploratory cluster analysis retained the 38 biases that loaded on three factors",
-   "The authors asked scouts from draft, academy and centralised systems to nominate biases, keeping the 38 nominated most often"
+   "The authors asked scouts from draft, academy and centralised systems to nominate biases, keeping the 38 nominated most often",
+   "A narrative review of 11 scientific papers (118 biases) plus a social-media infographic and The Decision Lab website gave 199 unique biases; those mentioned only once were dropped (83), the three authors rated each 0-10 for potential to impact talent identification, biases averaging 6.0 or more were kept (40), and two duplicates were merged to give 38"
   ],
-  "answer": 1,
+  "answer": 3,
   "explain": "The paper describes a narrative (not systematic) review producing 118 biases from 11 papers, 199 after adding popular sources, 83 after removing single mentions, 40 after the 6.0 cut-off on the authors' 0-10 ratings, and 38 after merging series position effect with order bias and action regret avoidance with aversion to regret. The 285-participant, 17-task design is Ceschi et al. (2019), not Mann et al. (Mann et al., 2025, Method)"
  },
  {
-  "id": "s11-21",
+  "id": "s11-14",
   "topic": "S11",
   "tag": "S11-Mann2025框架",
-  "q": "Which statement about the rating and clustering procedures of Mann et al. (2025) is correct?",
+  "q": "Which statement about the clustering procedure in Phase 2 of Mann et al. (2025) is correct?",
   "options": [
-   "Inter-rater agreement improved from ICC = .65 to ICC = .84 after discussing 27 biases with large disagreements; in Phase 2 each pair of biases received a 0-3 similarity score (number of authors judging them conceptually similar) that was converted to Euclidean distance for Ward hierarchical clustering, with the number of clusters chosen from an elbow plot",
+   "Each pair of biases received a 0-3 similarity score (the number of authors judging them conceptually similar), higher scores were converted to shorter Euclidean distances, Ward's hierarchical clustering was applied because the number of clusters was not known in advance, and the number of clusters was chosen from an elbow plot",
    "The authors used K-means clustering with five clusters specified in advance because the 'Cognitive Bias Codex' has five sections",
-   "Ratings were based on how biases affect players already inside the organisation, since de-selection is the most common form of talent identification",
-   "Clusters were formed by the frequency with which pairs of biases co-occurred in published sport case studies"
+   "Clusters were formed by the frequency with which pairs of biases co-occurred in published sport case studies",
+   "Clusters were formed from patterns in participants' answers across tasks, so that biases shown by the same people were grouped together"
   ],
   "answer": 0,
-  "explain": "The paper reports ICC rising from .65 to .84 after discussion of 27 contested biases, pairwise similarity scores of 0-3, Ward's hierarchical method chosen because the number of clusters was not known in advance, and an elbow plot to balance parsimony against variance explained. The authors deliberately used only the ratings for unfamiliar players outside the organisation (scouting context), which is why the sunk-cost effect, important mainly for de-selection, was excluded. (Mann et al., 2025, Method)"
+  "explain": "Two biases were judged conceptually similar if their definitions implied a similar underlying mechanism or if one leads to the other; agreement among the three authors defined the distance matrix for Ward's method, which minimises within-cluster variance, and the elbow plot balanced parsimony against variance explained. Grouping by patterns in participants' answers describes Ceschi et al. (2019), whereas Mann et al. grouped biases by mechanism without testing participants. (Mann et al., 2025, Method)"
  },
  {
-  "id": "s11-22",
+  "id": "s11-15",
+  "topic": "S11",
+  "tag": "S11-Mann2025框架",
+  "q": "Why did Mann et al. (2025) base their framework only on ratings for players outside the organisation, and what consequence did this have for the sunk-cost fallacy?",
+  "options": [
+   "Because scouts never evaluate their own academy players; the sunk-cost fallacy was therefore merged with status quo bias",
+   "Because the three authors' ratings differed depending on whether a player was familiar (de-selection) or unfamiliar (scouting or draft), they chose the scouting context; the sunk-cost fallacy, which mainly affects de-selection of players already invested in, scored 4.7 and was excluded, with a separate de-selection framework suggested for future work",
+   "Because inter-rater agreement was too low for familiar players (ICC = .65); the sunk-cost fallacy was retained because it scored 6.0",
+   "Because the Jeremy Lin case involved a draft; the sunk-cost fallacy was reclassified as a sequential effect"
+  ],
+  "answer": 1,
+  "explain": "During rating the authors noticed that a bias's potential impact depended on player familiarity, so they used only the 'outside the organisation' scores and focused on identification of unfamiliar players. The sunk-cost effect (Arkes and Blumer, 1985) would strongly influence decisions to retain players in whom resources have been invested but has little bearing on selecting unknown players, so it fell below the 6.0 threshold; the ICC of .65 refers to initial agreement across all biases, which rose to .84 after discussion of 27 contested biases. (Mann et al., 2025, Method and Discussion)"
+ },
+ {
+  "id": "s11-16",
   "topic": "S11",
   "tag": "S11-Mann2025框架",
   "q": "Mann et al. (2025) reported that the three-, five- and eight-cluster solutions explained 69.5%, 85.6% and 93.0% of the variance respectively. Why was the five-cluster solution adopted, and how does it relate to the three-cluster solution?",
   "options": [
-   "Five clusters explained the most variance of any solution; the three-cluster labels (presentation, cognitive, association) were simply renamed",
    "Five clusters was the most parsimonious solution whose clusters could each be described by a single label: the three-cluster 'agency effects' split into presentation effects (bottom-up) and cognitive models (top-down), and 'interactive effects' split into association effects (relations between external factors) and egocentric effects (relations between the decision-maker and the environment), while sequential effects remained",
+   "Five clusters explained the most variance of any solution; the three-cluster labels (presentation, cognitive, association) were simply renamed",
    "Eight clusters was rejected because several clusters contained only one bias, and five was the smallest number with no empty cluster",
    "Five clusters was chosen to match the five individual-difference traits identified by Ceschi et al. (2019)"
   ],
-  "answer": 1,
+  "answer": 0,
   "explain": "In the three-cluster solution the second and third clusters were too heterogeneous to label; splitting them produced the five named clusters, and the eight-cluster solution added little variance (85.6% to 93.0%) with a risk of over-fitting. The paper states every cluster had at least two biases and no outliers, so option 3 is not the stated reason. (Mann et al., 2025, Results)"
  },
  {
-  "id": "s11-23",
+  "id": "s11-17",
   "topic": "S11",
   "tag": "S11-Mann2025框架",
   "q": "According to Table 1 of Mann et al. (2025), which three biases received the highest average 'potential to impact talent identification' scores, and which commonly cited bias fell well below the 6.0 inclusion threshold?",
@@ -658,7 +574,7 @@
   "explain": "Framing (9.3), halo (9.0) and anchoring (8.3) top the list, consistent with the lecture's emphasis on the relative age effect as framing and on the halo experiment. Hindsight bias scored only 3.3 and sunk cost 4.7, so neither entered the framework; the relative age, maturation and birthplace effects are phenomena the framework re-explains (for example as framing and linear bias), not biases rated in the table. (Mann et al., 2025, Table 1)"
  },
  {
-  "id": "s11-24",
+  "id": "s11-18",
   "topic": "S11",
   "tag": "S11-Mann2025框架",
   "q": "Why do Mann et al. (2025) argue that simply making scouts aware of a bias is insufficient, and what do they recommend instead?",
@@ -672,7 +588,7 @@
   "explain": "The practical-implications section cites Helsen et al. (2012) and Mann and van Ginneken (2017) as evidence that awareness alone fails, then proposes making bias-relevant information salient (shirt numbering, player labelling), correcting scores for relative age (Cobley et al., 2019; Romann and Cobley, 2015), and, following Ceschi et al. (2019), identifying which individuals are susceptible to each cluster so that education, correction or team composition can be tailored. This matches the lecture's 'education does not seem to be enough' conclusion. (Mann et al., 2025, Practical implications)"
  },
  {
-  "id": "s11-25",
+  "id": "s11-19",
   "topic": "S11",
   "tag": "S11-TakeYourPick",
   "q": "Which description of the pilot sample in Johnston and Baker (2024), 'Take Your Pick!', is correct?",
@@ -686,7 +602,7 @@
   "explain": "The pilot used a convenience sample of 18 UK rugby league coaches recruited by email, with the numbers above, and 15 completed the exit survey. The distractors borrow numbers from Ceschi et al. (285 participants), Gilovich et al. (26 students, 100 shots) and Mann et al. (38 biases). (Johnston and Baker, 2024, Method)"
  },
  {
-  "id": "s11-26",
+  "id": "s11-20",
   "topic": "S11",
   "tag": "S11-TakeYourPick",
   "q": "In the Take Your Pick experiment (Stage 3), what was the experimental manipulation, and which bias was it designed to test?",
@@ -700,49 +616,49 @@
   "explain": "Each profile combined an AI-generated photo, name, age, height, sitting height, weight, position, biography and physical test scores (vertical jump, 10-m sprint, midthigh pull, 5-0-5 agility); only the biography differed between groups through a sentence such as 'rugby skills come naturally to him' versus 'work ethic is unparalleled'. Coaches answered two 1-4 questions on likelihood of recruiting and likelihood of success. (Johnston and Baker, 2024, Method)"
  },
  {
-  "id": "s11-27",
+  "id": "s11-21",
   "topic": "S11",
   "tag": "S11-TakeYourPick",
   "q": "Which of the following correctly describes the structure of the Take Your Pick tool as piloted by Johnston and Baker (2024)?",
   "options": [
    "Three stages: a bias questionnaire, a video-rating task of real academy players, and a focus group",
+   "Four stages: informed consent, a transitivity test of preferences, a mock draft with financial stakes, and a longitudinal follow-up of selected athletes",
    "Four stages: a demographic questionnaire; an attributes-of-expertise questionnaire in which coaches picked the 3 most important of 10 attributes and set a natural-talent-versus-hard-work slider (1-100); an experiment with 15 athlete profiles built from real data; and an exit survey",
-   "Two stages: a 17-task bias battery followed by cluster analysis of coaches' responses",
-   "Four stages: informed consent, a transitivity test of preferences, a mock draft with financial stakes, and a longitudinal follow-up of selected athletes"
+   "Two stages: a 17-task bias battery followed by cluster analysis of coaches' responses"
   ],
-  "answer": 1,
-  "explain": "The online platform was built for rugby (league and union) following the staged iterative framework of Nilsson et al. (2015) over a four-year action-research project. Transitivity testing, real stakes and longitudinal follow-up were listed as future directions or lessons learned, not features of the pilot. (Johnston and Baker, 2024, Method)"
+  "answer": 2,
+  "explain": "The online platform was built for rugby (league and union) following the staged iterative framework of Nilsson et al. (2015) over a four-year action-research project. Transitivity testing, real stakes and longitudinal follow-up were listed as future directions or lessons learned, not features of the pilot; the 17-task battery is Ceschi et al. (2019). (Johnston and Baker, 2024, Method)"
  },
  {
-  "id": "s11-28",
+  "id": "s11-22",
   "topic": "S11",
   "tag": "S11-TakeYourPick",
   "q": "In Stage 2 of Johnston and Baker (2024), which attributes did the 18 coaches most often select as the most important for elite rugby performance, and how did they position themselves on the natural-talent-versus-hard-work slider?",
   "options": [
    "Anthropometrics (n = 13) and physical speed (n = 12); 61% leaned toward naturals",
-   "Personality characteristics (n = 13) and passion and commitment (n = 12), with creative playmaking, physical speed/explosivity and technical efficiencies tied third (n = 6 each); 61% (n = 11) leaned toward strivers",
    "Technical efficiencies (n = 13) and agility (n = 12); the coaches were evenly split between naturals and strivers",
-   "Family environment (n = 13) and ability to recover quickly (n = 12); 61% leaned toward strivers"
+   "Family environment (n = 13) and ability to recover quickly (n = 12); 61% leaned toward strivers",
+   "Personality characteristics (n = 13) and passion and commitment (n = 12), with creative playmaking, physical speed/explosivity and technical efficiencies tied third (n = 6 each); 61% (n = 11) leaned toward strivers"
   ],
-  "answer": 1,
+  "answer": 3,
   "explain": "Coaches stated preferences for psychological attributes and a slight lean toward strivers, which the authors note is consistent with Tsay and Banaji's (2011) finding that professionals say they prefer strivers even though their judgements favour naturals. This stated preference contrasts with the exit-survey finding that the most used information was physical (picture, position, age, height, weight). (Johnston and Baker, 2024, Results)"
  },
  {
-  "id": "s11-29",
+  "id": "s11-23",
   "topic": "S11",
   "tag": "S11-TakeYourPick",
   "q": "In the exit survey of Johnston and Baker (2024), which type of information did coaches rate as most important, and what did the authors infer from the biography ratings of the two groups?",
   "options": [
    "Physical testing statistics were rated highest (3.46/5); the control group rated the biography lower (2.85) than the experimental group (3.75), suggesting the loaded statement was ignored",
-   "Profile picture, playing position, age, height, sitting height and weight were rated highest (3.46/5), ahead of physical testing (3.4) and biography (3.33); the control group rated the biography higher (3.75) yet said it was not useful, whereas the experimental group rated it lower (2.85) but described using it, suggesting the loaded natural/striver statement may have entered their decisions",
    "The biography was rated highest (3.75/5) by both groups, confirming a strong naturalness bias",
+   "Profile picture, playing position, age, height, sitting height and weight were rated highest (3.46/5), ahead of physical testing (3.4) and biography (3.33); the control group rated the biography higher (3.75) yet said it was not useful, whereas the experimental group rated it lower (2.85) but described using it, suggesting the loaded natural/striver statement may have entered their decisions",
    "Family and pet information was rated highest, which the authors linked to in-group favouritism"
   ],
-  "answer": 1,
+  "answer": 2,
   "explain": "The dominance of appearance- and size-related cues echoes earlier literature on over-emphasis of physical appearance and relative age in selection, and some coaches explicitly said they tried to estimate maturation from these cues. The authors could not test the naturalness bias inferentially because of the small sample (18), unequal groups (8 vs 10), non-independence and non-normal residuals, so the biography-rating contrast is interpretive, not a statistical result. (Johnston and Baker, 2024, Results)"
  },
  {
-  "id": "s11-30",
+  "id": "s11-24",
   "topic": "S11",
   "tag": "S11-TakeYourPick",
   "q": "Which of the following is NOT one of the lessons learned reported by Johnston and Baker (2024) for improving methods that test athlete selectors' decision-making?",
