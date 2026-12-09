@@ -1,0 +1,1532 @@
+[
+ {
+  "id": "l10-01",
+  "topic": "L10",
+  "tag": "L10-损伤成因",
+  "q": "The model of stress and athletic injuries presented in the lecture on the psychology of injuries was proposed by which of the following authors?",
+  "options": [
+   "Hardy and Crace (1990)",
+   "Taylor and Ogilvie (1994)",
+   "Andersen and Williams (1988)",
+   "Wylleman and Lavallée (2004)"
+  ],
+  "answer": 2,
+  "explain": "Andersen and Williams (1988) proposed the model of stress and athletic injuries discussed under causes of musculoskeletal injuries. Hardy and Crace (1990) described the grief response process to injury, Taylor and Ogilvie (1994) addressed athletic retirement, and Wylleman and Lavallée (2004) proposed the developmental/holistic perspective on transitions, so each distractor attaches a real author pair to the wrong concept. (L10 slide 9)",
+  "low": false
+ },
+ {
+  "id": "l10-02",
+  "topic": "L10",
+  "tag": "L10-损伤成因",
+  "q": "Which of the following statements about the causes of exercise and sport injuries is FALSE according to the lecture?",
+  "options": [
+   "Muscle imbalances, high-speed collisions, overtraining, and physical fatigue are the primary causes of injuries",
+   "Personality traits that make people more likely to get injured have been successfully identified and measured",
+   "Athletes with higher levels of stress experience more injuries, especially without a good support group",
+   "Athletes' perception that playing with pain is valued by friends, family, teammates, and coaches is a social factor in injury"
+  ],
+  "answer": 1,
+  "explain": "The slides state that injury-prone personality traits have NOT been successfully identified and measured, so the claim that they have is false. The other three options are stated directly: physical factors are the primary causes, higher life stress relates to more injuries, and the perceived value of playing with pain is a social factor. The item traps students who assume personality research in injury has been as productive as stress research. (L10 slide 10)",
+  "low": false
+ },
+ {
+  "id": "l10-03",
+  "topic": "L10",
+  "tag": "L10-损伤成因",
+  "q": "A soccer player dealing with a family financial crisis fails to notice an opponent approaching from the side of her visual field and is injured in the collision. According to the lecture, which stress mechanism best explains this injury?",
+  "options": [
+   "Attentional disruption through reduced peripheral attention",
+   "Internalization of the sport ethic",
+   "Identity loss following injury",
+   "Learned worthlessness when injured"
+  ],
+  "answer": 0,
+  "explain": "Stress disrupts an athlete's attention by reducing peripheral attention, and increased state anxiety produces distracting irrelevant thoughts; failing to see an opponent at the edge of the visual field is exactly this mechanism. The sport ethic and feelings of worthlessness explain why athletes play while hurt, not why stress narrows attention, and identity loss is a reaction to injury rather than a cause. (L10 slide 13)",
+  "low": false
+ },
+ {
+  "id": "l10-04",
+  "topic": "L10",
+  "tag": "L10-悲伤反应",
+  "q": "In Hardy and Crace's (1990) grief response process, an injured athlete who feels bitter and frustrated and keeps asking \"why me\" is in which stage?",
+  "options": [
+   "Bargaining",
+   "Denial",
+   "Depression",
+   "Anger"
+  ],
+  "answer": 3,
+  "explain": "Anger is defined as feelings of blame, frustration, and bitterness, including asking \"why me\". Bargaining is the tempting distractor because it also involves grappling with the situation, but it refers to attempts to bargain or rationalize to avoid reality rather than to blame and bitterness. Denial is refusal to accept the facts, and depression involves self-worth becoming an issue. (L10 slide 17)",
+  "low": false
+ },
+ {
+  "id": "l10-05",
+  "topic": "L10",
+  "tag": "L10-悲伤反应",
+  "q": "Which statement best reflects current evidence on injured athletes' emotional reactions, as presented in the lecture?",
+  "options": [
+   "Athletes move through the grief stages in a fixed, predetermined order",
+   "Athletes show no emotions resembling grief after injury",
+   "Athletes may show grief-like emotions but do not follow a set, stereotypical pattern",
+   "Only athletes with prior mental illness show grief-like reactions to injury"
+  ],
+  "answer": 2,
+  "explain": "Evidence shows that injured athletes may exhibit many grief-like emotions but do not follow a set, stereotypical pattern, which is why MPCs now recommend viewing typical responses to injury flexibly. The first option is the classic trap: it describes the stage model itself rather than what the evidence supports. The slides never claim grief emotions are absent or limited to athletes with prior mental illness. (L10 slide 18)",
+  "low": false
+ },
+ {
+  "id": "l10-06",
+  "topic": "L10",
+  "tag": "L10-从业者角色",
+  "q": "According to the lecture, athletes at risk of injury are often characterized by which combination of psychological features?",
+  "options": [
+   "Low trait anxiety, high life stress, high coping skills, and strong social support",
+   "High trait anxiety, low life stress, high avoidance coping, and strong social support",
+   "High trait anxiety, high life stress, low coping skills, low social support, and high avoidance coping",
+   "Low trait anxiety, low self-esteem, high hardiness, and low avoidance coping"
+  ],
+  "answer": 2,
+  "explain": "The first role of sport psychology practitioners is to identify athletes at risk of injury, who are often characterized by a combination of high trait anxiety, high life stress, low psychological and coping skills, low social support, and high avoidance coping. The distractors flip one or two directions in this profile, such as making anxiety low or support strong, which is the kind of direction trap the instructor favours. (L10 slide 23)",
+  "low": false
+ },
+ {
+  "id": "l10-07",
+  "topic": "L10",
+  "tag": "L10-社会支持",
+  "q": "Which of the following statements about social support for injured athletes is FALSE?",
+  "options": [
+   "Social support helps reduce stress, enhance mood, and improve treatment adherence",
+   "The need for social support is greatest when rehabilitation is slow or setbacks occur",
+   "Social support can be negative if the provider lacks credibility in the athlete's eyes or forces support on the athlete",
+   "Social support is always beneficial regardless of who provides it or how it is delivered"
+  ],
+  "answer": 3,
+  "explain": "The slides explicitly note that social support can be negative when the provider does not have a good relationship with the athlete, lacks credibility, or forces support on the athlete, so support is not always beneficial. The other three options restate slide content on the benefits of support, when the need is greatest, and the conditions under which it backfires. (L10 slide 29)",
+  "low": false
+ },
+ {
+  "id": "l10-08",
+  "topic": "L10",
+  "tag": "L10-脑震荡",
+  "q": "According to the NCAA data by Chandran et al. (2022) presented in the lecture, which of the following is TRUE?",
+  "options": [
+   "Concussions were substantially more common in practice than in competition",
+   "Men's ice hockey had the highest concussion incidence of the 23 NCAA sports examined",
+   "Women's soccer had the highest concussion incidence of all NCAA sports examined",
+   "The overall concussion incidence was 4.13 concussions per 100 athlete-exposures"
+  ],
+  "answer": 1,
+  "explain": "Chandran et al. (2022) found that men's ice hockey had the highest concussion incidence of the 23 NCAA sports examined. Concussions were substantially more common in competition than practice, which reverses the first option; women's soccer was among the highest-rate sports but not the highest; and the overall rate was 4.13 per 10,000 athlete-exposures, not per 100, which is a number trap. (L10 slide 32)",
+  "low": false
+ },
+ {
+  "id": "l10-09",
+  "topic": "L10",
+  "tag": "L10-脑震荡",
+  "q": "In André-Morin et al.'s (2017) study of CIS female athletes with prolonged concussion symptoms, which of the following accurately describes the study?",
+  "options": [
+   "Participants were interviewed while still symptomatic and awaiting medical clearance",
+   "Results were grouped into physical symptoms and return-to-play timelines",
+   "Five female university athletes with symptoms lasting 10 weeks to 18 months completed semi-structured interviews analysed with IPA",
+   "A large survey of male and female NCAA athletes quantified concussion rates across sports"
+  ],
+  "answer": 2,
+  "explain": "The study involved 5 CIS female athletes from volleyball, ice hockey, and rugby whose symptoms lasted 10 weeks to 18 months, interviewed in semi-structured format and analysed according to IPA guidelines. Participants had received medical clearance to return to play before the study began, which rules out the first option, and the results were grouped into academic issues and emotional and behavioural responses, not physical symptoms. The NCAA survey description belongs to Chandran et al. (2022). (L10 slide 36)",
+  "low": false
+ },
+ {
+  "id": "l10-10",
+  "topic": "L10",
+  "tag": "L10-心理准备度",
+  "q": "A hockey player has met all physical rehabilitation criteria after knee surgery, but tells the consultant he still fears reinjury and avoids full-speed drills. According to the lecture takeaways, what does this scenario best illustrate?",
+  "options": [
+   "That return-to-sport decisions should rely on physical testing because it is objective",
+   "That physical readiness does not equal psychological readiness, which includes cognitive, affective, and behavioural dimensions",
+   "That the athlete is in the bargaining stage of the grief response",
+   "That psychological readiness causes better physical-function outcomes"
+  ],
+  "answer": 1,
+  "explain": "Physical readiness is not the same as psychological readiness, which comprises cognitive appraisals, affective components such as fears about re-injury, and behavioural components such as approach-avoidance behaviours; this athlete shows affective and behavioural deficits despite medical clearance. The last option is a trap: the slides stress that the associations between readiness and outcomes do not establish that readiness alone causes better outcomes. (L10 slide 51)",
+  "low": false
+ },
+ {
+  "id": "l10-11",
+  "topic": "L10",
+  "tag": "L10-转型类型",
+  "q": "Using the classification of transitions by predictability (Stambulova & Henriksen, 2025), a career-ending injury, a junior-to-senior move, and a cultural transition are, respectively, examples of which types?",
+  "options": [
+   "Normative, non-normative, quasi-normative",
+   "Quasi-normative, normative, non-normative",
+   "Non-normative, normative, quasi-normative",
+   "Non-normative, quasi-normative, normative"
+  ],
+  "answer": 2,
+  "explain": "Injury is the slide example of a non-normative, hardly predictable transition; junior to senior is the example of a normative, highly predictable transition; and cultural transitions are quasi-normative, predictable for certain groups of athletes. The distractors shuffle the same three labels across the examples, testing whether students can place each example correctly rather than merely recognize the terms. (L10 slide 57)",
+  "low": false
+ },
+ {
+  "id": "l10-12",
+  "topic": "L10",
+  "tag": "L10-转型理论",
+  "q": "In the push-pull framework of athletes' retirement decisions (Fernandez et al., 2007), a veteran athlete who wants to leave sport but stays because she perceives serious financial risks in life after retirement is influenced by which factor?",
+  "options": [
+   "Push",
+   "Anti-push",
+   "Pull",
+   "Anti-pull"
+  ],
+  "answer": 3,
+  "explain": "Anti-pull factors are perceived risks of retirement that discourage leaving sport, which matches fearing financial risk after retiring. Anti-push is the tempting distractor but refers to factors that reduce the pressure to retire rather than perceived risks of life after sport. Push factors are negative experiences encouraging retirement and pull factors are positive opportunities outside sport attracting athletes toward retirement. (L10 slide 64)",
+  "low": false
+ },
+ {
+  "id": "l12-01",
+  "topic": "L12",
+  "tag": "L12-PST基础",
+  "q": "Which of the following best describes psychological skills training (PST) as defined in Dr. Bloom's guest lecture?",
+  "options": [
+   "A quick-fix set of techniques applied identically to all athletes before major competitions",
+   "The systematic and consistent practice of mental skills to enhance performance or increase enjoyment and satisfaction",
+   "A diagnostic process for identifying psychopathology in problem athletes",
+   "A branch of psychiatry focused on treating emotionally ill performers"
+  ],
+  "answer": 1,
+  "explain": "PST is the systematic and consistent practice of mental or psychological skills to enhance performance or increase enjoyment and satisfaction, and it requires training over time and must be individualized. The first option combines two explicit myths, that PST provides quick-fix solutions and is a canned product, while the other two options confuse mental training with clinical psychology and psychiatry, which the lecture says it is markedly different from. (L12 slide 3)",
+  "low": false
+ },
+ {
+  "id": "l12-02",
+  "topic": "L12",
+  "tag": "L12-PST基础",
+  "q": "According to research on elite athletes presented in the lecture, which of the following is NOT a way that most successful athletes differ from less successful ones?",
+  "options": [
+   "They have higher confidence and greater self-regulation of arousal",
+   "They have more positive thoughts and images",
+   "They have more determination or commitment",
+   "They have greater innate talent that makes mental training unnecessary"
+  ],
+  "answer": 3,
+  "explain": "The listed differences are higher confidence, greater self-regulation of arousal, better communication, more positive thoughts and images, and more determination or commitment; innate talent making mental training unnecessary is not among them. That distractor echoes the nature-versus-nurture myth listed among the reasons people neglect PST, so it should be recognized as a misconception rather than a research finding. (L12 slide 4)",
+  "low": false
+ },
+ {
+  "id": "l12-03",
+  "topic": "L12",
+  "tag": "L12-PST误区",
+  "q": "A coach declines to hire a mental performance consultant, saying mental skills only matter for athletes who have psychological problems. According to the lecture, this reflects which barrier to the use of PST?",
+  "options": [
+   "A common misconception about PST, namely that it is only for problem athletes",
+   "The lack of truly trained professionals",
+   "An accurate understanding of the scope of PST",
+   "The negative perception of psychiatrists among the general public"
+  ],
+  "answer": 0,
+  "explain": "The belief that PST is only for problem athletes is one of the listed misconceptions explaining why psychological skills training is neglected, alongside lack of knowledge, lack of time, nature versus nurture, and the quick-fix belief. Lack of trained professionals and negative perceptions of psychologists are separate reasons for low service use, and the coach's belief is a myth rather than an accurate account of PST's scope. (L12 slide 5)",
+  "low": false
+ },
+ {
+  "id": "l12-04",
+  "topic": "L12",
+  "tag": "L12-咨询定义",
+  "q": "According to Strawbridge and Woolfe (2009), as cited in the lecture, how did counseling psychology emerge relative to clinical psychology?",
+  "options": [
+   "As a discipline focused on standardized diagnosis and treatment of psychopathology",
+   "As a replacement for clinical psychology in sport settings",
+   "As a discipline more focused on wellness, optimal functioning, and normal development across the life span",
+   "As a discipline restricted to career counseling for retiring athletes"
+  ],
+  "answer": 2,
+  "explain": "Counseling psychology has its roots in clinical psychology but emerged as a discipline more focused on wellness, optimal functioning, and normal development across the life span. The first option describes clinical psychology itself, which addresses diagnosis of psychopathology through standardized assessment and treatment, making it the key exact-wording trap. The lecture presents counseling as the underpinning of sport psychology practice, not a replacement for clinical psychology or a retirement-only service. (L12 slide 9)",
+  "low": false
+ },
+ {
+  "id": "l12-05",
+  "topic": "L12",
+  "tag": "L12-咨询师特征",
+  "q": "A mental performance consultant notices that an athlete she works with is showing signs of an eating disorder. According to the characteristics of effective consultants in the lecture, what should she do?",
+  "options": [
+   "Treat the eating disorder herself using mental skills such as imagery and goal setting",
+   "Ignore the issue because it falls outside performance enhancement",
+   "Apply a standardized psychological skills package to restore the athlete's routines",
+   "Refer the athlete to an appropriate professional for the clinical issue"
+  ],
+  "answer": 3,
+  "explain": "Effective consultants refer athletes to an appropriate professional for clinical issues such as eating disorders, depression, and alcohol and substance abuse. Attempting to treat the disorder herself confuses mental performance consulting with clinical psychology, which the lecture distinguishes sharply, and a standardized package reflects the canned approach characteristic of ineffective consultants. (L12 slide 12)",
+  "low": false
+ },
+ {
+  "id": "l12-06",
+  "topic": "L12",
+  "tag": "L12-咨询师特征",
+  "q": "Which of the following is a characteristic of INEFFECTIVE sport psychology consultants, according to the lecture?",
+  "options": [
+   "Relying on a canned approach when implementing psychological skills",
+   "Having strong backgrounds as active participants in sport",
+   "Running a process that is respectful, mutually interactive, positive, and uplifting for the client",
+   "Possessing an understanding of the art and science of coaching"
+  ],
+  "answer": 0,
+  "explain": "Ineffective consultants rely on a canned approach, have poor interpersonal skills, lack sensitivity, and lack specific psychology knowledge to apply to the sport setting. The other three options are characteristics of effective consultants, so the item tests whether students can keep the two lists apart rather than recognizing generally positive-sounding statements. (L12 slide 13)",
+  "low": false
+ },
+ {
+  "id": "l12-07",
+  "topic": "L12",
+  "tag": "L12-金牌档案",
+  "q": "The Gold Medal Profile for Psychology in Sport (Durand-Bush et al., 2023) integrates how many mental performance competencies, grouped under which broad categories?",
+  "options": [
+   "Three competencies grouped under eleven categories",
+   "Eleven competencies grouped under fundamental, self-regulation, and interpersonal categories, with mental health as an overarching construct",
+   "Eleven competencies grouped under cognitive, affective, and behavioural categories",
+   "Four competencies grouped under motivation, confidence, resilience, and teamwork"
+  ],
+  "answer": 1,
+  "explain": "The GMP integrates 11 mental performance competencies grouped under three broad categories, fundamental, self-regulation, and interpersonal, with mental health as an overarching construct influencing mental and athletic performance. The cognitive, affective, behavioural triad belongs to psychological readiness after injury, not the GMP, and the other options invert or shrink the numbers, which is the kind of number trap to expect. (L12 slide 14)",
+  "low": false
+ },
+ {
+  "id": "l12-08",
+  "topic": "L12",
+  "tag": "L12-金牌档案",
+  "q": "In the Gold Medal Profile (Durand-Bush et al., 2023), an athlete who uses the Individual Zone of Optimal Functioning to identify and manage her emotional and arousal responses is drawing on a competency from which category?",
+  "options": [
+   "Fundamental",
+   "Interpersonal",
+   "Self-regulation",
+   "Mental health"
+  ],
+  "answer": 2,
+  "explain": "Emotion and arousal regulation sits in the self-regulation category, and the slides note that the IZOF can be useful for identifying and managing emotional and arousal responses. Fundamental is the tempting distractor because arousal control sounds foundational, but that category contains motivation, confidence, and resilience, while interpersonal covers relationships, leadership, teamwork, and communication, and mental health is the overarching construct rather than a competency category for this skill. (L12 slide 17)",
+  "low": false
+ },
+ {
+  "id": "l12-09",
+  "topic": "L12",
+  "tag": "L12-花滑咨询",
+  "q": "In Dr. Bloom's consulting work with Olympic figure skaters, the instruction that from the moment the pair gets on the airplane until they receive their scores they must display images of being together and serious in everything they do refers to which key to success?",
+  "options": [
+   "Synchronicity",
+   "Competition togetherness",
+   "Self-control",
+   "Personal preparation"
+  ],
+  "answer": 1,
+  "explain": "Competition togetherness is defined exactly this way, displaying images of togetherness from the airplane until the scores arrive, including sitting on a bus or eating at a table. Synchronicity is the tempting distractor but refers to moving together or in unison for the combined score, self-control refers to avoiding amorous relations and signals, and personal preparation means parking personal problems at the door before entering the rink. (L12 slide 23)",
+  "low": false
+ },
+ {
+  "id": "l12-10",
+  "topic": "L12",
+  "tag": "L12-冰球咨询",
+  "q": "Which of the following statements about gaining entry as a consultant in professional hockey is FALSE, according to the lecture?",
+  "options": [
+   "The consultant should actively approach teams to offer services, rather than waiting to be approached",
+   "The consultant may gain entry as a member of the medical support team",
+   "Approval of the general manager or ownership is part of gaining entry",
+   "Networking through relationships with coaches and previous experience help a consultant gain entry"
+  ],
+  "answer": 0,
+  "explain": "The lecture states plainly that they approach you, you do not approach them, so claiming the consultant should actively solicit teams reverses the slide and is false. Entry routes include being a member of the medical support team, obtaining approval of the GM or ownership, networking through relationships with coaches, and previous experience, all stated on the gaining-entry slides. (L12 slide 25)",
+  "low": false
+ },
+ {
+  "id": "l13-01",
+  "topic": "L13",
+  "tag": "L13-正念",
+  "q": "The definition of mindfulness as the intentional allocation of attentional resources to the present moment, without judgement, was proposed by which author?",
+  "options": [
+   "Vealey (2007)",
+   "Kabat-Zinn (1990)",
+   "Locke and Latham (1985)",
+   "Si et al. (2024)"
+  ],
+  "answer": 1,
+  "explain": "The slides attribute this exact definition of mindfulness to Kabat-Zinn (1990). Vealey (2007) defined goals, Locke and Latham (1985) described goal-setting mechanisms, and Si et al. (2024) is the meta-analysis cited for mindfulness evidence, so each distractor reuses a real author from the wrong context. (L13 slide 9)",
+  "low": false
+ },
+ {
+  "id": "l13-02",
+  "topic": "L13",
+  "tag": "L13-正念",
+  "q": "Which of the following is FALSE regarding the structure of an effective mindfulness session as presented in class?",
+  "options": [
+   "The guide directs attention to easily accessible sensations because sensations cannot escape the present moment, while the mind can",
+   "Deeper breathing patterns such as 4-6, 4-7-8 and 4-4-4-4 can help reduce anxiety",
+   "During the body scan, athletes should immediately suppress any negative thought and force their attention back to breathing",
+   "The session closes with acceptance and gratitude, reminding athletes they have earned their place"
+  ],
+  "answer": 2,
+  "explain": "The slides explicitly say athletes should give themselves permission to explore where a thought or emotion comes from, without judgement, and only then return to their sensations; suppression contradicts the non-judgmental core of mindfulness. The other three options accurately describe the guided voice rationale, the breathing patterns, and the closing acceptance and gratitude stage. (L13 slides 13-17)",
+  "low": false
+ },
+ {
+  "id": "l13-03",
+  "topic": "L13",
+  "tag": "L13-正念",
+  "q": "During a guided mindfulness session, a hockey player notices his mind drifting to a turnover he committed last game. According to the observation of thoughts and emotions stage, what should he do?",
+  "options": [
+   "Allow himself to explore where the thought is taking him without judgement, then return to the sensations he had been focusing on",
+   "Judge the thought as unproductive and replace it with an affirmation statement",
+   "Open his eyes and end the session, since dwelling on mistakes means mindfulness has failed",
+   "Shift to imagining a successful play to build confidence instead"
+  ],
+  "answer": 0,
+  "explain": "The slides state that the mind naturally goes where emotions take it, and athletes are encouraged to follow the thought to its conclusion without judgement before returning to the sensations already focused on, such as breathing or the body scan. Replacing thoughts with affirmations is a self-talk control technique from the goal-setting lecture, not a mindfulness step, which makes it the tempting confusion. (L13 slide 16)",
+  "low": false
+ },
+ {
+  "id": "l13-04",
+  "topic": "L13",
+  "tag": "L13-意象定义",
+  "q": "According to the lecture, what distinguishes imagery from visualization?",
+  "options": [
+   "Imagery is used only in training, whereas visualization is used only in competition",
+   "Visualization is a scientific term, whereas imagery is purely anecdotal",
+   "Imagery involves actual muscle movement, whereas visualization is purely mental",
+   "Visualization typically emphasizes sight, whereas imagery can involve multiple senses such as visual, kinesthetic, auditory, tactile and olfactory"
+  ],
+  "answer": 3,
+  "explain": "The slides define both as forms of mental simulation, creating or recreating an experience in the mind, but note that visualization typically emphasizes sight while imagery can involve multiple senses. The term is also called mental rehearsal or mental practice; no distinction by setting or by scientific status is made. (L13 slide 22)",
+  "low": false
+ },
+ {
+  "id": "l13-05",
+  "topic": "L13",
+  "tag": "L13-意象理论",
+  "q": "A coach explains that imagery helps her athletes because it acts as a coding system that helps them understand and organize movement patterns, like a mental blueprint. Which theory of how imagery works is she describing?",
+  "options": [
+   "Psychoneuromuscular Theory",
+   "Symbolic Learning Theory",
+   "Bioinformational Theory",
+   "Psychological Skills Hypothesis"
+  ],
+  "answer": 1,
+  "explain": "Symbolic Learning Theory holds that imagery creates a mental blueprint, acting as a coding system that helps athletes understand and organize movement patterns. The tempting distractor is Psychoneuromuscular Theory, but that theory concerns subtle muscle activity produced by imagining a movement, not cognitive coding of patterns. (L13 slide 24)",
+  "low": false
+ },
+ {
+  "id": "l13-06",
+  "topic": "L13",
+  "tag": "L13-意象理论",
+  "q": "While imagining throwing a baseball, an athlete vividly pictures the visual features of the catcher's glove and the texture and feel of the ball. Within Bioinformational Theory, these elements are examples of what?",
+  "options": [
+   "Response propositions",
+   "Controllability cues",
+   "Stimulus propositions",
+   "Motivational general-arousal imagery"
+  ],
+  "answer": 2,
+  "explain": "Bioinformational Theory distinguishes stimulus propositions, which describe what the athlete is experiencing in the situation, from response propositions, which describe how the athlete is responding. The glove and the feel of the ball are features of the situation, whereas muscle activation in the arm and shoulder or cardiovascular activation would be response propositions, the tempting distractor. (L13 slides 26-27)",
+  "low": false
+ },
+ {
+  "id": "l13-07",
+  "topic": "L13",
+  "tag": "L13-意象原则",
+  "q": "According to the lecture, what are the two key principles of effective imagery?",
+  "options": [
+   "Vividness, meaning recreating the experience as realistically as possible, and controllability, meaning manipulating the image so it unfolds as intended",
+   "Specificity, meaning imaging a precise skill, and temporality, meaning imaging in real time",
+   "Frequency, meaning imaging daily, and duration, meaning long imagery sessions",
+   "Internal perspective, meaning first-person view, and external perspective, meaning third-person view"
+  ],
+  "answer": 0,
+  "explain": "The slides list exactly two key principles: vividness, which involves including senses, emotions and environmental details to recreate the experience realistically, and controllability, which means manipulating the image so that it unfolds as intended. Perspective is a PETTLEP component rather than one of the two key principles, and specificity and temporality are goal attributes from the goal-setting lecture. (L13 slide 29)",
+  "low": false
+ },
+ {
+  "id": "l13-08",
+  "topic": "L13",
+  "tag": "L13-意象类型",
+  "q": "A swimmer spends time before finals imagining herself remaining confident, in control and mentally tough regardless of what happens in the race. In the Analytical Model of imagery types, this is best classified as what?",
+  "options": [
+   "Cognitive Specific",
+   "Cognitive General",
+   "Motivational Specific",
+   "Motivational General - Mastery"
+  ],
+  "answer": 3,
+  "explain": "In the Analytical Model, Motivational General - Mastery imagery involves imagining confidence, control and mental toughness. Motivational Specific would involve imagining achievement of a specific goal, Cognitive Specific a particular movement or technique, and Cognitive General routines, strategies or game plans, so each distractor names a real cell of the model that does not fit the scenario. (L13 slide 30)",
+  "low": false
+ },
+ {
+  "id": "l13-09",
+  "topic": "L13",
+  "tag": "L13-PETTLEP",
+  "q": "Following the PETTLEP model, a sprinter makes sure her imagined 100 m race lasts about as long as her actual race, rather than running the image in slow motion. Which PETTLEP component is she applying?",
+  "options": [
+   "Physical",
+   "Timing",
+   "Task",
+   "Perspective"
+  ],
+  "answer": 1,
+  "explain": "The Timing component of PETTLEP specifies replicating real-time speed and duration of the performance. Physical refers to replicating sensations and state, Task to the demands of the skill, and Perspective to choosing an internal or external point of view, so the distractors are other genuine components misapplied to this behaviour. (L13 slide 36)",
+  "low": false
+ },
+ {
+  "id": "l13-10",
+  "topic": "L13",
+  "tag": "L13-意象评估",
+  "q": "Which of the following statements about the tools used in the Evaluate and Refine phase of an imagery training program is FALSE?",
+  "options": [
+   "The Movement Imagery Questionnaire - Revised (MIQ-R) assesses visual and kinesthetic imagery abilities",
+   "The Vividness of Movement Imagery Questionnaire - 2 (VMIQ-2) assesses the vividness of movement imagery",
+   "The Sport Imagery Questionnaire (SIQ) measures the vividness and controllability of a single imagery type",
+   "The Test of Performance Strategies (TOPS) and the Ottawa Mental Skills Assessment Tool (OMSAT) assess broader psychological skills"
+  ],
+  "answer": 2,
+  "explain": "The SIQ measures the frequency of use of the five types of imagery from the Analytical Model, not the vividness or controllability of one type; vividness is the focus of the VMIQ-2. The other options correctly match each questionnaire to what the slides say it assesses. (L13 slide 37)",
+  "low": false
+ },
+ {
+  "id": "l13-11",
+  "topic": "L13",
+  "tag": "L13-科学证据",
+  "q": "In the six-week study of 40 gymnasts by Smith et al. (2007), which pattern of results was found across the four groups?",
+  "options": [
+   "Physical practice and PETTLEP imagery both produced significant improvement, while basic imagery and the control group did not improve significantly",
+   "All three intervention groups improved significantly more than the control group",
+   "Basic imagery outperformed PETTLEP imagery because it was easier to sustain",
+   "Only physical practice improved performance, showing imagery has no effect"
+  ],
+  "answer": 0,
+  "explain": "PETTLEP imagery produced the same significant positive effect on performance as physical practice, whereas basic imagery and the control group showed no significant improvement; the study also had no retention test. The second option is the tempting distractor because it wrongly credits basic imagery, which the slides stress had no effect, supporting the point that more complex or realistic techniques may be more effective than basic approaches. (L13 slide 44)",
+  "low": false
+ },
+ {
+  "id": "l14-01",
+  "topic": "L14",
+  "tag": "L14-目标定义",
+  "q": "A goal was defined as a target, or a specific standard or accomplishment that one strives to attain, which must be incorporated into a systematic mental training program. Which author provided this definition?",
+  "options": [
+   "Locke and Latham (1985)",
+   "Kabat-Zinn (1990)",
+   "Vealey (2007)",
+   "Hardy, Hall and Hardy (2005)"
+  ],
+  "answer": 2,
+  "explain": "The slides attribute this definition of goals to Vealey (2007). Locke and Latham (1985) are cited for the mechanisms by which goals improve performance, Kabat-Zinn (1990) defined mindfulness, and Hardy, Hall and Hardy (2005) developed the self-talk use questionnaire, so each distractor is a real author attached to the wrong concept. (L14 slide 3)",
+  "low": false
+ },
+ {
+  "id": "l14-02",
+  "topic": "L14",
+  "tag": "L14-目标机制",
+  "q": "According to Locke and Latham (1985), which of the following is NOT one of the mechanisms through which goals improve performance?",
+  "options": [
+   "Directing attention",
+   "Reducing the need for feedback from coaches",
+   "Mobilizing effort and fostering persistence",
+   "Promoting the development of new learning strategies"
+  ],
+  "answer": 1,
+  "explain": "Locke and Latham (1985) proposed that goals direct attention, mobilize effort, foster persistence, promote the development of new learning strategies, and enhance self-confidence and motivation. Feedback is listed on the slides as a moderator of goal effectiveness, not something goals eliminate, which is what makes that option the trap. (L14 slide 4)",
+  "low": false
+ },
+ {
+  "id": "l14-03",
+  "topic": "L14",
+  "tag": "L14-目标类型",
+  "q": "A hockey coach tells his defenceman to keep his head up while carrying the puck during every shift. What type of goal is this?",
+  "options": [
+   "A process goal, because it targets a specific behaviour under the athlete's full control during performance",
+   "An outcome goal, because it will help the team win games",
+   "A performance goal, because it compares the athlete to his previous games",
+   "A SMART goal, because it is specific and measurable"
+  ],
+  "answer": 0,
+  "explain": "Process goals focus on the specific actions a person must engage in during performance or training, are under the athlete's full control, and are adjustable; keeping the head up while carrying the puck is the slide's own example. Performance goals involve standards relative to one's previous performance, and outcome goals involve competitive results, so both distractors describe different goal types. (L14 slide 7)",
+  "low": false
+ },
+ {
+  "id": "l14-04",
+  "topic": "L14",
+  "tag": "L14-目标类型",
+  "q": "A goaltender sets the goal of improving her save percentage each game relative to her earlier games this season. This is best classified as which type of goal?",
+  "options": [
+   "An outcome goal",
+   "A process goal",
+   "A collective goal",
+   "A performance goal"
+  ],
+  "answer": 3,
+  "explain": "Performance goals focus on achieving standards relative to one's own previous performance or perception of one's abilities, and improving save percentage each game is the slide's example. The outcome-goal distractor is tempting because save percentage relates to game results, but outcome goals specifically focus on social comparison and the results of contests between opponents, such as winning a game or championship. (L14 slide 8)",
+  "low": false
+ },
+ {
+  "id": "l14-05",
+  "topic": "L14",
+  "tag": "L14-目标类型",
+  "q": "Which of the following statements about outcome goals is FALSE according to the lecture?",
+  "options": [
+   "They focus on social comparison and competitive results, such as winning a championship",
+   "They are under the full control of the athlete and are easily adjustable",
+   "They can lead to anxiety before and during competition, although they help short-term motivation",
+   "Setting only outcome goals is dangerous because, despite superior effort, an athlete may still finish second"
+  ],
+  "answer": 1,
+  "explain": "It is process goals that are under the athlete's full control and adjustable; outcome goals offer little control because they depend on opponents. The other statements match the slides, including the point that most athletes set only outcome goals even though this can be psychologically costly, which is why coaches are advised to emphasize performance and process goals. (L14 slides 9-10)",
+  "low": false
+ },
+ {
+  "id": "l14-06",
+  "topic": "L14",
+  "tag": "L14-负性自我对话",
+  "q": "Standing over his tee shot, a golfer repeats to himself not to hit the ball into the water, and then drives straight into the water. Which concept from the lecture best explains this?",
+  "options": [
+   "Thought-stoppage",
+   "Directional interpretation",
+   "Ironic processing",
+   "Motivational drive self-talk"
+  ],
+  "answer": 2,
+  "explain": "Ironic processing describes how trying not to perform a negative action makes that event more likely to occur, and driving into the water in golf is the slide's own example. Thought-stoppage is the tempting distractor, but it is a technique for controlling self-talk by using cue words like Stop, not an explanation for why the unwanted action happened. (L14 slide 24)",
+  "low": false
+ },
+ {
+  "id": "l14-07",
+  "topic": "L14",
+  "tag": "L14-SMART",
+  "q": "In the SMART guidelines for goal setting as presented in this course, what does the letter A stand for?",
+  "options": [
+   "Adjustable, meaning one should not be afraid to modify the goal if necessary, for example due to less playing time or an injury",
+   "Achievable, meaning the goal must be guaranteed to be reached",
+   "Accountable, meaning a coach must monitor the goal",
+   "Ambitious, meaning the goal should be as difficult as possible"
+  ],
+  "answer": 0,
+  "explain": "On the slides, SMART stands for Specific, Measurable, Adjustable, Realistic and Timely, and the A explicitly refers to adjusting the goal when circumstances such as injury or reduced playing time change. Achievable is the common everyday version of the acronym and is the exact-wording trap; the realistic element is covered by the R, which calls for moderately difficult goals. (L14 slide 19)",
+  "low": false
+ },
+ {
+  "id": "l14-08",
+  "topic": "L14",
+  "tag": "L14-目标属性",
+  "q": "In the framework of goal effectiveness presented in class, difficulty, specificity, temporality and collectivity belong to which category, and commitment, ability, feedback and complexity belong to which?",
+  "options": [
+   "Both lists are attributes of effective goals",
+   "Both lists are moderators of effective goals",
+   "The first list contains moderators and the second contains attributes",
+   "The first list contains attributes of effective goals and the second contains moderators of effective goals"
+  ],
+  "answer": 3,
+  "explain": "The slides present difficulty, specificity, temporality and collectivity as attributes of effective goals, while commitment, ability, feedback and complexity are moderators that influence goal effectiveness. Reversing the two lists is the classic placement trap, since all eight terms genuinely appear in the framework. (L14 slide 5)",
+  "low": false
+ },
+ {
+  "id": "l14-09",
+  "topic": "L14",
+  "tag": "L14-自我对话类型",
+  "q": "Before a championship race, a nervous sprinter quietly tells herself to breathe and stay loose in order to relax. In the typology of self-talk functions, this is best described as what?",
+  "options": [
+   "Instructional self-talk aimed at skill execution",
+   "Motivational self-talk of the arousal type, used for relaxing before competition",
+   "Motivational self-talk of the drive type, used for increasing effort",
+   "Negative self-talk, because it acknowledges nervousness"
+  ],
+  "answer": 1,
+  "explain": "Self-talk serves two functions, instructional and motivational, and within the motivational function the slides distinguish mastery for building self-confidence, arousal for relaxing before competition, and drive for increasing effort. Relaxing before a race is the arousal subtype; instructional self-talk, such as remembering to bend your knees, targets skill development and execution rather than emotional state. (L14 slide 23)",
+  "low": false
+ },
+ {
+  "id": "l14-10",
+  "topic": "L14",
+  "tag": "L14-自我对话评估",
+  "q": "Which of the following correctly describes the self-talk grid as an assessment tool?",
+  "options": [
+   "It is a 59-item self-report instrument with four sections measuring frequency of self-talk",
+   "It measures all six dimensions of self-talk in detail",
+   "Athletes place checks on a 9x9 grid indicating the valence (positive vs. negative) and directional interpretation (motivating vs. de-motivating) of their self-talk",
+   "It was developed by Hardy, Hall and Hardy (2005)"
+  ],
+  "answer": 2,
+  "explain": "The self-talk grid measures two dimensions, valence and directional interpretation, with athletes placing checks on a 9x9 grid and optionally adding content. Its stated limitation is that it does not always give a detailed account and measures only two of six dimensions of self-talk; the 59-item instrument by Hardy, Hall and Hardy (2005) is the separate self-talk use questionnaire, which the first and last distractors confuse with the grid. (L14 slide 25)",
+  "low": false
+ },
+ {
+  "id": "l14-11",
+  "topic": "L14",
+  "tag": "L14-自我对话评估",
+  "q": "The self-talk use questionnaire of Hardy, Hall and Hardy (2005) contains four sections. Which option correctly lists what these sections examine?",
+  "options": [
+   "When athletes use self-talk, what they say to themselves, why they talk to themselves, and how they use self-talk",
+   "Valence, directional interpretation, frequency and content of self-talk",
+   "Instructional, motivational, positive and negative self-talk",
+   "Thought-stoppage, reframing, affirmation statements and changing negative thoughts to positive"
+  ],
+  "answer": 0,
+  "explain": "The 59-item self-report instrument measures the frequency of self-talk through four sections examining when, what, why and how athletes use self-talk. Valence and directional interpretation are the two dimensions of the self-talk grid, and thought-stoppage, reframing and affirmations are techniques for controlling self-talk, not sections of the questionnaire. (L14 slide 26)",
+  "low": false
+ },
+ {
+  "id": "l15-01",
+  "topic": "L15",
+  "tag": "L15-唤醒与焦虑",
+  "q": "According to the lecture's distinction between arousal and anxiety, which of the following statements about arousal is FALSE?",
+  "options": [
+   "Arousal is a physiological and psychological activation",
+   "Arousal ranges on a continuum from deep sleep to peak activation",
+   "Arousal is an inherently unpleasant state of activation",
+   "The ideal level of arousal can depend on task demands, such as putting versus tackling"
+  ],
+  "answer": 2,
+  "explain": "The slides state that arousal is neither pleasant nor unpleasant; it is simply activation along a continuum. It is anxiety, not arousal, that is defined as a negative emotion experienced when facing a real or imagined threat. The tempting distractor transfers the negative valence of anxiety onto arousal. (L15 slides 3-4)",
+  "low": false
+ },
+ {
+  "id": "l15-02",
+  "topic": "L15",
+  "tag": "L15-焦虑维度",
+  "q": "Minutes before her routine, a figure skater notices clammy hands, a racing heart, and muscle tension, but reports no particular worries or apprehension. Her experience best illustrates",
+  "options": [
+   "cognitive anxiety",
+   "somatic anxiety",
+   "trait anxiety",
+   "low arousal"
+  ],
+  "answer": 1,
+  "explain": "Somatic anxiety is the physical side of anxiety, referring to automatic bodily responses such as clammy hands, sweating, racing heart, and muscle tension. Cognitive anxiety is the mental side, reflecting worry, concern, apprehension, and self-focus, which she explicitly does not report. (L15 slide 5)",
+  "low": false
+ },
+ {
+  "id": "l15-03",
+  "topic": "L15",
+  "tag": "L15-焦虑维度",
+  "q": "A swimmer tends to perceive most situations in everyday life as threatening, regardless of whether they involve sport or competition. This general tendency best illustrates",
+  "options": [
+   "trait anxiety",
+   "state anxiety",
+   "competitive anxiety",
+   "somatic anxiety"
+  ],
+  "answer": 0,
+  "explain": "Trait anxiety is a general predisposition to perceive situations as threatening, which fits a stable tendency across many settings. State anxiety is experienced at a particular moment or in a particular setting, and competitive anxiety is experienced specifically in sport-related settings perceived as stressful. (L15 slide 6)",
+  "low": false
+ },
+ {
+  "id": "l15-04",
+  "topic": "L15",
+  "tag": "L15-焦虑反应",
+  "q": "A sprinter feels his heart pounding on the start line and interprets it as a sign that his body is ready to perform well. Within the dimensions of the anxiety response described in the lecture, this best illustrates",
+  "options": [
+   "a high intensity of symptoms",
+   "a high frequency of cognitive intrusions",
+   "a debilitative directional interpretation",
+   "a facilitative directional interpretation"
+  ],
+  "answer": 3,
+  "explain": "Directional interpretation refers to whether symptoms are perceived as facilitative/positive or debilitative/negative, based on the perceived ability to cope with the situation; reading a pounding heart as readiness is facilitative. Intensity concerns the level of symptoms from high to low, not how they are interpreted. (L15 slide 8)",
+  "low": false
+ },
+ {
+  "id": "l15-05",
+  "topic": "L15",
+  "tag": "L15-焦虑来源",
+  "q": "Which of the following statements about the sources of anxiety presented in the lecture is FALSE?",
+  "options": [
+   "Female athletes report higher intensities of competitive anxiety, although results are inconsistent",
+   "More skilled athletes tend to view anxiety as more negative than less skilled athletes",
+   "Confidence in oneself or one's team is linked to less competitive anxiety",
+   "Athletes who worry about what others think of them experience elevated competitive anxiety"
+  ],
+  "answer": 1,
+  "explain": "The slides state that more skilled athletes tend to view anxiety as MORE POSITIVE, so the direction in this option is reversed. The other three statements match the slide text on gender, self-confidence, and self-representation as sources of anxiety. (L15 slide 9)",
+  "low": false
+ },
+ {
+  "id": "l15-06",
+  "topic": "L15",
+  "tag": "L15-理论归属",
+  "q": "Which of the following author-concept pairings from the lecture is INCORRECT?",
+  "options": [
+   "Drive Theory - Hull (1951)",
+   "Inverted U Hypothesis - Yerkes and Dodson (1908)",
+   "Individualized Zones of Optimal Functioning - Hanin (2003)",
+   "The definition of choking under pressure - Hardy and Fazey (1987)"
+  ],
+  "answer": 3,
+  "explain": "The definition of choking, an acute and significant decrement in performance in high-pressure situations when typical performance is expected, is credited to Parfitt et al. (1990). Hardy and Fazey (1987) proposed the cusp catastrophe model, so this pairing swaps two sets of authors that appear near each other in the lecture. (L15 slides 11-13, 24)",
+  "low": false
+ },
+ {
+  "id": "l15-07",
+  "topic": "L15",
+  "tag": "L15-突变模型",
+  "q": "According to the cusp catastrophe model (Hardy & Fazey, 1987), a dramatic drop in performance, the catastrophe, is predicted to occur when",
+  "options": [
+   "cognitive state anxiety is low and physiological arousal is low",
+   "physiological arousal is low and cognitive state anxiety begins to rise",
+   "cognitive state anxiety is high and physiological arousal is moderately high",
+   "cognitive state anxiety is high and physiological arousal remains minimal"
+  ],
+  "answer": 2,
+  "explain": "The model predicts the catastrophe specifically when cognitive state anxiety is high AND physiological arousal is moderately high. When arousal is low, rising cognitive anxiety is actually associated with increased performance, which is why the second option is a tempting but opposite case. (L15 slides 14-15)",
+  "low": false
+ },
+ {
+  "id": "l15-08",
+  "topic": "L15",
+  "tag": "L15-突变模型",
+  "q": "In the cusp catastrophe model, when cognitive state anxiety is LOW, the relationship between physiological arousal and performance is best described as",
+  "options": [
+   "an inverted U relationship",
+   "a positive linear relationship in which more arousal always improves performance",
+   "a negative linear relationship in which more arousal always harms performance",
+   "a sudden catastrophic drop once arousal becomes moderate"
+  ],
+  "answer": 0,
+  "explain": "The model's first statement is that under low cognitive state anxiety, physiological arousal and performance follow an inverted U relationship. The positive linear option describes Drive Theory (Hull, 1951), and the catastrophic drop only appears when cognitive anxiety is high, not low. (L15 slide 14)",
+  "low": false
+ },
+ {
+  "id": "l15-09",
+  "topic": "L15",
+  "tag": "L15-作用机制",
+  "q": "Which of the following statements about how elevated anxiety affects performance is FALSE?",
+  "options": [
+   "Increased anaerobic power from anxiety can enhance simple tasks like jumping",
+   "Narrowed attention under anxiety always harms performance because cues are inevitably lost",
+   "Elevated anxiety increases difficulties in fine motor control and dexterity",
+   "Anxious athletes are more likely to pay attention to threatening task-irrelevant cues"
+  ],
+  "answer": 1,
+  "explain": "The slides note that attentional narrowing can positively influence performance if the blocked-out cues are task-irrelevant, so it does not always harm performance. The other options reflect the listed physiological effects, enhanced anaerobic power for simple tasks but impaired fine motor control, and the attentional bias toward threatening task-irrelevant cues. (L15 slides 18-19)",
+  "low": false
+ },
+ {
+  "id": "l15-10",
+  "topic": "L15",
+  "tag": "L15-窒息现象",
+  "q": "Under playoff pressure, a veteran basketball player begins consciously monitoring every mechanical detail of her well-learned free-throw motion, and her shooting deteriorates. Which explanation of choking does this best illustrate?",
+  "options": [
+   "Catastrophe Theory",
+   "Distraction",
+   "Reinvestment",
+   "Drive Theory"
+  ],
+  "answer": 2,
+  "explain": "Reinvestment occurs when athletes under pressure start to consciously control movements, even for well-learned automatic skills; self-focus interferes with execution of an automatic skill. Distraction is the tempting alternative but involves attending to task-irrelevant information and missing task-relevant cues, not controlling one's own mechanics. (L15 slides 20, 25)",
+  "low": false
+ },
+ {
+  "id": "l15-11",
+  "topic": "L15",
+  "tag": "L15-窒息现象",
+  "q": "According to the lecture, Pressure Inurement Training (Fletcher & Sarkar, 2016) and arousal regulation techniques such as breathing and motivational self-talk are tools matched to which explanation of choking?",
+  "options": [
+   "Catastrophe Theory",
+   "Distraction",
+   "Reinvestment",
+   "The self-fulfilling prophecy"
+  ],
+  "answer": 0,
+  "explain": "The slide pairs arousal regulation techniques and Pressure Inurement Training with Catastrophe Theory, since the goal is to manage the combination of cognitive anxiety and physiological arousal. Distraction is instead addressed with pre-performance routines, instructional self-talk, and cognitive imagery, while reinvestment is addressed with task-irrelevant dual tasks. (L15 slide 26)",
+  "low": false
+ },
+ {
+  "id": "l16-01",
+  "topic": "L16",
+  "tag": "L16-自信概念",
+  "q": "Self-confidence in sport, defined as one's belief in their ability to succeed, is a definition attributed on the slides to",
+  "options": [
+   "Vealey (1986)",
+   "Feltz (1988)",
+   "Bandura (2006)",
+   "Bédard-Thom (2022)"
+  ],
+  "answer": 1,
+  "explain": "The slide credits this definition of self-confidence to Feltz (1988) and identifies it as a key factor distinguishing more successful athletes from less successful ones. Vealey (1986) proposed the Sport Confidence Model and Bandura is associated with self-efficacy, which makes these attributions tempting but wrong. (L16 slide 3)",
+  "low": false
+ },
+ {
+  "id": "l16-02",
+  "topic": "L16",
+  "tag": "L16-自信与表现",
+  "q": "Before 1954 the four-minute mile was considered an impossible barrier, yet after Roger Bannister broke it, sixteen runners achieved a sub-four-minute mile by the end of 1957. The lecture uses this example to illustrate",
+  "options": [
+   "the Inverted-U Hypothesis of confidence",
+   "trait sport confidence",
+   "performance accomplishments as a source of self-efficacy",
+   "the self-fulfilling prophecy"
+  ],
+  "answer": 3,
+  "explain": "The slide defines the self-fulfilling prophecy as expecting something to happen, thereby helping cause it to happen; once runners believed the sub-four-minute mile was possible, they accomplished it. Performance accomplishments are tempting but belong to self-efficacy theory and refer to one's own past success, not a shift in collective belief. (L16 slide 5)",
+  "low": false
+ },
+ {
+  "id": "l16-03",
+  "topic": "L16",
+  "tag": "L16-自信概念",
+  "q": "A hockey player feels certain she can read the play, anticipate where a pass will go, and make the right decision. Among the types of self-confidence presented in the lecture, this illustrates confidence in her ability to",
+  "options": [
+   "use perceptual skills",
+   "execute physical skills",
+   "use psychological skills",
+   "be physically prepared"
+  ],
+  "answer": 0,
+  "explain": "Using perceptual skills means reading situations, anticipating opponents, and making decisions, and the slide's own example is anticipating where a pass will go in hockey. Psychological skills instead involve managing emotions, maintaining focus, and coping with pressure, which makes that option the closest distractor. (L16 slides 6-7)",
+  "low": false
+ },
+ {
+  "id": "l16-04",
+  "topic": "L16",
+  "tag": "L16-最佳自信",
+  "q": "Before the Battle of the Sexes against Billie Jean King, Bobby Riggs overestimated his abilities, which the lecture notes may reduce preparation or effort and create a sense of complacency. This is presented as an example of",
+  "options": [
+   "optimal confidence",
+   "low confidence",
+   "excessive confidence",
+   "perceived competence"
+  ],
+  "answer": 2,
+  "explain": "Excessive confidence involves overestimating one's abilities, which may reduce preparation or effort and create complacency, consistent with the Inverted-U view that performance declines past an optimal point of confidence. Optimal confidence, illustrated by Muhammad Ali, means believing in one's abilities while remaining realistic and prepared. (L16 slides 11, 14)",
+  "low": false
+ },
+ {
+  "id": "l16-05",
+  "topic": "L16",
+  "tag": "L16-Vealey模型",
+  "q": "In Vealey's (1986) Sport Confidence Model, achievement, self-regulation, and the social climate are classified as",
+  "options": [
+   "types of confidence",
+   "sources of confidence",
+   "factors influencing confidence",
+   "consequences of confidence"
+  ],
+  "answer": 1,
+  "explain": "The model lists achievement, self-regulation, and social climate as the sources of confidence. Factors influencing confidence are organizational culture, personality traits, and demographics, while consequences are affect, behaviour, and cognition, the ABC triangle, so these components are easy to confuse. (L16 slide 16)",
+  "low": false
+ },
+ {
+  "id": "l16-06",
+  "topic": "L16",
+  "tag": "L16-自我效能",
+  "q": "According to self-efficacy theory as presented in the lecture, which of the following statements is FALSE?",
+  "options": [
+   "Self-efficacy is a general, trait-like confidence that transfers equally across all sport skills",
+   "Self-efficacy is an individual's belief in their ability to successfully perform a specific task",
+   "Self-efficacy theory was developed by the psychologist Albert Bandura",
+   "An athlete may feel highly capable in one skill but less confident in another"
+  ],
+  "answer": 0,
+  "explain": "Self-efficacy is explicitly described as a situation-specific form of confidence, so a general trait-like belief that transfers across all skills contradicts the theory. The remaining options restate the slide's definition, its author, and the skill-to-skill variability that follows from situation specificity. (L16 slide 17)",
+  "low": false
+ },
+ {
+  "id": "l16-07",
+  "topic": "L16",
+  "tag": "L16-自我效能",
+  "q": "A basketball player watches a teammate of similar ability master a new shooting technique and consequently feels more capable of learning it herself. Which of the six ways to build self-efficacy does this illustrate?",
+  "options": [
+   "Performance accomplishments",
+   "Verbal persuasion",
+   "Imaginal experiences",
+   "Vicarious experiences"
+  ],
+  "answer": 3,
+  "explain": "Vicarious experiences involve learning by watching others perform, and the slide's example is precisely a basketball player watching a teammate of similar ability master a new shooting technique. Performance accomplishments would require her own past success, and imaginal experiences involve mentally rehearsing her own performance rather than observing someone else. (L16 slide 18)",
+  "low": false
+ },
+ {
+  "id": "l16-08",
+  "topic": "L16",
+  "tag": "L16-自我效能",
+  "q": "A tennis player interprets a fast heartbeat before a match as her body getting ready to compete. In self-efficacy theory, this is an example of building efficacy through",
+  "options": [
+   "emotional states",
+   "physiological states",
+   "somatic anxiety",
+   "verbal persuasion"
+  ],
+  "answer": 1,
+  "explain": "Physiological states refer to interpreting bodily sensations and arousal, and the slide uses this exact heartbeat example. Emotional states are the neighbouring source but concern how mood and emotions shape perceived capability, such as feeling calm and positive before a championship game, rather than reading bodily signals. (L16 slide 20)",
+  "low": false
+ },
+ {
+  "id": "l16-09",
+  "topic": "L16",
+  "tag": "L16-效能测量",
+  "q": "According to Bandura's (2006) principles for measuring self-efficacy, which of the following is FALSE?",
+  "options": [
+   "Measures should be domain-specific, targeting particular tasks or behaviours rather than general confidence",
+   "Items should include challenges and obstacles of varying levels of difficulty",
+   "Measures should assess what individuals intend to do rather than what they believe they can do",
+   "Confidence ratings should use a 0-100 scale to capture the strength of efficacy beliefs"
+  ],
+  "answer": 2,
+  "explain": "The perceived-capability principle is the reverse of this option: measurement should assess what individuals believe they CAN do, not what they intend to do. The other three options correctly restate the domain-specific, levels-of-difficulty, and confidence-rating principles from Bandura (2006). (L16 slide 21)",
+  "low": false
+ },
+ {
+  "id": "l16-10",
+  "topic": "L16",
+  "tag": "L16-自信与表现",
+  "q": "Lochbaum et al.'s (2023) meta-analysis of 44 studies with 5,373 athletes found a moderate positive relationship (r = 0.32) between pre-competition self-efficacy and sports performance. In which of the following contexts were the associations STRONGER?",
+  "options": [
+   "Closed-skill sports with stable, predictable environments",
+   "Open-skill sports with rapidly changing environments",
+   "Novice rather than elite athletes",
+   "Studies in which self-efficacy and performance measures assessed different skills"
+  ],
+  "answer": 0,
+  "explain": "Stronger associations were observed in closed-skill sports, in elite athletes, and in studies using matching self-efficacy and performance measures that assessed the same skill. Each distractor reverses one of these moderators, and the overall takeaway is that the self-efficacy and performance relationship depends on context. (L16 slide 24)",
+  "low": false
+ },
+ {
+  "id": "l16-11",
+  "topic": "L16",
+  "tag": "L16-其他理论",
+  "q": "A psychological resource that helps athletes achieve an already challenging goal when confronted with an additional stressor, built on challenging goals, self-control, and self-efficacy, describes which concept from the lecture?",
+  "options": [
+   "Vincent Huard-Pelletier's conceptualization of perceived competence",
+   "Vealey's sport confidence",
+   "Christina Bédard-Thom's conceptualization of mental toughness",
+   "Bandura's self-efficacy"
+  ],
+  "answer": 2,
+  "explain": "This is Bédard-Thom's conceptualization of mental toughness, whose components are challenging goals, self-control defined as the ability to resist unhelpful impulses, and self-efficacy; her 2022 survey of 649 runners found the efficacy and self-control effect was more pronounced after an in-race stressor. Perceived competence, by contrast, is Huard-Pelletier's concept of perceiving one's abilities in a particular performance domain. (L16 slides 27-28)",
+  "low": false
+ },
+ {
+  "id": "l17-01",
+  "topic": "L17",
+  "tag": "L17-归因",
+  "q": "Fletcher and Sarkar (2012) developed their grounded theory of psychological resilience and optimal sport performance by doing which of the following?",
+  "options": [
+   "Conducting a meta-analysis of resilience interventions across multiple sports",
+   "Delivering a season-long pressure inurement training programme to a professional team",
+   "Interviewing 12 Olympic champions about withstanding pressure",
+   "Tracking a cohort of junior athletes longitudinally from age 12 to national selection"
+  ],
+  "answer": 2,
+  "explain": "The 2012 grounded theory was built from interviews with 12 Olympic champions, using a grounded theory approach to examine the relationship between psychological resilience and sport performance. The tempting distractors describe an intervention or longitudinal design, but 2012 was a qualitative interview study; the intervention-style programme belongs to the 2016 Mental Fortitude Training paper. (L17 slide 5)",
+  "low": false
+ },
+ {
+  "id": "l17-02",
+  "topic": "L17",
+  "tag": "L17-归因",
+  "q": "Mental Fortitude Training, an evidence-based approach to developing psychological resilience for sustained success, was proposed in which publication?",
+  "options": [
+   "Fletcher and Sarkar (2016)",
+   "Fletcher and Sarkar (2012)",
+   "Elliot and McGregor (2001)",
+   "Mageau and Vallerand (2003)"
+  ],
+  "answer": 0,
+  "explain": "Fletcher and Sarkar (2016) provided Mental Fortitude Training with recommendations for practitioners implementing the programme. The key trap is Fletcher and Sarkar (2012), which is the grounded theory describing what resilience is, not the training approach for developing it; Elliot and McGregor (2001) concerns achievement goals and Mageau and Vallerand (2003) concerns coaching. (L17 slide 19)",
+  "low": false
+ },
+ {
+  "id": "l17-03",
+  "topic": "L17",
+  "tag": "L17-压力源",
+  "q": "A national-team rower becomes increasingly frustrated by selection disputes and politics within her sport's governing body; in Fletcher and Sarkar's (2012) theory, this stressor belongs to which category?",
+  "options": [
+   "Competitive",
+   "Organizational",
+   "Personal",
+   "Developmental"
+  ],
+  "answer": 1,
+  "explain": "The theory identifies three main stressor categories: competitive (e.g., loss of form), organizational (e.g., sport politics), and personal (e.g., family), and sport politics is the slide's own example of an organizational stressor. Competitive stressors concern performance itself and personal stressors concern life outside sport, while developmental is not one of the three categories. (L17 slide 7)",
+  "low": false
+ },
+ {
+  "id": "l17-04",
+  "topic": "L17",
+  "tag": "L17-压力源",
+  "q": "Which of the following statements about stressors in Fletcher and Sarkar's (2012) study of Olympic champions is FALSE?",
+  "options": [
+   "Exposure to stressors was essential for the Olympic champions",
+   "Participants believed they would not have won had it not been for serious stressors",
+   "Stressors seemed to appear at the right place at the right time",
+   "Champions succeeded primarily because they were shielded from serious stressors during their careers"
+  ],
+  "answer": 3,
+  "explain": "The champions did not avoid adversity; exposure to stressors was essential, and participants believed they would not have won without serious stressors, which sometimes appeared at the right place at the right time. The FALSE option inverts this central finding by suggesting protection from stressors produced success, which is the opposite of the resilience process described. (L17 slide 7)",
+  "low": false
+ },
+ {
+  "id": "l17-05",
+  "topic": "L17",
+  "tag": "L17-认知评估",
+  "q": "Before a final, a sprinter watches a co-favourite appear to fly round the first bend, feels her heart hit her throat, recognizes that the thought 'I have got to run faster than that' is unhelpful, and deliberately replaces it with memories of feeling powerful and flowing; in Fletcher and Sarkar's (2012) theory this best illustrates which concept?",
+  "options": [
+   "Meta-cognitions",
+   "Challenge appraisal",
+   "Perceived social support",
+   "Pressure inurement training"
+  ],
+  "answer": 0,
+  "explain": "Meta-cognitions refer to knowledge of, and control over, one's thoughts, and the slide uses almost this exact anecdote to illustrate them. Challenge appraisal is the tempting distractor, but it concerns evaluating whether situational demands fall within one's resources and perceiving stressors as growth opportunities, not catching and regulating a specific thought; pressure inurement training is from the 2016 paper. (L17 slide 8)",
+  "low": false
+ },
+ {
+  "id": "l17-06",
+  "topic": "L17",
+  "tag": "L17-心理因素",
+  "q": "Which of the following is NOT one of the psychological factors involved in the resilience process according to Fletcher and Sarkar's (2012) grounded theory?",
+  "options": [
+   "Motivation",
+   "Perceived social support",
+   "Mindfulness",
+   "Focus"
+  ],
+  "answer": 2,
+  "explain": "The theory identifies five psychological factors: positive personality, motivation, focus, perceived social support, and confidence. Mindfulness is a separate topic in the course and is not one of the five factors; it is tempting because it resembles the attentional control described under focus and meta-cognitions. (L17 slide 18)",
+  "low": false
+ },
+ {
+  "id": "l17-07",
+  "topic": "L17",
+  "tag": "L17-心理因素",
+  "q": "Regarding the motivation of resilient Olympic champions, Fletcher and Sarkar (2012) suggested that athletes could hold mastery- and ego-oriented goals under which condition?",
+  "options": [
+   "So long as the ego-oriented goals are abandoned before major competitions",
+   "So long as they are approach goals",
+   "So long as the goals are entirely intrinsic and free of social recognition motives",
+   "So long as the goals are assigned by coaches rather than self-set"
+  ],
+  "answer": 1,
+  "explain": "The champions actively chose to engage with challenging situations and could hold both mastery- and ego-oriented goals, so long as these were approach goals (Elliot & McGregor, 2001). The intrinsic-only distractor is tempting, but the champions had multiple motives including social recognition; the key qualifier is approach rather than avoidance, not the elimination of ego orientation. (L17 slide 11)",
+  "low": false
+ },
+ {
+  "id": "l17-08",
+  "topic": "L17",
+  "tag": "L17-MFT结构",
+  "q": "According to Fletcher and Sarkar (2016), Mental Fortitude Training enhances performers' ability to withstand pressure by targeting which three areas?",
+  "options": [
+   "Stressor exposure, confidence building, and relaxation",
+   "Goal-setting, imagery, and self-talk",
+   "Challenge appraisal, meta-cognitions, and facilitative responses",
+   "Personal qualities, a facilitative environment, and a challenge mindset"
+  ],
+  "answer": 3,
+  "explain": "Mental Fortitude Training aims to improve a person's personal qualities, provide a facilitative environment, and focus on a challenge mindset. Goal-setting, imagery, and self-talk are specific psychological skills trained within the personal qualities component, and challenge appraisal, meta-cognitions, and facilitative responses are elements of the 2012 grounded theory rather than the three pillars of the 2016 programme. (L17 slide 33)",
+  "low": false
+ },
+ {
+  "id": "l17-09",
+  "topic": "L17",
+  "tag": "L17-MFT结构",
+  "q": "Within the personal qualities component of Mental Fortitude Training, Fletcher and Sarkar (2016) classify imagery and goal-setting as which of the following?",
+  "options": [
+   "Psychological skills, which are processes",
+   "Desirable outcomes, which result from training",
+   "Personality characteristics, which are enduring qualities",
+   "Social and environmental factors surrounding the athlete"
+  ],
+  "answer": 0,
+  "explain": "Imagery and goal-setting are psychological skills, cognitive-affective techniques that athletes can use, and the slide explicitly labels them processes, whereas confidence and motivation are outcomes. Because personality characteristics are relatively stable across time, the 2016 takeaway is that training should focus on these psychological skills rather than trying to change personality. (L17 slides 21, 33)",
+  "low": false
+ },
+ {
+  "id": "l17-10",
+  "topic": "L17",
+  "tag": "L17-压力习练",
+  "q": "During pressure inurement training, a coach increases the frequency and significance of stressors and then observes that an athlete's well-being and performance deteriorate; according to Fletcher and Sarkar (2016), the coach should respond by doing which of the following?",
+  "options": [
+   "Increasing developmental feedback and adding further challenges",
+   "Removing the athlete from all pressurized training permanently",
+   "Increasing motivational feedback and support, and developing the athlete's personal qualities",
+   "Increasing the novelty and consequences of the stressors to accelerate adaptation"
+  ],
+  "answer": 2,
+  "explain": "Pressure inurement training involves oscillating and balancing challenge and support while monitoring responses: debilitative responses and negative outcomes call for increased motivational feedback, increased support, and developing personal qualities. Increased developmental feedback and further challenges are the prescribed response to facilitative responses and positive outcomes, which makes that option the classic reversed-direction trap. (L17 slides 27-28)",
+  "low": false
+ },
+ {
+  "id": "l17-11",
+  "topic": "L17",
+  "tag": "L17-思维调控",
+  "q": "As part of building a challenge mindset, an athlete deals with a recurring negative thought by writing it down in a notebook so she can set it aside; this corresponds to which thought regulation strategy?",
+  "options": [
+   "Stop",
+   "Park",
+   "Confront",
+   "Verbalize"
+  ],
+  "answer": 1,
+  "explain": "Park means parking negative thoughts by writing them down or drawing pictures of what they represent. Verbalize is the tempting neighbour but involves exposing negativity by telling someone about your thinking, whereas Stop uses a cue word like 'stop' and Confront challenges the thought with questions such as whether you have all the information. (L17 slide 32)",
+  "low": false
+ },
+ {
+  "id": "l18-01",
+  "topic": "L18",
+  "tag": "L18-动机定义",
+  "q": "Motivation is defined as the psychological force driving goal-directed behaviour, and according to Ryan and Deci (2017) the study of motivation explores three aspects of human behaviour; which of the following is NOT one of them?",
+  "options": [
+   "Regulation",
+   "Direction",
+   "Intensity",
+   "Persistence"
+  ],
+  "answer": 2,
+  "explain": "The three aspects named on the slide are regulation, direction, and persistence. Intensity is a plausible distractor because many textbook definitions of motivation include it, but this lecture's framing from Ryan and Deci (2017) lists only the other three. (L18 slide 4)",
+  "low": false
+ },
+ {
+  "id": "l18-02",
+  "topic": "L18",
+  "tag": "L18-基本需求",
+  "q": "A newly transferred basketball player says the main reason she keeps showing up to optional practices is that her teammates make her feel cared for and like she truly belongs; in self-determination theory, which basic psychological need is being satisfied?",
+  "options": [
+   "Relatedness",
+   "Autonomy",
+   "Competence",
+   "Internalization"
+  ],
+  "answer": 0,
+  "explain": "Relatedness is feeling connected to and cared for by others and experiencing a sense of belonging, which is exactly what the scenario describes. Autonomy concerns choice and psychological freedom, and competence concerns feeling capable of meeting challenges; internalization is a motivational process, not one of the three basic psychological needs. (L18 slide 7)",
+  "low": false
+ },
+ {
+  "id": "l18-03",
+  "topic": "L18",
+  "tag": "L18-动机类型",
+  "q": "Within the six types of motivation identified by self-determination theory, which pair of regulations is classified as controlled rather than autonomous?",
+  "options": [
+   "Identified and integrated regulation",
+   "Intrinsic motivation and identified regulation",
+   "External and introjected regulation",
+   "Integrated regulation and amotivation"
+  ],
+  "answer": 2,
+  "explain": "On the self-determination continuum, external and introjected regulation form the controlled side, while identified regulation, integrated regulation, and intrinsic motivation are autonomous. The identified-integrated pair is the mirror-image trap, and amotivation sits outside the continuum as an absence of motivation rather than a controlled form. (L18 slides 9, 11)",
+  "low": false
+ },
+ {
+  "id": "l18-04",
+  "topic": "L18",
+  "tag": "L18-动机类型",
+  "q": "A soccer player dislikes gym sessions but completes them consistently, explaining 'I train in the gym because it will make me a better soccer player'; this best reflects which type of regulation?",
+  "options": [
+   "Introjected regulation",
+   "Identified regulation",
+   "External regulation",
+   "Intrinsic motivation"
+  ],
+  "answer": 1,
+  "explain": "Identified regulation describes behaviour that is personally valued even if not inherently enjoyable, and the slide uses this exact gym example. Introjected regulation would involve internal pressure such as guilt, external regulation would involve rewards or punishment from others, and intrinsic motivation requires the activity itself to be interesting and enjoyable, which the player denies. (L18 slide 11)",
+  "low": false
+ },
+ {
+  "id": "l18-05",
+  "topic": "L18",
+  "tag": "L18-教练行为",
+  "q": "The coach who prepared the Australian 4x100m and 4x400m men's relay teams for the 2004 Olympics, negotiated training content and venues with athletes, and let the runners choose between two preferred running orders for the final, explicitly grounded his coaching in which framework?",
+  "options": [
+   "The Hierarchical Model of Achievement Motivation",
+   "Mental Fortitude Training",
+   "Achievement goal theory",
+   "Self-determination theory, with emphasis on autonomy-supportive coaching"
+  ],
+  "answer": 3,
+  "explain": "Mallett (2005) grounded his coaching approach in the tenets of self-determination theory with particular emphasis on autonomy-supportive coaching, and the 4x400m team won a silver medal despite being ranked 13th before the Olympics. Mental Fortitude Training is a resilience programme from Fletcher and Sarkar (2016), and the achievement-motivation options concern goal dispositions rather than this need-supportive coaching case. (L18 slides 36-39)",
+  "low": false
+ },
+ {
+  "id": "l18-06",
+  "topic": "L18",
+  "tag": "L18-动机类型",
+  "q": "Which of the following statements about amotivation in self-determination theory is FALSE?",
+  "options": [
+   "It is the least self-determined form of controlled motivation",
+   "It is categorized as an absence of intention or motivation to engage in an activity",
+   "Individuals may see little value in the activity or doubt their ability to achieve desired outcomes",
+   "It can develop when basic psychological needs are repeatedly thwarted"
+  ],
+  "answer": 0,
+  "explain": "Amotivation represents an absence of intentional regulation rather than a form of controlled motivation, so calling it a form of controlled motivation is false even though it sits at the low-quality end of the continuum. The other statements match the slide: it is an absence of intention, involves perceiving little value or doubting one's ability, and can develop from repeated need thwarting. (L18 slide 12)",
+  "low": false
+ },
+ {
+  "id": "l18-07",
+  "topic": "L18",
+  "tag": "L18-内化",
+  "q": "In self-determination theory, why does the process of internalization matter for sport practitioners?",
+  "options": [
+   "It converts all extrinsic motivation into intrinsic enjoyment of the activity",
+   "It removes the need for coaches to provide any external structure or rules",
+   "It allows athletes to become autonomously motivated to engage in activities they do not inherently enjoy",
+   "It occurs most readily when basic psychological needs are thwarted"
+  ],
+  "answer": 2,
+  "explain": "Internalization is the process through which individuals adopt external values and regulations as their own, allowing more autonomous motivation, which matters because athletes can become autonomously motivated for activities they do not inherently enjoy. The first option is the trap: internalization moves regulation toward identified and integrated forms, not necessarily to intrinsic enjoyment, and it is supported by need satisfaction, not thwarting. (L18 slide 13)",
+  "low": false
+ },
+ {
+  "id": "l18-08",
+  "topic": "L18",
+  "tag": "L18-成就动机",
+  "q": "The Hierarchical Model of Achievement Motivation, which distinguishes a hope-for-success tendency from a fear-of-failure tendency, was proposed by whom?",
+  "options": [
+   "Ryan and Deci (2000)",
+   "Elliot and Church (1997)",
+   "Mageau and Vallerand (2003)",
+   "Fletcher and Sarkar (2012)"
+  ],
+  "answer": 1,
+  "explain": "The HMAM comes from Elliot and Church (1997), and it also notes that individuals with a fear-of-failure disposition find it difficult to internalize motivation because their focus is on external judgement rather than personal improvement. Ryan and Deci (2000) is the self-determination theory attribution, Mageau and Vallerand (2003) is the coach-athlete motivational model, and Fletcher and Sarkar (2012) is the resilience grounded theory. (L18 slides 6, 15)",
+  "low": false
+ },
+ {
+  "id": "l18-09",
+  "topic": "L18",
+  "tag": "L18-动机结果",
+  "q": "Which of the following findings on athlete motivation and well-being reported by Kouali et al. (2022) is FALSE?",
+  "options": [
+   "Identified regulation positively predicted well-being",
+   "Introjected regulation negatively predicted well-being",
+   "Integrated regulation positively predicted well-being",
+   "External regulation was negatively associated with well-being"
+  ],
+  "answer": 3,
+  "explain": "The counter-intuitive finding was that external regulation was positively associated with well-being, possibly because it can contribute to feelings of relatedness, so the negative-association statement is false. Identified and integrated regulation positively predicted well-being, while introjected regulation and amotivation negatively predicted it, which is why the quality of athlete motivation matters. (L18 slide 17)",
+  "low": false
+ },
+ {
+  "id": "l18-10",
+  "topic": "L18",
+  "tag": "L18-动机结果",
+  "q": "In Zuber et al. (2014), 134 Swiss male soccer talents were assessed on self-determination, achievement motivation, and achievement goals at ages 12 and 13; which motivational profile was most likely to be selected to the U15 national team at age 14?",
+  "options": [
+   "Highly intrinsically achievement-oriented players",
+   "Players with strong fear-of-failure dispositions",
+   "Players with predominantly external regulation",
+   "Players whose motivational profiles changed substantially over the year"
+  ],
+  "answer": 0,
+  "explain": "Highly intrinsically achievement-oriented players were the most likely to be selected, the four motivational profiles were stable over a year, and the results were replicated. The profile-change distractor contradicts the stability finding, and the fear-of-failure and external-regulation options describe lower-quality motivation that the study did not link to selection. (L18 slides 19, 21)",
+  "low": false
+ },
+ {
+  "id": "l18-11",
+  "topic": "L18",
+  "tag": "L18-教练行为",
+  "q": "Budget constraints force a swim coach to keep unpopular early-morning practices, so she openly walks the team through why facility costs make the morning slot the only affordable option; among Mageau and Vallerand's (2003) seven need-supportive coaching behaviours, this best illustrates which one?",
+  "options": [
+   "Providing choice within limits and rules",
+   "Minimizing ego involvement",
+   "Explaining the rationale behind tasks and rules",
+   "Providing non-controlling feedback"
+  ],
+  "answer": 2,
+  "explain": "Being transparent about why budget and facility constraints make early-morning practice necessary is the lecture's own example of explaining the rationale behind tasks and rules. Providing choice within limits is the tempting distractor, but the coach is not offering options here, only justifying a constraint; non-controlling feedback concerns performance feedback rather than scheduling decisions. (L18 slides 30-32)",
+  "low": false
+ },
+ {
+  "id": "l19-01",
+  "topic": "L19",
+  "tag": "L19-定义",
+  "q": "The definition of mental health in sport as \"a dynamic state of well-being in which athletes can realize their potential, see a purpose and meaning in sport and life, experience trusting personal relationships, cope with common life stressors and the specific stressors in elite sport, and are able to act autonomously according to their values\" was proposed by…",
+  "options": [
+   "The World Health Organization",
+   "Keyes (2002)",
+   "Küttel and Larsen (2020)",
+   "Deci and Ryan (2008)"
+  ],
+  "answer": 2,
+  "explain": "Küttel and Larsen (2020) adapted the general definition of mental health to the sport context, adding sport-specific elements such as purpose in sport and coping with the specific stressors of elite sport. The WHO definition is the general one about realizing abilities, coping with normal life stresses, working productively, and contributing to one's community; it contains no sport-specific wording. (L19 slide 7)",
+  "low": false
+ },
+ {
+  "id": "l19-02",
+  "topic": "L19",
+  "tag": "L19-定义",
+  "q": "Which of the following correctly characterizes eudaimonic well-being as presented in the lecture on mental health in sport?",
+  "options": [
+   "It is also known as psychological well-being and involves fulfillment, positive functioning, and cultivating the greatest good",
+   "It is also known as subjective well-being and refers to affective and cognitive evaluations of one's life",
+   "It refers to hedonic happiness derived from pleasurable experiences in sport",
+   "It is defined as substantial alterations to one's feelings, thinking, and behaving"
+  ],
+  "answer": 0,
+  "explain": "Eudaimonic well-being, also called psychological well-being, concerns flourishing through fulfillment, positive functioning, and cultivating the greatest good. The tempting distractor describes hedonic well-being (happiness), which is subjective well-being based on affective and cognitive evaluations of one's life; the last option is the WHO description of mental illness, not well-being. (L19 slide 8)",
+  "low": false
+ },
+ {
+  "id": "l19-03",
+  "topic": "L19",
+  "tag": "L19-定义",
+  "q": "According to the World Health Organization (2018), mental illness is best characterized as…",
+  "options": [
+   "the absence of a state of well-being in which the individual realizes his or her own abilities",
+   "substantial alterations to one's feelings, thinking, and behaving, leading to significant distress and impaired functioning in personal and professional activities",
+   "an affective and cognitive evaluation of one's life as unsatisfying",
+   "a failure to see purpose and meaning in sport and life"
+  ],
+  "answer": 1,
+  "explain": "The WHO (2018) defines mental illness by substantial alterations in feelings, thinking, and behaving that produce significant distress and impaired functioning. Mental illness is not simply the absence of mental health, a point central to the dual continuum perspective; the other options borrow wording from the hedonic well-being and Küttel and Larsen definitions. (L19 slide 9)",
+  "low": false
+ },
+ {
+  "id": "l19-04",
+  "topic": "L19",
+  "tag": "L19-流行率",
+  "q": "According to Hvid Larsen et al. (2021), self-reported symptoms of mental health issues such as distress, sleep disturbance, anxiety or depression, and alcohol misuse occur in…",
+  "options": [
+   "19–34% of former athletes and 16–26% of current athletes, which is far above the general population",
+   "about half of all current athletes, which is comparable to the general population",
+   "fewer than 10% of athletes, which is well below the general population",
+   "19–34% of current athletes and 16–26% of former athletes, rates comparable to the general population"
+  ],
+  "answer": 3,
+  "explain": "The slide reports self-reported symptoms in 19–34% of current athletes and 16–26% of former athletes, and states that athletes show rates comparable to the general population. The first option is a trap that swaps the current and former athlete ranges and wrongly claims athletes greatly exceed the general population. (L19 slide 10)",
+  "low": false
+ },
+ {
+  "id": "l19-05",
+  "topic": "L19",
+  "tag": "L19-流行率",
+  "q": "Which of the following statements about mental illness in Canada, as presented from the Canadian Mental Health Association (2022), is FALSE?",
+  "options": [
+   "In any given year, one in five Canadians experience issues with their mental health or mental illness",
+   "By age 40, about 50% of the population will have or will have had a mental illness",
+   "Mental illness primarily affects people of lower education and income levels",
+   "About 70% of mental health issues have their onset during childhood or adolescence"
+  ],
+  "answer": 2,
+  "explain": "The slide explicitly states that mental illness affects people of all ages, education, income levels, and cultures, so claiming it primarily affects lower education and income groups is false. The other three statements reproduce the exact figures given: 1 in 5 Canadians per year, roughly 50% by age 40, and 70% onset in childhood or adolescence. (L19 slide 3)",
+  "low": false
+ },
+ {
+  "id": "l19-06",
+  "topic": "L19",
+  "tag": "L19-双连续体",
+  "q": "The main premise of Keyes' (2002) Dual Continuum Model is that…",
+  "options": [
+   "mental health and mental illness are distinct but related dimensions, rather than opposite ends of a single continuum",
+   "mental illness must be fully treated before mental health can be developed",
+   "mental health and mental illness are two labels for the same underlying continuum of well-being",
+   "mental performance mediates the relationship between mental health and mental illness"
+  ],
+  "answer": 0,
+  "explain": "The model's main premise is to differentiate between mental health and mental illness while also showing how they are related, meaning a person's standing on one dimension does not determine their standing on the other. The single-continuum option is the classic misreading the model was designed to correct, and the mental performance option belongs to the CCMHS Triad, not Keyes. (L19 slide 14)",
+  "low": false
+ },
+ {
+  "id": "l19-07",
+  "topic": "L19",
+  "tag": "L19-双连续体",
+  "q": "A varsity swimmer has a diagnosed anxiety disorder but reports high well-being: she feels her training has purpose, maintains close friendships on the team, and functions well in school and sport. Within Keyes' (2002) Dual Continuum Model, she would be placed in the quadrant combining…",
+  "options": [
+   "languishing with the presence of mental illness",
+   "flourishing with the presence of mental illness",
+   "flourishing with the absence of mental illness",
+   "languishing with the absence of mental illness"
+  ],
+  "answer": 1,
+  "explain": "Because the two continua are separate, an athlete can simultaneously have a diagnosable mental illness and high mental health; high well-being with a diagnosis places her in the flourishing-with-mental-illness quadrant. The tempting distractor assumes a diagnosis automatically means languishing, which is exactly the single-continuum thinking the model rejects. (L19 slide 14)",
+  "low": false
+ },
+ {
+  "id": "l19-08",
+  "topic": "L19",
+  "tag": "L19-双连续体",
+  "q": "A junior hockey player has no diagnosable mental illness, yet he feels empty, sees little purpose in his sport, and reports low well-being and poor functioning. In Keyes' (2002) Dual Continuum Model, this athlete is best described as…",
+  "options": [
+   "flourishing without mental illness",
+   "flourishing with mental illness",
+   "mentally ill, because low well-being implies a diagnosis",
+   "languishing without mental illness"
+  ],
+  "answer": 3,
+  "explain": "Low mental health in the absence of any diagnosable disorder corresponds to languishing without mental illness, demonstrating that the absence of mental illness does not guarantee mental health. The distractor equating low well-being with a diagnosis conflates the two continua, which the model explicitly separates. (L19 slide 14)",
+  "low": false
+ },
+ {
+  "id": "l19-09",
+  "topic": "L19",
+  "tag": "L19-三元模型",
+  "q": "The Mental Health Triad model, which was adapted from the dual continuum model, was developed by…",
+  "options": [
+   "the Canadian Centre for Mental Health and Sport",
+   "the Canadian Mental Health Association",
+   "Küttel and Larsen",
+   "the Canadian Sport Psychology Association"
+  ],
+  "answer": 0,
+  "explain": "The Mental Health Triad Model comes from the Canadian Centre for Mental Health and Sport (CCMHS) and was adapted from Keyes' dual continuum model. The Canadian Mental Health Association is the source of the national prevalence statistics, and the Canadian Sport Psychology Association was listed only as a practitioner resource, making both tempting but wrong attributions. (L19 slide 16)",
+  "low": false
+ },
+ {
+  "id": "l19-10",
+  "topic": "L19",
+  "tag": "L19-三元模型",
+  "q": "Within the CCMHS framework, mental performance is defined as the capability with which individuals use…",
+  "options": [
+   "emotional resilience and social support networks to recover from adversity",
+   "trusting personal relationships and autonomous values to find meaning in sport",
+   "cognitive processes such as decision-making, perception, memory, reasoning, and coordination, together with mental and self-regulation competencies, to perform in their changing environment",
+   "affective and cognitive evaluations of their lives to achieve subjective well-being"
+  ],
+  "answer": 2,
+  "explain": "Mental performance is defined through cognitive processes (decision-making, perception, memory, reasoning, coordination) and mental/self-regulation competencies (knowledge and skills) used to perform in a changing environment. This distinguishes it from mental health, which concerns well-being; the distractors recycle wording from the Küttel and Larsen definition and from hedonic well-being. (L19 slide 15)",
+  "low": false
+ },
+ {
+  "id": "l19-11",
+  "topic": "L19",
+  "tag": "L19-污名",
+  "q": "A professional league maintains an unwritten policy that athletes with a history of mental illness are not considered for team captaincy. According to the stigma types presented in the lecture, this is an example of…",
+  "options": [
+   "self-stigma",
+   "systemic stigma",
+   "social stigma",
+   "mental health literacy"
+  ],
+  "answer": 1,
+  "explain": "Systemic stigma refers to rules, policies, and practices that restrict the opportunities of individuals with mental illness, which is exactly what a captaincy exclusion policy does. Social stigma instead concerns behavioural norms shaping interpersonal interactions, and self-stigma is adopting negative attitudes toward oneself, neither of which describes an organizational policy. (L19 slide 12)",
+  "low": false
+ },
+ {
+  "id": "l19-12",
+  "topic": "L19",
+  "tag": "L19-污名",
+  "q": "Which of the following statements about stigma and barriers to help-seeking among athletes is FALSE?",
+  "options": [
+   "Stigma related to mental illness is the main barrier preventing athletes from seeking help (Bird et al., 2020)",
+   "Athletes may avoid disclosure for fear of being perceived as weak or losing playing time",
+   "A performance-over-person focus and a win-at-all-costs mentality are cultural threats to athlete mental health",
+   "Self-stigma refers to behavioural norms influencing interpersonal interactions with members of an oppressed group"
+  ],
+  "answer": 3,
+  "explain": "The definition in the last option belongs to social stigma; self-stigma is adopting negative attitudes toward oneself. The other statements are accurate: Bird et al. (2020) identified stigma as the main barrier to help-seeking, disclosure fears include appearing weak and losing playing time, and high-performance culture threats include performance-over-person focus and the win-at-all-costs mentality. (L19 slides 12-13)",
+  "low": false
+ },
+ {
+  "id": "l19-13",
+  "topic": "L19",
+  "tag": "L19-转介",
+  "q": "In Henderson, Bloom, and Heath's (2026) study of elite ice hockey coaches, one coach described his \"compass\" for deciding to involve a mental health professional as the moment when an athlete's concerns move beyond hockey, such as struggling to get out of bed or racing thoughts at night. This illustrates which coach role identified in the study?",
+  "options": [
+   "Integrating mental health considerations into daily practices",
+   "Monitoring players and paying attention to signs of psychological distress",
+   "Assessing their own coaching performance stressors",
+   "Referring athletes to a mental health professional when necessary"
+  ],
+  "answer": 3,
+  "explain": "The quoted compass describes recognizing when an issue exceeds the coach's role and handing the athlete to a mental health professional, which is the referral theme. Monitoring players describes noticing red flags such as withdrawal from team outings, and integrating mental health into daily practices describes adjusting practice plans; both are earlier steps rather than the referral decision itself. (L19 slide 23)",
+  "low": false
+ },
+ {
+  "id": "l19-14",
+  "topic": "L19",
+  "tag": "L19-执业范围",
+  "q": "A mental performance consultant (MPC) notices that an athlete she works with shows persistent warning signs of depression. According to the lecture on the scope of practice of sport psychology practitioners, the most appropriate course of action is to…",
+  "options": [
+   "begin treating the athlete's depression herself, since she sees the athlete regularly",
+   "ignore the signs, because mental health falls entirely outside an MPC's awareness",
+   "use her mental health literacy to recognize the warning signs and refer the athlete to an external mental health professional",
+   "ask teammates to apply peer pressure so the athlete seeks help"
+  ],
+  "answer": 2,
+  "explain": "MPCs should hold a baseline of mental health literacy, recognizing symptoms and warning signs because they are around athletes regularly, and being informed on when and to whom to refer athletes is described as a key part of their role. The first option exceeds an MPC's scope of practice, since treatment belongs to external mental health professionals, while ignoring warning signs contradicts the literacy expectation. (L19 slides 31, 33)",
+  "low": false
+ }
+]
