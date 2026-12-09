@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDKP 498 期末自测 · L10–19</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <div id="screen-start" class="screen">
+    <h1>EDKP 498 期末自测</h1>
+    <p class="sub">期中后 L10–19（逆境/咨询/正念/目标/焦虑/自信/韧性/动机/心理健康）· 每组 30 题 · 错题回炉，连对 2 次过</p>
+    <div class="choice-grid">
+      <button id="start-btn" class="choice-btn primary">开始下一组<br><span class="count">30 题 · 回炉题随机混入</span></button>
+    </div>
+    <div id="stats-box" class="stats-box"></div>
+    <label style="display:block;margin:6px 0;font-size:13px;color:#aaa"><input type="checkbox" id="low-toggle"> 把「阅读细节 · 低优先级」题（样本量、ICC、程序步骤）也混进来</label>
+    <button id="export-btn" class="choice-btn">📤 把我的答题统计发给 AI 分析</button>
+    <textarea id="report-box" class="hidden" rows="8" style="width:100%;margin:8px 0;font-size:13px"></textarea>
+    <button id="reset-btn" class="link-btn">清空历史记录重新开始</button>
+  </div>
+
+  <div id="screen-quiz" class="screen hidden">
+    <div class="topbar">
+      <div id="progress-text"></div>
+      <div id="score-text"></div>
+    </div>
+    <div class="progress-bar-outer"><div id="progress-bar-inner" class="progress-bar-inner"></div></div>
+    <div id="tag-label" class="tag-label"></div>
+    <div id="question-text" class="question-text"></div>
+    <div id="options-list" class="options-list"></div>
+    <div id="explain-box" class="explain-box hidden"></div>
+    <button id="next-btn" class="next-btn hidden">下一题 →</button>
+  </div>
+
+  <div id="screen-end" class="screen hidden">
+    <h2>这一组做完了！</h2>
+    <div id="end-summary"></div>
+    <button id="export-btn-end" class="choice-btn primary">📤 发给 AI 分析这一组</button>
+    <textarea id="report-box-end" class="hidden" rows="8" style="width:100%;margin:8px 0;font-size:13px"></textarea>
+    <button id="restart-btn" class="choice-btn">回到首页（复习完再开下一组）</button>
+  </div>
+
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal">
+      <h2>📊 每 30 题复习提醒</h2>
+      <p id="modal-score"></p>
+      <div id="modal-weak"></div>
+      <button id="modal-close" class="next-btn">知道了，继续</button>
+    </div>
+  </div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
