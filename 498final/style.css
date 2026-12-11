@@ -128,3 +128,8 @@ h2 { font-size: 1.3em; color: #fff; }
 }
 #modal-weak .weak-row .bar-bg { background: #333358; border-radius: 4px; height: 6px; margin-top: 4px; }
 #modal-weak .weak-row .bar-fill { background: #e04040; height: 100%; border-radius: 4px; }
+
+.chapter-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.chapter-btn { text-align: left; padding: 10px 12px; }
+.chapter-btn b { color: #6fb3ff; }
+.section-label { font-size: 13px; color: #888; margin: 14px 0 6px; font-weight: normal; letter-spacing: 1px; }
