@@ -41,6 +41,21 @@ let ALL_QUESTIONS = [];
 let BANK = [];
 function includeLow() { return localStorage.getItem('edkp498_final_low') === '1'; }
 function applyFilter() { ALL_QUESTIONS = includeLow() ? BANK : BANK.filter(q => !q.low); }
+let MODE = { type: 'mix' };   // 'mix' | 'chapter'(topic) | 'exam'
+const TOPIC_LABELS = {
+  'L10-11': '逆境与转型', 'L12': '运动心理咨询', 'L13': '正念与意象', 'L14': '目标与自我对话',
+  'L15': '焦虑', 'L16': '自信', 'L17': '韧性', 'L18': '动机', 'L19': '心理健康'
+};
+const TOPIC_ORDER = ['L10-11', 'L12', 'L13', 'L14', 'L15', 'L16', 'L17', 'L18', 'L19'];
+function modePool() {
+  if (MODE.type === 'chapter') return ALL_QUESTIONS.filter(q => q.topic === MODE.topic);
+  return ALL_QUESTIONS;
+}
+function modeRoundSize() {
+  if (MODE.type === 'chapter') return 15;
+  if (MODE.type === 'exam') return 60;
+  return ROUND_SIZE;
+}
 let queue = [];
 let qIndex = 0;
 let sessionCorrect = 0;
@@ -76,26 +91,61 @@ function poolSummary() {
 
 // Round composition: review items (randomly placed) + unseen; fall back to more review, then mastered.
 function buildRound() {
-  const review = shuffle(ALL_QUESTIONS.filter(q => needsReview(q.id)));
-  const unseen = shuffle(ALL_QUESTIONS.filter(q => isUnseen(q.id)));
+  const SIZE = modeRoundSize();
+  if (MODE.type === 'exam') {
+    // 期末大模拟：按章分层抽样，不优先回炉，模拟真实卷
+    const perTopic = Math.floor(SIZE / TOPIC_ORDER.length); // 6
+    let extra = SIZE - perTopic * TOPIC_ORDER.length;       // 6
+    const out = [];
+    for (const t of TOPIC_ORDER) {
+      let n = perTopic + (extra > 0 ? 1 : 0); if (extra > 0) extra--;
+      out.push(...shuffle(ALL_QUESTIONS.filter(q => q.topic === t)).slice(0, n));
+    }
+    return shuffle(out);
+  }
+  const pool = modePool();
+  const slots = MODE.type === 'chapter' ? Math.ceil(SIZE / 2) : REVIEW_SLOTS;
+  const review = shuffle(pool.filter(q => needsReview(q.id)));
+  const unseen = shuffle(pool.filter(q => isUnseen(q.id)));
   const picked = new Set();
   const out = [];
   const take = (list, n) => {
     for (const q of list) {
-      if (out.length >= ROUND_SIZE || n <= 0) break;
+      if (out.length >= SIZE || n <= 0) break;
       if (picked.has(q.id)) continue;
       picked.add(q.id); out.push(q); n--;
     }
   };
-  take(review, REVIEW_SLOTS);
-  take(unseen, ROUND_SIZE - out.length);
-  take(review, ROUND_SIZE - out.length);
-  const mastered = shuffle(ALL_QUESTIONS.filter(q => !picked.has(q.id)));
-  take(mastered, ROUND_SIZE - out.length);
+  take(review, slots);
+  take(unseen, SIZE - out.length);
+  take(review, SIZE - out.length);
+  const mastered = shuffle(pool.filter(q => !picked.has(q.id)));
+  take(mastered, SIZE - out.length);
   return shuffle(out);
 }
 
+function renderChapterGrid() {
+  const grid = el('chapter-grid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  for (const t of TOPIC_ORDER) {
+    const pool = ALL_QUESTIONS.filter(q => q.topic === t);
+    if (!pool.length) continue;
+    const review = pool.filter(q => needsReview(q.id)).length;
+    const unseen = pool.filter(q => isUnseen(q.id)).length;
+    const mastered = pool.length - review - unseen;
+    const btn = document.createElement('button');
+    btn.className = 'choice-btn chapter-btn';
+    let stat = unseen === pool.length ? '未开始'
+      : `剩 ${unseen}${review ? ` · <span style="color:#e04040">回炉 ${review}</span>` : ''}${mastered === pool.length ? ' · ✅ 全掌握' : ''}`;
+    btn.innerHTML = `<b>${t}</b> ${TOPIC_LABELS[t] || ''}<br><span class="count">${pool.length} 题 · ${stat}</span>`;
+    btn.onclick = () => { MODE = { type: 'chapter', topic: t }; startRound(); };
+    grid.appendChild(btn);
+  }
+}
+
 function renderStartStats() {
+  renderChapterGrid();
   const box = el('stats-box');
   const { review, unseen, mastered } = poolSummary();
   let html = `题库 <b>${ALL_QUESTIONS.length}</b> 题${includeLow() ? '' : `（另有 ${BANK.length - ALL_QUESTIONS.length} 道阅读细节题未启用）`} · 已完成 <b>${STATE.roundsCompleted}</b> 组 · 累计答题 <b>${STATE.totalAnswered}</b><br>`;
@@ -133,7 +183,8 @@ function showQuestion() {
   answeredCurrent = false;
   const q = queue[qIndex];
   const review = needsReview(q.id);
-  el('progress-text').textContent = `第 ${qIndex + 1} / ${queue.length} 题`;
+  const modeLabel = MODE.type === 'exam' ? '大模拟 · ' : (MODE.type === 'chapter' ? MODE.topic + ' · ' : '');
+  el('progress-text').textContent = `${modeLabel}第 ${qIndex + 1} / ${queue.length} 题`;
   el('score-text').textContent = `本组正确 ${sessionCorrect} / ${sessionTotal}`;
   el('progress-bar-inner').style.width = `${(qIndex / queue.length) * 100}%`;
   el('tag-label').textContent = q.tag + (review ? '  ·  回炉' : '');
@@ -256,7 +307,11 @@ el('restart-btn').onclick = () => {
   renderStartStats();
 };
 
-el('start-btn').onclick = () => startRound();
+el('start-btn').onclick = () => { MODE = { type: 'mix' }; startRound(); };
+el('exam-btn').onclick = () => {
+  MODE = { type: 'exam' };
+  if (confirm('期末大模拟：60 题，按章分层随机抽，模拟真实考卷。开始？')) startRound();
+};
 el('export-btn').onclick = () => exportReport(el('export-btn'));
 el('export-btn-end').onclick = () => exportReport(el('export-btn-end'));
 
