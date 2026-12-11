@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDKP 498 记忆卡 · L10–19</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <h1>EDKP 498 记忆卡</h1>
+  <p class="sub">点卡片翻面 · 「记住了」的卡不再出现（可重置）· 概念/作者 → 讲了什么 + 要背什么</p>
+  <div id="chips" class="chips"></div>
+  <div id="counter" class="counter"></div>
+  <div id="card" class="card">
+    <div id="card-topic" class="card-topic"></div>
+    <div id="card-text" class="card-text">加载中…</div>
+    <div id="card-memo" class="card-memo hidden"></div>
+    <div id="flip-hint" class="flip-hint">点我翻面</div>
+  </div>
+  <div class="btn-row">
+    <button id="btn-again" class="btn again">没记住，再来</button>
+    <button id="btn-known" class="btn known">✅ 记住了</button>
+  </div>
+  <div class="btn-row">
+    <button id="btn-shuffle" class="btn small">🔀 洗牌</button>
+    <button id="btn-reset" class="btn small">重置本章「记住了」</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
