@@ -187,7 +187,7 @@ function showQuestion() {
   el('progress-text').textContent = `${modeLabel}第 ${qIndex + 1} / ${queue.length} 题`;
   el('score-text').textContent = `本组正确 ${sessionCorrect} / ${sessionTotal}`;
   el('progress-bar-inner').style.width = `${(qIndex / queue.length) * 100}%`;
-  el('tag-label').textContent = q.tag + (review ? '  ·  回炉' : '');
+  el('tag-label').textContent = q.tag + (q.hard ? '  ·  🔥狠题' : '') + (review ? '  ·  回炉' : '');
   el('question-text').textContent = q.q;
 
   const optOrder = shuffle(q.options.map((text, i) => ({ text, isCorrect: i === q.answer })));
